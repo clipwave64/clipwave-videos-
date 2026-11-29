@@ -1,0 +1,282 @@
+{
+ "slug": "uranus-sideways-planet",
+ "title": "Uranus: The Sideways Planet | Space Documentary",
+ "voice": "am_michael",
+ "speed": 0.94,
+ "chapters": [
+  {
+   "name": "Intro",
+   "scenes": [
+    {
+     "visual": "uranus_closeup",
+     "lines": [
+      "There is a planet that rolls around the Sun on its side, tipped over so far that its poles take turns facing the Sun.",
+      "It has the coldest atmosphere of any planet we know, even though it is not the farthest from the Sun.",
+      "It has dark rings that were discovered by watching a star blink, moons named after characters from Shakespeare, and maybe diamonds raining deep inside.",
+      "And only one spacecraft has ever visited it, for just a few hours, back in nineteen eighty-six.",
+      "This is Uranus, the sideways planet.",
+      "So today, let's find out what makes this strange blue-green world so different."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A World on Its Side",
+   "scenes": [
+    {
+     "visual": "uranus_scale",
+     "lines": [
+      "Uranus is big. It is about fifty-one thousand kilometers wide, roughly four times wider than Earth.",
+      "If Earth were the size of a nickel, Uranus would be about as big as a softball.",
+      "By volume, about sixty-three Earths could fit inside it, and it has about fourteen and a half times Earth's mass.",
+      "It is the third widest planet in the solar system, after Jupiter and Saturn.",
+      "But because so much of it is gas and slushy ice, the pull of gravity at its cloud tops is actually a little weaker than on Earth."
+     ],
+     "callout": "4x wider than Earth"
+    },
+    {
+     "visual": "uranus_orbits",
+     "lines": [
+      "Uranus orbits about two point nine billion kilometers from the Sun, around nineteen times farther out than Earth.",
+      "Sunlight takes about two hours and forty minutes to get there.",
+      "One trip around the Sun takes about eighty-four Earth years."
+     ],
+     "callout": "1 year = 84 Earth years"
+    },
+    {
+     "visual": "uranus_tilt",
+     "lines": [
+      "A day on Uranus is short, about seventeen hours.",
+      "In twenty twenty-five, astronomers used years of Hubble observations to pin it down to seventeen hours, fourteen minutes and fifty-two seconds.",
+      "That is twenty-eight seconds longer than the estimate from the Voyager 2 flyby in nineteen eighty-six.",
+      "But the truly strange thing is the direction it spins.",
+      "Earth's axis is tilted about twenty-three and a half degrees. Uranus is tilted about ninety-eight degrees.",
+      "So instead of spinning like a top, it rolls around the Sun on its side, like a ball."
+     ]
+    },
+    {
+     "visual": "uranus_seasons",
+     "lines": [
+      "That gives Uranus the most extreme seasons in the solar system.",
+      "For part of its long year, one pole points almost straight at the Sun, while the other pole sits in darkness.",
+      "According to NASA, each pole gets decades of continuous sunlight, followed by decades of darkness."
+     ]
+    },
+    {
+     "visual": "uranus_impact",
+     "lines": [
+      "So what knocked Uranus over? Nobody knows for sure.",
+      "The most popular idea is a giant collision long ago.",
+      "A twenty eighteen computer simulation study led by researchers at Durham University found that a body about twice the mass of Earth, or even bigger, could have tipped Uranus over around four billion years ago.",
+      "Other scientists think it took a series of large impacts.",
+      "And a twenty twenty-two study suggested something gentler: an ancient moon that slowly tipped the planet over with its gravity, and then crashed into it."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The Accidental Discovery",
+   "scenes": [
+    {
+     "visual": "uranus_herschel",
+     "lines": [
+      "Every planet out to Saturn is easy to see with the naked eye, and people have known about them since ancient times.",
+      "Uranus is different. It is so faint that it is only just visible to the unaided eye, under a very dark sky.",
+      "On the thirteenth of March, seventeen eighty-one, a musician and astronomer named William Herschel was observing from his back garden in Bath, England.",
+      "He was using a reflecting telescope he had built himself, with a mirror about six inches wide.",
+      "Herschel noticed an object that did not look like an ordinary star, and at first he thought it was a comet.",
+      "But it had no tail, and its orbit turned out to be nearly circular. It was a new planet, the first found since ancient times."
+     ]
+    },
+    {
+     "visual": "uranus_closeup",
+     "lines": [
+      "Overnight, the known solar system roughly doubled in size, because Uranus orbits about twice as far from the Sun as Saturn.",
+      "Others had actually seen it before. John Flamsteed recorded it several times starting in sixteen ninety, but he thought it was a star.",
+      "Herschel wanted to name the new planet Georgium Sidus, George's Star, after King George the Third.",
+      "But the name that stuck was Uranus, suggested by the German astronomer Johann Bode, after the Greek god of the sky."
+     ]
+    },
+    {
+     "visual": "uranus_neptune",
+     "lines": [
+      "And then Uranus led to another discovery.",
+      "Over the following decades, it did not move quite the way Newton's law of gravity predicted.",
+      "Two mathematicians, Urbain Le Verrier in France and John Couch Adams in England, each worked out that an unseen planet must be pulling on it.",
+      "In September eighteen forty-six, Johann Galle at the Berlin Observatory looked where Le Verrier said to look, and found Neptune, only about one degree from the predicted spot."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The Coldest Planet",
+   "scenes": [
+    {
+     "visual": "uranus_dive",
+     "lines": [
+      "Up close, Uranus looks like a smooth, hazy blue-green ball.",
+      "Its atmosphere is mostly hydrogen and helium, with a little methane.",
+      "Methane absorbs red light, so the sunlight that bounces back to us looks blue-green.",
+      "Temperatures in its atmosphere can drop to about minus two hundred and twenty-four degrees Celsius, the coldest of any planet.",
+      "Winds there can reach about nine hundred kilometers per hour.",
+      "In twenty eighteen, astronomers even detected hydrogen sulfide in its cloud tops, the gas that makes rotten eggs smell."
+     ],
+     "callout": "Down to -224 °C"
+    },
+    {
+     "visual": "uranus_interior",
+     "lines": [
+      "Uranus is called an ice giant, and so is its neighbor Neptune.",
+      "According to NASA, eighty percent or more of its mass is a hot, dense fluid of icy materials, like water, methane and ammonia, above a small rocky core.",
+      "Near the core, the temperature may reach about five thousand degrees Celsius.",
+      "Strangely, Uranus gives off very little heat from inside. For years it seemed to give off almost none.",
+      "But studies published in twenty twenty-five found it does send out a little more energy than it gets from the Sun, roughly twelve to fifteen percent more."
+     ]
+    },
+    {
+     "visual": "uranus_diamond_rain",
+     "lines": [
+      "Deep inside, it may even rain diamonds.",
+      "In twenty seventeen, scientists at the SLAC laboratory in California blasted plastic with powerful lasers to mimic the crushing conditions inside ice giants, and they made tiny diamonds.",
+      "They think diamonds like these may form more than eight thousand kilometers below the clouds of Uranus and Neptune."
+     ]
+    },
+    {
+     "visual": "uranus_magnetic",
+     "lines": [
+      "Uranus's magnetic field is just as odd as its tilt.",
+      "The field is tipped nearly sixty degrees away from the spin axis, and its center is shifted about a third of the way out from the middle of the planet.",
+      "As Uranus spins, its magnetic tail is twisted into a long corkscrew shape, millions of kilometers long."
+     ]
+    },
+    {
+     "visual": "uranus_aurora",
+     "lines": [
+      "Uranus even has auroras.",
+      "In twenty twenty-six, the James Webb Space Telescope made the first three-dimensional map of its upper atmosphere, showing two bands of aurora near its magnetic poles."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rings Found by a Blinking Star",
+   "scenes": [
+    {
+     "visual": "uranus_occultation",
+     "lines": [
+      "Uranus has rings too, but nobody noticed them for nearly two hundred years after its discovery.",
+      "On the tenth of March, nineteen seventy-seven, a team led by James Elliot flew aboard the Kuiper Airborne Observatory, a jet plane carrying a telescope.",
+      "They planned to watch a star pass behind Uranus, to learn about the planet's atmosphere.",
+      "But before the planet reached the star, the star blinked off and on, several times.",
+      "Then it blinked again on the other side of the planet.",
+      "Something thin was circling Uranus. It had rings."
+     ]
+    },
+    {
+     "visual": "uranus_rings",
+     "lines": [
+      "Today we know of thirteen rings.",
+      "Voyager 2 found two more of them, and in twenty twenty-three, the James Webb Space Telescope photographed eleven of the thirteen in a single image.",
+      "Because Uranus is tipped over, its rings are tipped with it, wrapped around its sideways equator."
+     ],
+     "callout": "13 known rings"
+    }
+   ]
+  },
+  {
+   "name": "Moons from Shakespeare",
+   "scenes": [
+    {
+     "visual": "uranus_moons",
+     "lines": [
+      "Uranus has twenty-nine known moons, according to NASA.",
+      "The newest was found in twenty twenty-five with the Webb telescope, and it is only about ten kilometers wide.",
+      "Uranus's moons are named after characters from the works of William Shakespeare and Alexander Pope.",
+      "There are five big ones: Miranda, Ariel, Umbriel, Titania and Oberon.",
+      "Titania is the largest, at nearly one thousand six hundred kilometers across.",
+      "Herschel himself discovered Titania and Oberon, in seventeen eighty-seven."
+     ],
+     "callout": "29 known moons"
+    },
+    {
+     "visual": "miranda_cliff",
+     "lines": [
+      "The smallest of the five, Miranda, looks as if it was smashed apart and stuck back together.",
+      "It has canyons up to twelve times deeper than the Grand Canyon.",
+      "And it has Verona Rupes, a cliff estimated to be about twenty kilometers deep, which NASA calls the tallest known cliff in the solar system.",
+      "Because Miranda's gravity is so weak, a rock dropped from the top would take about twelve minutes to fall to the bottom."
+     ],
+     "callout": "Verona Rupes: ~20 km"
+    },
+    {
+     "visual": "uranus_moon_ocean",
+     "lines": [
+      "These icy moons may also hide water.",
+      "A twenty twenty-three NASA study found that Ariel, Umbriel, Titania and Oberon could each have an ocean beneath their ice.",
+      "Miranda is probably too small to keep one, and is most likely frozen solid."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Our Only Visit",
+   "scenes": [
+    {
+     "visual": "voyager_uranus",
+     "lines": [
+      "Almost everything we know about Uranus up close comes from a single spacecraft, Voyager 2.",
+      "On the twenty-fourth of January, nineteen eighty-six, it swept past the planet at about eighty-one thousand kilometers.",
+      "It had only about five and a half hours of close-up study.",
+      "In that time it found ten new moons and two new rings, and measured the planet's strange magnetic field."
+     ],
+     "callout": "January 24, 1986"
+    },
+    {
+     "visual": "uranus_closeup",
+     "lines": [
+      "For decades, scientists assumed Voyager had seen Uranus on a normal day.",
+      "But a twenty twenty-four study found that the spacecraft arrived just after a surge of solar wind had squeezed the planet's magnetic bubble.",
+      "Voyager saw Uranus in conditions that happen only about four percent of the time.",
+      "So our only close look may have been on a very unusual day, and some of its moons might be more active than we thought."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Going Back",
+   "scenes": [
+    {
+     "visual": "uranus_future",
+     "lines": [
+      "Scientists want to go back.",
+      "In the latest United States planetary science decadal survey, a Uranus Orbiter and Probe was named the top priority for NASA's next large flagship mission.",
+      "The idea is to send an orbiter to circle the planet for years, and drop a probe into its atmosphere.",
+      "In the best case, it could launch around twenty thirty-one or twenty thirty-two, and take twelve to thirteen years to arrive.",
+      "But the mission has not been approved yet, and its funding is uncertain."
+     ]
+    },
+    {
+     "visual": "uranus_closeup",
+     "lines": [
+      "Until then, you can look for Uranus yourself. Under very dark skies, it is just visible to the naked eye as a faint blue-green dot, and binoculars make it much easier.",
+      "A planet on its side, the coldest atmosphere of any planet, dark rings, and a moon with a cliff twenty kilometers tall.",
+      "Which fact about Uranus surprised you the most? Tell me in the comments, and subscribe for more journeys across the solar system."
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "Uranus is the solar system's sideways planet: tipped over by about 98 degrees, it rolls around the Sun with decades-long seasons at its poles. In this documentary we explore how big it is, its 84-year orbit and 17-hour day (refined by Hubble in 2025), the ideas for what knocked it over, William Herschel's discovery in 1781 and how Uranus led to Neptune, its icy interior, possible diamond rain and strange tilted magnetic field, Webb's 2026 map of its aurora, the rings discovered in 1977 by watching a star blink, its 29 known moons named after Shakespeare and Pope characters, Miranda's 20 km cliff, possible hidden oceans, the 1986 Voyager 2 flyby, and the proposed Uranus Orbiter and Probe.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Uranus Facts and NSSDC Uranus Fact Sheet; NASA Uranus Moons; ESA/Hubble heic2503 (rotation period, 2025); Royal Museums Greenwich, The discovery of Uranus; Astronomy.com, 240 years since Herschel discovered Uranus and March 10, 1977: Uranus has rings; Britannica, Uranus; NASA, 175 years ago astronomers discover Neptune; ScienceDaily/Durham University (2018 impact study); Universe Today (2022 migrating moon study); NASA Science, rotten-egg cloud tops (2018); SLAC, diamond rain (2017); NASA/University of Houston, Uranus internal heat (2025); ESA/Webb weic2602 (aurora, 2026); NASA Webb, new image of Uranus (2023); SwRI, new moon S/2025 U1; JPL, Uranus large moons may hold water (2023); NASA APOD, Verona Rupes; JPL, Voyager at Uranus 30 years; NASA, Voyager 2 data solves Uranus mysteries (2024); The Planetary Society, Uranus and Uranus Orbiter and Probe.",
+ "tags": [
+  "uranus",
+  "space",
+  "solar system",
+  "ice giant",
+  "voyager 2",
+  "miranda",
+  "herschel",
+  "astronomy",
+  "planets",
+  "space documentary"
+ ]
+}
