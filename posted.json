@@ -1425,6 +1425,16 @@
       ],
       "metricool_id": 446136864,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-01T17:00",
+      "slug": "longform/uranus-sideways-planet",
+      "networks": [
+        "youtube"
+      ],
+      "type": "long-form video",
+      "metricool_id": 446173364,
+      "status": "scheduled"
     }
   ]
 }
