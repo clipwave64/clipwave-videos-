@@ -1,0 +1,74 @@
+{
+  "slug": "01-geminids-from-an-asteroid",
+  "category": "SPACE FACT",
+  "theme": "#3a86ff",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "December's Geminid meteor shower doesn't come from a comet. It comes from an asteroid.",
+      "emoji": "🌠"
+    },
+    {
+      "text": "Most meteor showers are dust left behind by comets.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "But the Geminids are bits of a rocky asteroid called thirty-two hundred Phaethon.",
+      "emoji": "🪨"
+    },
+    {
+      "text": "Phaethon is about six kilometres wide, and it circles the Sun every one point four years.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "On each lap it dives in to about half the distance of Mercury's orbit from the Sun.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "It's built like an asteroid, but it moves on a stretched-out orbit, like a comet.",
+      "emoji": "🤔"
+    },
+    {
+      "text": "So some scientists think it could be a whole new kind of object: a rock comet.",
+      "emoji": "💫"
+    },
+    {
+      "text": "This year the shower peaks on the night of December thirteenth into the fourteenth.",
+      "emoji": "📅"
+    },
+    {
+      "text": "The Moon will be just a thin crescent, so the sky should be dark.",
+      "emoji": "🌙"
+    },
+    {
+      "text": "Under a truly dark sky, you could see up to about one hundred and twenty meteors an hour.",
+      "emoji": "✨"
+    },
+    {
+      "text": "They're mostly white, with some yellow and a few green, red and blue.",
+      "emoji": "🎆"
+    },
+    {
+      "text": "The Geminids were first noticed in eighteen sixty-two, and they're thought to be getting stronger.",
+      "emoji": "📈"
+    },
+    {
+      "text": "Will you be outside watching on the thirteenth? Tell me below.",
+      "emoji": "💬"
+    }
+  ],
+  "title": "This meteor shower comes from an asteroid, not a comet 🌠",
+  "caption": "Most meteor showers come from comets, but the Geminids are debris from asteroid 3200 Phaethon. They peak on the night of December 13-14, with up to about 120 meteors an hour under dark skies.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#geminids",
+    "#meteorshower",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

@@ -2,6 +2,17 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-11-29: same vendor caption/format guides; no change to shorts; new Uranus long-form scene set
+**Found**
+- Today's search for faceless Shorts caption/format trends returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid.ai, Anijam, Miraflow, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
+- Fact pages read today: [EarthSky: Geminids](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower), [RMG: Geminids](https://www.rmg.co.uk/discover/explore/geminid-meteor-shower-when-and-where-see-it-uk), [Star Walk: Geminids 2026](https://starwalk.space/en/news/66D7B9E5-6774-F3A1-8478-732832D52E24), [RMG: mystery of the Mary Celeste](https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste), [Australian Antarctic Division: penguin huddle makes waves](https://www.antarctica.gov.au/news/2011/penguin-huddle-makes-waves/), [National Geographic: penguins do the wave](https://www.nationalgeographic.com/animals/article/110615-antarctica-emperor-penguins-huddle-vin-video), [Science News: a single penguin can break up a huddle](https://www.sciencenews.org/blog/wild-things/single-penguin-can-break-huddle), [Quanta: math of the penguins](https://www.quantamagazine.org/math-of-the-penguins-20200817/). Disputed bits avoided: Geminid rate (120 vs 150/hr, used "up to about 120 under a truly dark sky"), Phaethon's comet/asteroid status said as "some scientists think... rock comet"; Mary Celeste facts limited to the RMG page (Smithsonian/Wikipedia unreadable), no barrel count, salvage award or 2006 experiment; penguin huddle density (21 vs 8-10 per m2), huddle size, fasting length and weight loss left out (not in the sources read).
+- Uranus long-form sources: NASA Uranus facts, NSSDC fact sheet, ESA/Hubble heic2503, RMG discovery of Uranus, Astronomy.com, JPL, SwRI, ESA/Webb weic2602, The Planetary Society (full list in the video description). Moon count differs by page age (27/28/29); script uses NASA's 29.
+
+**Applied**
+- No change to the shorts engine. Timely angles: Geminids peak Dec 13-14; Mary Celeste found Dec 4 1872; Antarctic penguin theme for December.
+- Bottoms: runner / marbles / parkour; voices am_michael / af_heart / am_adam; video 2 uses poppins.
+- New long-form scene set `longform/engine/scenes_uranus.py` (sideways planet with thin rings, tilt/seasons diagrams, Herschel telescope view, 1977 ring occultation light curve, diamond rain, tilted magnetic field, moons, Miranda cliff, Voyager 2 flyby, orbiter + probe concept), routed from `scenes.make`.
+
 ## 2026-11-28: same vendor caption/format guides; no change
 **Found**
 - Today's search for faceless Shorts caption/format trends returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid.ai, Anijam, Miraflow, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/youtube-shorts-text-on-screen-format-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
