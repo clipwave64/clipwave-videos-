@@ -1435,6 +1435,39 @@
       "type": "long-form video",
       "metricool_id": 446173364,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-01T10:00",
+      "slug": "01-channel-tunnel-handshake",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 447231605,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-01T12:00",
+      "slug": "02-snowflake-bentley-first-photo",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 447231660,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-01T18:00",
+      "slug": "03-arctic-squirrel-below-freezing",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 447231686,
+      "status": "scheduled"
     }
   ]
 }
