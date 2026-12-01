@@ -1,0 +1,82 @@
+{
+  "slug": "02-first-text-message",
+  "category": "TECH FACT",
+  "theme": "#16a34a",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first text message ever sent was just two words: Merry Christmas.",
+      "emoji": "🎄"
+    },
+    {
+      "text": "It was sent on December third, nineteen ninety two, in England.",
+      "emoji": "📅"
+    },
+    {
+      "text": "The sender was Neil Papworth, a twenty two year old engineer.",
+      "emoji": "👨‍💻"
+    },
+    {
+      "text": "He wasn't using a phone. He typed it on an office computer, west of London.",
+      "emoji": "💻"
+    },
+    {
+      "text": "It went to Richard Jarvis, a director at Vodafone, who was at a Christmas party.",
+      "emoji": "🎉"
+    },
+    {
+      "text": "Jarvis got it on a mobile phone that weighed more than four and a half pounds.",
+      "emoji": "📱"
+    },
+    {
+      "text": "He couldn't text back, because phones back then had no way to type a message.",
+      "emoji": "🚫"
+    },
+    {
+      "text": "Papworth later said it didn't feel momentous at all.",
+      "emoji": "🤷"
+    },
+    {
+      "text": "One year later, Nokia brought out a phone with a text feature and a little beep.",
+      "emoji": "🔔"
+    },
+    {
+      "text": "But until nineteen ninety nine, you could only text people on your own network.",
+      "emoji": "📶"
+    },
+    {
+      "text": "Even so, by two thousand one, Britain was sending about a billion texts a month.",
+      "emoji": "📈"
+    },
+    {
+      "text": "And every message was limited to one hundred sixty characters.",
+      "emoji": "🔢"
+    },
+    {
+      "text": "By twenty ten, about two hundred thousand texts were being sent every minute.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "Twenty five years later, he said he had only recently told his own children.",
+      "emoji": "👨‍👧"
+    },
+    {
+      "text": "What was the first text you ever sent?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first text message ever said 'Merry Christmas' 🎄",
+  "caption": "On 3 December 1992, engineer Neil Papworth typed 'Merry Christmas' on a computer and sent it to a Vodafone phone. It was the world's first SMS.",
+  "hashtags": [
+    "#tech",
+    "#techfacts",
+    "#textmessage",
+    "#history",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

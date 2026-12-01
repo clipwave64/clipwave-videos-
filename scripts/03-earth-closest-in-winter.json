@@ -1,0 +1,82 @@
+{
+  "slug": "03-earth-closest-in-winter",
+  "category": "SPACE FACT",
+  "theme": "#f59e0b",
+  "voice": "af_heart",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Earth gets closest to the Sun in early January, in the middle of northern winter.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "This moment is called perihelion.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "Next time, it happens on January third, twenty twenty seven.",
+      "emoji": "📅"
+    },
+    {
+      "text": "Depending on the year, it can land anywhere from January second to the fifth.",
+      "emoji": "🗓️"
+    },
+    {
+      "text": "That day, we'll be about one hundred forty seven million kilometers from the Sun.",
+      "emoji": "📏"
+    },
+    {
+      "text": "In early July, we're about five million kilometers farther away.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "In January, Earth gets almost seven percent more sunlight than in July.",
+      "emoji": "🔆"
+    },
+    {
+      "text": "So why is it cold? Seasons come from Earth's tilt of about twenty three and a half degrees.",
+      "emoji": "🌐"
+    },
+    {
+      "text": "In winter, the north tilts away, so sunlight hits it at a low angle.",
+      "emoji": "❄️"
+    },
+    {
+      "text": "Meanwhile, the Southern Hemisphere tilts toward the Sun and enjoys summer.",
+      "emoji": "🏖️"
+    },
+    {
+      "text": "Near the Sun, Earth also speeds up, to about thirty kilometers every second.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "That's why northern winter is nearly five days shorter than northern summer.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "The date of our closest approach slowly drifts, about one day every fifty eight years.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "In about ten thousand years, it will fall in northern summer instead.",
+      "emoji": "⏳"
+    },
+    {
+      "text": "Did you know winter happens when we're closest to the Sun?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Earth is closest to the Sun in winter ☀️",
+  "caption": "Earth reaches perihelion on 3 January 2027, about 147 million km from the Sun. Seasons come from our 23.5-degree tilt, not our distance.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#earth",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
