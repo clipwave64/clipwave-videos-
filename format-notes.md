@@ -2,6 +2,15 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-02: same vendor caption/format guides; no change
+**Found**
+- Today's search for faceless Shorts caption/format trends returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, virvid.ai, Miraflow, Epidemic Sound, Metricool YouTube trends); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-youtube-shorts-strategy-2026), [Metricool](https://metricool.com/youtube-trends/))
+- Fact pages read today: [Astronomy.com: Pioneer 10's Jovian flyby](https://www.astronomy.com/today-in-the-history-of-astronomy/dec-3-1973-pioneer-10s-jovian-flyby/), [NASA: 10 things about the Pioneer spacecraft](https://science.nasa.gov/missions/pioneer/pioneer-11/10-things-about-pioneer-spacecraft/), [APS News: neon lights debut](https://aps.org/apsnews/2015/12/neon-lights), [Wikipedia: Neon lighting](https://en.wikipedia.org/wiki/Neon_lighting), [Britannica: neon](https://www.britannica.com/science/neon-chemical-element), [Live Science: juvenile godwit record](https://www.livescience.com/juvenile-bird-breaks-continuos-flight-record/), [Guinness: godwit record](https://www.guinnessworldrecords.com/news/2023/1/the-record-breaking-bird-that-flew-from-alaska-to-australia-731576), [EarthSky: godwit record](https://earthsky.org/earth/longest-nonstop-bird-flight-world-record-bar-tailed-godwit-2022/). Disputed bits avoided: Pioneer closest approach 130,000 (NASA) vs 132,253 km (Astronomy) said as "about 130,000"; radiation damage, plaque material and current distance left out (not on pages read); Claude's show tubes 12 m (Wikipedia) vs 20 ft (APS) left out, show date said as "December 1910"; godwit distance 13,560 (Guinness/EarthSky) vs 13,575 km (Live Science) used 13,560, landing date (Oct 24 vs 25) and old-record margin left out; organ shrinking said as "can shrink parts of".
+
+**Applied**
+- No engine change. Timely angles: Pioneer 10 Jupiter flyby anniversary Dec 3 1973 (posts that day); neon lights debut at the Paris Motor Show, Dec 3-18 1910.
+- Bottoms: parkour / marbles / runner; voices bm_george / af_bella / am_michael; video 2 uses poppins.
+
 ## 2026-12-01: same vendor caption/format guides; no change
 **Found**
 - Today's search for faceless Shorts caption/format trends returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid.ai, Anijam, Miraflow, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
