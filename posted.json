@@ -1501,6 +1501,39 @@
       ],
       "metricool_id": 448909466,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-03T10:00",
+      "slug": "01-pioneer10-first-to-jupiter",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 450519525,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-03T12:00",
+      "slug": "02-neon-only-glows-red",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 450519544,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-03T18:00",
+      "slug": "03-godwit-11-days-nonstop",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 450519570,
+      "status": "scheduled"
     }
   ]
 }
