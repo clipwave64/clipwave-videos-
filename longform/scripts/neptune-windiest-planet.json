@@ -1,0 +1,255 @@
+{
+ "slug": "neptune-windiest-planet",
+ "title": "Neptune: The Windiest Planet | Space Documentary",
+ "voice": "bm_george",
+ "speed": 0.94,
+ "chapters": [
+  {
+   "name": "Intro",
+   "scenes": [
+    {
+     "visual": "neptune_closeup",
+     "lines": [
+      "At the far edge of the planets, there is a world where the winds blow faster than the speed of sound on Earth.",
+      "It gets so little sunlight that noon there is about nine hundred times dimmer than on Earth.",
+      "And yet, its storms are bigger than our entire planet.",
+      "It was found not by looking, but by doing math with a pen and paper.",
+      "Only one spacecraft has ever visited it, and that was more than thirty-five years ago.",
+      "This is Neptune, the windiest planet in the solar system.",
+      "So today, let's travel four and a half billion kilometers from the Sun, and find out what makes it so wild."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A Giant at the Edge",
+   "scenes": [
+    {
+     "visual": "neptune_scale",
+     "lines": [
+      "Neptune is big. It is about forty-nine and a half thousand kilometers wide, roughly four times wider than Earth.",
+      "By volume, almost fifty-eight Earths could fit inside it.",
+      "It has about seventeen times Earth's mass.",
+      "Neptune is a little smaller than its neighbor Uranus, but it is more massive.",
+      "In fact, NASA says it is the densest of the four giant planets."
+     ],
+     "callout": "4x wider than Earth"
+    },
+    {
+     "visual": "neptune_orbits",
+     "lines": [
+      "Neptune is the most distant major planet from the Sun.",
+      "It orbits about four and a half billion kilometers away, around thirty times farther out than Earth.",
+      "Sunlight takes about four hours to get there.",
+      "One trip around the Sun takes about one hundred and sixty-five Earth years.",
+      "That means Neptune only finished its first full orbit since its discovery in twenty eleven.",
+      "But a day there is short. Neptune spins once in about sixteen hours."
+     ],
+     "callout": "1 year = 165 Earth years"
+    }
+   ]
+  },
+  {
+   "name": "Found with Mathematics",
+   "scenes": [
+    {
+     "visual": "neptune_discovery",
+     "lines": [
+      "Neptune is far too faint to see with the naked eye. So how did we find it?",
+      "In the early eighteen hundreds, astronomers noticed that Uranus was drifting off course.",
+      "It did not move quite the way the law of gravity said it should.",
+      "In France, a mathematician named Urbain Le Verrier worked out that an unseen planet must be tugging on it, and calculated where it should be.",
+      "On the night of the twenty-third of September, eighteen forty-six, Johann Galle at the Berlin Observatory pointed his telescope at that spot.",
+      "On his very first night of searching, he found it, only about one degree from the predicted position.",
+      "It was the first planet ever discovered by mathematical prediction."
+     ],
+     "callout": "Found September 23, 1846"
+    },
+    {
+     "visual": "neptune_closeup",
+     "lines": [
+      "In England, John Couch Adams had also been working on the same problem, but no search was started from his results.",
+      "For a long time, both men shared the credit, although historians now think Adams's part was smaller than once believed.",
+      "And someone had seen Neptune long before. Galileo's notes suggest he spotted it near Jupiter in sixteen twelve and sixteen thirteen.",
+      "But he took it for a fixed star, because it moved so slowly."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Winds and Storms",
+   "scenes": [
+    {
+     "visual": "neptune_winds",
+     "lines": [
+      "Now for the winds.",
+      "On Neptune, they blow at more than two thousand kilometers per hour.",
+      "That is about three times faster than Jupiter's winds, and nine times faster than Earth's.",
+      "Voyager 2 measured gusts as high as about two thousand one hundred kilometers per hour.",
+      "In the tropics, the fastest winds actually blow backwards, opposite to the way the planet spins.",
+      "And here is the mystery. Neptune is so far from the Sun that it gets very little energy from sunlight to power all of this."
+     ],
+     "callout": "Winds over 2,000 km/h"
+    },
+    {
+     "visual": "neptune_dark_spot",
+     "lines": [
+      "In nineteen eighty-nine, Voyager 2 spotted a giant storm in Neptune's southern hemisphere.",
+      "Scientists named it the Great Dark Spot.",
+      "It measured about thirteen thousand by six thousand six hundred kilometers, so its longest side was about as wide as Earth.",
+      "Bright, high clouds of methane ice floated along beside it.",
+      "But when the Hubble Space Telescope looked again in nineteen ninety-four, the Great Dark Spot was gone.",
+      "Since then, Hubble has watched new dark spots appear and fade, including a large one that showed up in twenty eighteen.",
+      "Scientists think these storms usually last only a few years."
+     ],
+     "callout": "Great Dark Spot: Earth-sized"
+    },
+    {
+     "visual": "neptune_closeup",
+     "lines": [
+      "Neptune's atmosphere is mostly hydrogen and helium, with a little methane.",
+      "Methane absorbs red light, so the sunlight that bounces back to us looks blue.",
+      "But you may have seen Neptune as a deep, royal blue. That was not quite real.",
+      "In twenty twenty-four, a team at the University of Oxford found that many Voyager images had been enhanced to bring out the clouds.",
+      "In true color, Neptune is a pale greenish-blue, much like Uranus, only slightly bluer, probably because it has a thinner layer of haze.",
+      "And it is cold. Where the pressure matches sea level on Earth, the temperature is about minus two hundred and one degrees Celsius."
+     ],
+     "callout": "About -201 °C"
+    }
+   ]
+  },
+  {
+   "name": "Inside an Ice Giant",
+   "scenes": [
+    {
+     "visual": "neptune_interior",
+     "lines": [
+      "Neptune has no solid surface to stand on.",
+      "It is called an ice giant, just like Uranus.",
+      "According to NASA, more than eighty percent of its mass is a hot, dense fluid of icy materials, like water, methane and ammonia.",
+      "Deep in the center, there is probably a rocky core about as massive as Earth.",
+      "And Neptune has a hidden source of heat. It gives off more than twice as much energy as it receives from the Sun.",
+      "Scientists still do not fully understand where that heat comes from, but it may help drive those incredible winds."
+     ],
+     "callout": "2x more heat out than in"
+    },
+    {
+     "visual": "neptune_diamond_rain",
+     "lines": [
+      "Deep inside, it may even rain diamonds.",
+      "In twenty seventeen, scientists at the SLAC laboratory in California blasted plastic with powerful lasers to mimic the crushing heat and pressure inside ice giants.",
+      "Almost all of the carbon in the plastic turned into tiny diamonds, just a few billionths of a meter wide.",
+      "Scientists think diamonds like these may form more than eight thousand kilometers below the clouds of Neptune and Uranus.",
+      "They might slowly sink toward the core, but nobody has seen it happen there yet."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rings and Arcs",
+   "scenes": [
+    {
+     "visual": "neptune_rings",
+     "lines": [
+      "Neptune has rings, too. They are very faint and dark, nothing like Saturn's.",
+      "There are five main rings, and three of them are named after the people who discovered Neptune: Galle, Le Verrier and Adams.",
+      "The other two are called Lassell and Arago.",
+      "The outermost ring, Adams, has something strange in it: bright clumps of material called arcs.",
+      "Their names are Liberté, Egalité, Fraternité and Courage.",
+      "In twenty twenty-two, the James Webb Space Telescope took the clearest picture of Neptune's rings in more than thirty years."
+     ],
+     "callout": "5 main rings"
+    }
+   ]
+  },
+  {
+   "name": "Triton, the Backwards Moon",
+   "scenes": [
+    {
+     "visual": "neptune_moons",
+     "lines": [
+      "Neptune has sixteen known moons, according to NASA.",
+      "The two newest were announced in twenty twenty-four by a team led by Scott Sheppard.",
+      "One of them is only about fourteen kilometers wide, and it takes almost twenty-seven years to orbit Neptune.",
+      "Because Neptune is named after the Roman god of the sea, its moons are named after sea gods and nymphs from Greek mythology.",
+      "But one moon is far bigger than all the others: Triton.",
+      "Triton was discovered by William Lassell just seventeen days after Neptune itself.",
+      "And it is the only large moon in the solar system that orbits backwards, opposite to its planet's spin."
+     ],
+     "callout": "16 known moons"
+    },
+    {
+     "visual": "triton_closeup",
+     "lines": [
+      "That backwards orbit is a big clue.",
+      "Scientists think Triton did not form around Neptune at all. It was probably captured from the Kuiper Belt, a zone of icy bodies beyond Neptune.",
+      "It is about two thousand seven hundred kilometers wide, nearly eighty percent the size of our Moon, and it has a lot in common with Pluto.",
+      "Voyager 2 measured its surface at about minus two hundred and thirty-five degrees Celsius.",
+      "That was the coldest temperature Voyager recorded on any world it visited.",
+      "And Neptune's gravity is slowly pulling Triton inward. Far in the future, it may be torn apart, and could even become a new ring around Neptune."
+     ],
+     "callout": "About -235 °C"
+    },
+    {
+     "visual": "triton_geysers",
+     "lines": [
+      "But Triton is not a dead ball of ice.",
+      "In nineteen eighty-nine, Voyager 2 saw plumes erupting from its surface, rising about eight kilometers high.",
+      "Scientists are still not sure what powers them.",
+      "One idea is that weak sunlight warms the frozen nitrogen surface, and gas vents out through cracks.",
+      "Some scientists think Triton could even hide an ocean beneath its ice."
+     ],
+     "callout": "Plumes ~8 km high"
+    }
+   ]
+  },
+  {
+   "name": "Our Only Visit and What's Next",
+   "scenes": [
+    {
+     "visual": "voyager_neptune",
+     "lines": [
+      "Almost everything we know about Neptune up close comes from a single spacecraft, Voyager 2.",
+      "It launched in nineteen seventy-seven, and after visiting Jupiter, Saturn and Uranus, it reached Neptune twelve years later.",
+      "On the twenty-fifth of August, nineteen eighty-nine, it passed only about five thousand kilometers above the cloud tops.",
+      "Its pictures took about four hours to travel back to Earth.",
+      "It found several new moons, the Great Dark Spot, Neptune's complete rings, and the geysers of Triton.",
+      "No spacecraft has been back since."
+     ],
+     "callout": "August 25, 1989"
+    },
+    {
+     "visual": "neptune_future",
+     "lines": [
+      "Today, telescopes like Hubble and Webb keep watching Neptune from far away.",
+      "Scientists have proposed new missions, like Neptune Odyssey, an orbiter that would study Neptune and Triton for years.",
+      "Another idea, a flyby called Trident, was considered by NASA, but it was not selected.",
+      "In the latest United States planetary science decadal survey, a mission to Uranus was ranked first, partly because the planets line up better for a Uranus launch in the twenty thirties.",
+      "So for now, no new mission to Neptune has been approved."
+     ]
+    },
+    {
+     "visual": "neptune_closeup",
+     "lines": [
+      "A planet found with mathematics, winds faster than sound, storms that vanish, maybe diamond rain, and a backwards moon that may one day be torn apart.",
+      "Neptune is one of the strangest and least explored worlds we know.",
+      "If you could send one new spacecraft to Neptune, what would you want it to discover? Tell me in the comments, and subscribe for more journeys across the solar system."
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "Neptune is the most distant major planet from the Sun and home to the strongest winds in the solar system, blowing at more than 2,000 km/h. In this documentary we explore how big it is, its 165-year orbit and 16-hour day, how it was discovered in 1846 by mathematical prediction (and how Galileo may have seen it in 1612), its fierce winds and the vanishing Great Dark Spot, its true greenish-blue color, its hot icy interior, hidden internal heat and possible diamond rain, its faint rings and the Liberté, Egalité, Fraternité and Courage arcs, its 16 known moons, the backwards moon Triton with its plumes, the 1989 Voyager 2 flyby, and proposed future missions.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Neptune Facts; NSSDC Neptune Fact Sheet; NASA Neptune Moons and Triton pages; NASA, 175 years ago astronomers discover Neptune; Britannica, Neptune (introduction and discovery) and Triton; Caltech IPAC Cool Cosmos, Which planet has the strongest winds?; The Planetary Society, Neptune, Triton, and Return to Neptune? (mission plans); NASA Hubble, Hubble tracks the lifecycle of giant storms on Neptune; University of Oxford, New images reveal what Neptune and Uranus really look like (2024); SLAC, diamond rain (2017); ESA/Webb weic2214 (Webb's view of Neptune's rings, 2022); Astronomy.com, New moons of Uranus and Neptune discovered (2024); JPL, 30 years ago: Voyager 2's historic Neptune flyby; APS News, Aug. 25, 1989: Humanity glimpses Neptune up close; Spaceflight Now, Uranus mission receives top priority in decadal survey (2022).",
+ "tags": [
+  "neptune",
+  "space",
+  "solar system",
+  "ice giant",
+  "triton",
+  "voyager 2",
+  "great dark spot",
+  "astronomy",
+  "planets",
+  "space documentary"
+ ]
+}

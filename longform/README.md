@@ -20,3 +20,5 @@ Jupiter video: `scripts/jupiter-king-of-planets.json`, scenes in `engine/scenes_
 Saturn video: `scripts/saturn-ringed-planet.json`, scenes in `engine/scenes_saturn.py` (visuals `saturn_*`, `titan_*`, `huygens_landing`, `enceladus_geysers`, `mimas_iapetus`, `cassini_finale`, `dragonfly`; `Ringed` draws the oblate planet with its rings at any tilt), thumbnail `engine/thumbnail_saturn.py`.
 
 Uranus video: `scripts/uranus-sideways-planet.json`, scenes in `engine/scenes_uranus.py` (visuals `uranus_*`, `miranda_cliff`, `voyager_uranus`; `Uranus` draws the sideways planet with thin rings at any roll/inclination), thumbnail `engine/thumbnail_uranus.py`.
+
+Neptune video: `scripts/neptune-windiest-planet.json`, scenes in `engine/scenes_neptune.py` (visuals `neptune_*`, `triton_closeup`, `triton_geysers`, `voyager_neptune`; `Neptune` draws the planet with its Great Dark Spot, faint rings and the Adams ring arcs), thumbnail `engine/thumbnail_neptune.py`.
