@@ -1,0 +1,82 @@
+{
+  "slug": "02-edison-phonograph-mary-lamb",
+  "category": "HISTORY FACT",
+  "theme": "#b45309",
+  "voice": "af_heart",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first human voice ever recorded and played back was reciting Mary Had a Little Lamb.",
+      "emoji": "🐑"
+    },
+    {
+      "text": "It happened in Thomas Edison's lab, in eighteen seventy seven.",
+      "emoji": "💡"
+    },
+    {
+      "text": "Edison got the idea while working on telegraph and telephone inventions.",
+      "emoji": "☎️"
+    },
+    {
+      "text": "He handed a sketch to his machinist, John Kruesi.",
+      "emoji": "✏️"
+    },
+    {
+      "text": "Kruesi reportedly built the machine in about thirty hours.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "It used a metal cylinder wrapped in a thin sheet of tin foil.",
+      "emoji": "🔩"
+    },
+    {
+      "text": "Edison spoke into a mouthpiece, and a needle pressed his voice into the foil as tiny dents.",
+      "emoji": "🎤"
+    },
+    {
+      "text": "A second needle then traced those dents and played his words back.",
+      "emoji": "🔊"
+    },
+    {
+      "text": "Edison later said he was never so taken aback in his life.",
+      "emoji": "😮"
+    },
+    {
+      "text": "On December seventh, he showed it off at the New York offices of Scientific American.",
+      "emoji": "🗞️"
+    },
+    {
+      "text": "The magazine reported that the machine politely asked about their health.",
+      "emoji": "🎩"
+    },
+    {
+      "text": "But the tin foil often tore after just a few plays, so the recordings didn't last.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Edison filed his patent on Christmas Eve, eighteen seventy seven.",
+      "emoji": "🎄"
+    },
+    {
+      "text": "He dreamed of uses like dictation without a stenographer, talking books for blind people, and music boxes.",
+      "emoji": "📚"
+    },
+    {
+      "text": "If you could record one message for people in the future, what would you say?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first recorded voice said 'Mary Had a Little Lamb' 🐑",
+  "caption": "In 1877, Thomas Edison recited a nursery rhyme into a tin-foil cylinder and heard his own voice played back. He demonstrated the phonograph to Scientific American on 7 December 1877.",
+  "hashtags": [
+    "#history",
+    "#historyfacts",
+    "#edison",
+    "#inventions",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

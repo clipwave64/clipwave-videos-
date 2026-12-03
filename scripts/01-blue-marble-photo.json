@@ -1,0 +1,78 @@
+{
+  "slug": "01-blue-marble-photo",
+  "category": "SPACE FACT",
+  "theme": "#1d4ed8",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "NASA's most requested photo was snapped out of a spacecraft window, about five hours after launch.",
+      "emoji": "📸"
+    },
+    {
+      "text": "It's called The Blue Marble, and it shows the whole Earth, fully lit.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "It was taken on December seventh, nineteen seventy two, during Apollo seventeen.",
+      "emoji": "🕰️"
+    },
+    {
+      "text": "The crew were Eugene Cernan, Ronald Evans and Harrison Schmitt, on their way to the Moon.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "NASA credits the whole crew, but Schmitt says he was the one who took the shot.",
+      "emoji": "🤔"
+    },
+    {
+      "text": "They used a Hasselblad camera, aimed out through one of the spacecraft's windows.",
+      "emoji": "📷"
+    },
+    {
+      "text": "Their flight path put them over the Southern Hemisphere at midday, during southern summer.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "That's why the whole planet looked lit up, instead of just a crescent.",
+      "emoji": "🌕"
+    },
+    {
+      "text": "You can see almost all of Africa's coastline, and the Arabian Peninsula.",
+      "emoji": "🗺️"
+    },
+    {
+      "text": "Madagascar sits off Africa's coast, under heavy swirling southern clouds.",
+      "emoji": "☁️"
+    },
+    {
+      "text": "At the bottom glows Antarctica's ice cap, a first for an Apollo photo, according to NASA.",
+      "emoji": "🧊"
+    },
+    {
+      "text": "The environmental movement soon adopted it as a symbol of our home.",
+      "emoji": "🌱"
+    },
+    {
+      "text": "And Apollo seventeen turned out to be the final Apollo mission to the Moon.",
+      "emoji": "🌙"
+    },
+    {
+      "text": "If you could take one photo from space, what would you point the camera at, and why?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "NASA's most requested photo was taken 5 hours after launch 🌍",
+  "caption": "On 7 December 1972, the Apollo 17 crew photographed the whole sunlit Earth on their way to the Moon. The Blue Marble became NASA's most requested picture.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#earth",
+    "#nasa",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
