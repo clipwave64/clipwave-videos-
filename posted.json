@@ -1577,6 +1577,39 @@
       "type": "long-form video",
       "metricool_id": 452117764,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-05T10:00",
+      "slug": "01-europa-hidden-ocean",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 453646641,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-05T12:00",
+      "slug": "02-amundsen-south-pole",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 453646678,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-05T18:00",
+      "slug": "03-jam-study-choice-overload",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 453646716,
+      "status": "scheduled"
     }
   ]
 }
