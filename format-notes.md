@@ -2,6 +2,15 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-04: same vendor caption/format guides; no change to shorts
+**Found**
+- Today's searches for faceless Shorts caption/format trends and Dec 2026 short-form reports returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, Anijam, Miraflow) plus Metricool/Kapwing 2026 stat roundups; nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [Metricool short video report](https://metricool.com/short-video-report-2026))
+- Fact pages read today: [NASA: Europa facts](https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts), [Wikipedia: Europa Clipper](https://en.wikipedia.org/wiki/Europa_Clipper), [Techno-Science: Europa Clipper Earth flyby](https://www.techno-science.net/en/news/europa-clipper-earth-flyby-jupiter-29844), [Space.com Dec 2026 news archive](https://www.space.com/news/archive/2026/12), [History.com: Amundsen reaches South Pole](https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole), [Live Science: race to the South Pole](https://www.livescience.com/human-behavior/science-history-norwegian-explorer-wins-the-treacherous-race-to-the-south-pole-while-british-rival-perishes-along-with-his-crew-dec-14-1911), [AMNH: To the Pole, who won](https://amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won), [Psychology Today: is choice overload real](https://www.psychologytoday.com/us/blog/pop-psych/201602/is-choice-overload-real-thing). Disputed bits avoided: Europa ocean said as "may" / "scientists think" (NASA: awaits confirmation), plumes as "hint at", flyby count 49 (Wikipedia also mentions 45 once); Scott's party's deaths left out (tragedy), Scott arrival said as "about five weeks later"; jam study told with the 2010 meta-analysis (average effect ~zero) and "scientists now think" for when it applies.
+
+**Applied**
+- No change to the shorts engine. Timely angles: Europa Clipper's Earth flyby on Dec 3; Amundsen's South Pole anniversary Dec 14; choice overload during holiday shopping.
+- Bottoms: parkour / runner / marbles; voices am_michael / af_bella / bm_george; video 3 uses poppins.
+
 ## 2026-12-03: same vendor caption/format guides; no change to shorts; new Neptune long-form scene set
 **Found**
 - Today's search for faceless Shorts caption/format trends returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid.ai, Anijam, Miraflow, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
