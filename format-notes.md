@@ -2,6 +2,13 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-05: no new caption/format guidance; no change to shorts
+**Found**
+- Searches for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (OpusClip, revid.ai, FluxNote, virvid, Miraflow, Pippit) and Epidemic Sound's 2026 trend predictions; nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/youtube-shorts-text-on-screen-format-2026), [revid.ai](https://www.revid.ai/blog/the-anatomy-of-a-viral-short-2026))
+
+**Applied today**
+- Kept the working split-screen style with Dr. Swordfish; runner / parkour / marbles bottoms, Montserrat + Poppins captions; direct one-line hooks and a comment question at the end.
+
 ## 2026-12-04: same vendor caption/format guides; no change to shorts
 **Found**
 - Today's searches for faceless Shorts caption/format trends and Dec 2026 short-form reports returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, Anijam, Miraflow) plus Metricool/Kapwing 2026 stat roundups; nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [Metricool short video report](https://metricool.com/short-video-report-2026))

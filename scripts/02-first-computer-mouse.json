@@ -1,0 +1,86 @@
+{
+  "slug": "02-first-computer-mouse",
+  "category": "TECH FACT",
+  "theme": "#0ea5e9",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first computer mouse was a little block of wood with two metal wheels.",
+      "emoji": "🖱️"
+    },
+    {
+      "text": "It was Douglas Engelbart's idea, and engineer Bill English built it.",
+      "emoji": "🛠️"
+    },
+    {
+      "text": "They worked at the Stanford Research Institute in California in the nineteen sixties.",
+      "emoji": "🏫"
+    },
+    {
+      "text": "The team called it a mouse because the cord sticking out the back looked like a tail.",
+      "emoji": "🐭"
+    },
+    {
+      "text": "In tests, it beat light pens, joysticks and even a knee-controlled pointer for speed and accuracy.",
+      "emoji": "🏆"
+    },
+    {
+      "text": "Then, on December ninth, nineteen sixty-eight, Engelbart showed it to the world.",
+      "emoji": "📅"
+    },
+    {
+      "text": "About a thousand computer experts watched him on stage in San Francisco.",
+      "emoji": "👥"
+    },
+    {
+      "text": "In ninety minutes, he demonstrated windows, clickable links and editing text on a screen.",
+      "emoji": "🪟"
+    },
+    {
+      "text": "He even video-chatted with teammates back at his lab in Menlo Park.",
+      "emoji": "📹"
+    },
+    {
+      "text": "Back then, most people who used computers fed them punch cards.",
+      "emoji": "🃏"
+    },
+    {
+      "text": "It looked like science fiction, and the crowd gave him a standing ovation.",
+      "emoji": "👏"
+    },
+    {
+      "text": "The mouse slid badly on hard surfaces, so a designer lined its tray with soft vinyl.",
+      "emoji": "🧽"
+    },
+    {
+      "text": "Some call that the world's first mousepad.",
+      "emoji": "🟫"
+    },
+    {
+      "text": "Engelbart's patent for the mouse was granted in nineteen seventy.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Today the show is known as the Mother of All Demos.",
+      "emoji": "🎤"
+    },
+    {
+      "text": "Would you rather use a mouse or a touchscreen?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first computer mouse was made of wood 🖱️",
+  "caption": "On 9 December 1968, Douglas Engelbart showed off a wooden mouse, windows, hyperlinks and video calls in one 90-minute demo. It's now called the Mother of All Demos.",
+  "hashtags": [
+    "#tech",
+    "#techfacts",
+    "#computerhistory",
+    "#history",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
