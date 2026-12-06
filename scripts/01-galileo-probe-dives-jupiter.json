@@ -1,0 +1,82 @@
+{
+  "slug": "01-galileo-probe-dives-jupiter",
+  "category": "SPACE FACT",
+  "theme": "#ea580c",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Humans once dropped a probe straight into Jupiter, knowing it would never come back.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "It happened on December seventh, nineteen ninety five.",
+      "emoji": "📅"
+    },
+    {
+      "text": "The Galileo probe had ridden to Jupiter attached to NASA's Galileo spacecraft.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "Five months earlier, it let go and fell toward the planet on its own.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "It hit the top of the atmosphere at about one hundred six thousand miles per hour.",
+      "emoji": "💨"
+    },
+    {
+      "text": "The braking force reached about two hundred twenty eight times Earth's gravity.",
+      "emoji": "🏋️"
+    },
+    {
+      "text": "The gas in front of its heat shield got hotter than the surface of the Sun.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "Then parachutes opened, and the probe drifted down through the clouds.",
+      "emoji": "🪂"
+    },
+    {
+      "text": "For fifty eight minutes, it radioed measurements up to the spacecraft above.",
+      "emoji": "📡"
+    },
+    {
+      "text": "By the end, the pressure was over twenty two times what we feel on Earth.",
+      "emoji": "🗜️"
+    },
+    {
+      "text": "It found less water and less lightning than scientists expected.",
+      "emoji": "⚡"
+    },
+    {
+      "text": "And only about half the helium they predicted in the upper atmosphere.",
+      "emoji": "🎈"
+    },
+    {
+      "text": "Then its transmitter went silent.",
+      "emoji": "🔇"
+    },
+    {
+      "text": "NASA estimates that within hours, the heat deep inside Jupiter vaporized it completely.",
+      "emoji": "♨️"
+    },
+    {
+      "text": "Would you send a probe on a one-way trip like that?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "We dropped a probe into Jupiter. It never came back 🪐",
+  "caption": "On 7 December 1995, NASA's Galileo probe plunged into Jupiter at about 106,000 mph and sent back 58 minutes of data before going silent. Then the planet's heat vaporized it.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#jupiter",
+    "#nasa",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

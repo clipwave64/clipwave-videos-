@@ -1,0 +1,30 @@
+{
+  "slug": "02-first-traffic-light-exploded",
+  "category": "HISTORY FACT",
+  "theme": "#16a34a",
+  "voice": "bm_george",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {"text": "The world's first traffic light exploded less than a month after it was switched on.", "emoji": "🚦"},
+    {"text": "It went up in London in December eighteen sixty eight, outside the Houses of Parliament.", "emoji": "🏛️"},
+    {"text": "There were no cars yet, just crowds of horses, carriages and people on foot.", "emoji": "🐎"},
+    {"text": "Crossing the street there was so risky that a railway engineer, John Peake Knight, came up with a fix.", "emoji": "🚂"},
+    {"text": "He borrowed the idea from railway signals.", "emoji": "🛤️"},
+    {"text": "His signal stood on a tall pillar, with arms about twenty feet above the road.", "emoji": "📏"},
+    {"text": "In the daytime, arms straight out meant stop.", "emoji": "✋"},
+    {"text": "Arms lowered to an angle meant go ahead, carefully.", "emoji": "↘️"},
+    {"text": "At night, it used gas lamps, red for stop and green for go.", "emoji": "🔴"},
+    {"text": "And it wasn't automatic, a policeman stood there and worked it by hand.", "emoji": "👮"},
+    {"text": "But a leaking gas pipe made one of the lamps blow up.", "emoji": "💥"},
+    {"text": "The policeman working it was badly burned.", "emoji": "🚑"},
+    {"text": "After that, the signal was removed, and the idea was dropped.", "emoji": "🗑️"},
+    {"text": "Traffic lights didn't become common in Britain until the nineteen twenties, nearly sixty years later.", "emoji": "⏳"},
+    {"text": "Would you have trusted a gas-powered traffic light?", "emoji": "💬"}
+  ],
+  "title": "The first traffic light exploded 🚦💥",
+  "caption": "London's first traffic signal went up outside Parliament in December 1868, with semaphore arms by day and red and green gas lamps by night. Weeks later, a gas leak made it explode and badly burned the policeman running it.",
+  "hashtags": ["#history", "#historyfacts", "#london", "#trafficlight", "#didyouknow", "#shorts"]
+}

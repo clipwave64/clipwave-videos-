@@ -2,6 +2,13 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-06: same caption guidance (bold sans, white + black stroke, 2-5 word blocks); no change to shorts
+**Found**
+- Searches for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides as recent days (OpusClip, revid.ai, FluxNote, virvid, Miraflow, Pippit). BlitzCut's 2026 caption guide (May 2026) again recommends bold sans-serif (Montserrat/Poppins/Anton), white text with a thin black stroke, 2-5 word blocks or word-by-word, placed mid-frame away from the bottom 20% and right edge. Nothing new or dated this week. ([BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026))
+
+**Applied today**
+- Our current style already matches this; kept split-screen with Dr. Swordfish, parkour / runner / marbles bottoms, Poppins + Montserrat captions, direct one-line hooks and a comment question at the end.
+
 ## 2026-12-05: no new caption/format guidance; no change to shorts
 **Found**
 - Searches for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (OpusClip, revid.ai, FluxNote, virvid, Miraflow, Pippit) and Epidemic Sound's 2026 trend predictions; nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/youtube-shorts-text-on-screen-format-2026), [revid.ai](https://www.revid.ai/blog/the-anatomy-of-a-viral-short-2026))

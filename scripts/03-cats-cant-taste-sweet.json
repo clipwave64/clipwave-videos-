@@ -1,0 +1,82 @@
+{
+  "slug": "03-cats-cant-taste-sweet",
+  "category": "ANIMAL FACT",
+  "theme": "#a855f7",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Your cat can't taste sugar at all.",
+      "emoji": "🐱"
+    },
+    {
+      "text": "To taste sweetness, your tongue needs a sweet receptor made of two protein parts.",
+      "emoji": "👅"
+    },
+    {
+      "text": "In two thousand five, scientists at the Monell Chemical Senses Center in Philadelphia looked at the cat's genes.",
+      "emoji": "🧬"
+    },
+    {
+      "text": "They found that the gene for one of those two parts is broken.",
+      "emoji": "🔧"
+    },
+    {
+      "text": "A chunk of two hundred forty seven DNA letters is missing from it.",
+      "emoji": "✂️"
+    },
+    {
+      "text": "So that protein never gets made, and the sweet receptor can't form.",
+      "emoji": "🚫"
+    },
+    {
+      "text": "The same broken gene turned up in tigers and cheetahs too.",
+      "emoji": "🐯"
+    },
+    {
+      "text": "And back in the nineteen seventies, lions, leopards and jaguars also ignored sweet treats.",
+      "emoji": "🦁"
+    },
+    {
+      "text": "Scientists think losing it didn't cost them much, because cats are strict meat eaters.",
+      "emoji": "🥩"
+    },
+    {
+      "text": "A twenty twelve study found other carnivores lost sweet taste too.",
+      "emoji": "🔬"
+    },
+    {
+      "text": "Including sea lions, dolphins, spotted hyenas and some otters.",
+      "emoji": "🐬"
+    },
+    {
+      "text": "But dogs, ferrets and giant pandas still have a working sweet gene.",
+      "emoji": "🐶"
+    },
+    {
+      "text": "So a dog can enjoy something sweet, while a cat simply can't taste it.",
+      "emoji": "🍰"
+    },
+    {
+      "text": "If your cat licks your ice cream, it isn't chasing the sugar.",
+      "emoji": "🍦"
+    },
+    {
+      "text": "What's the strangest food your pet has ever tried to steal?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Your cat can't taste sugar at all 🐱",
+  "caption": "Cats have a broken copy of the gene for the sweet taste receptor, found by Monell Center scientists in 2005. Tigers and cheetahs share it, and sea lions and dolphins lost sweet taste too.",
+  "hashtags": [
+    "#animals",
+    "#animalfacts",
+    "#cats",
+    "#catfacts",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
