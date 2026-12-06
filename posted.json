@@ -1643,6 +1643,39 @@
       ],
       "metricool_id": 455093581,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-07T10:00",
+      "slug": "01-galileo-probe-dives-jupiter",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 456101049,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-07T12:00",
+      "slug": "02-first-traffic-light-exploded",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 456101072,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-07T18:00",
+      "slug": "03-cats-cant-taste-sweet",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 456101096,
+      "status": "scheduled"
     }
   ]
 }
