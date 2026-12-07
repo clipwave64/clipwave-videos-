@@ -2,6 +2,16 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-07: same caption guidance; no change to shorts; new Mercury long-form scene set
+**Found**
+- Today's search for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (revid.ai, Pippit, OpusClip, FluxNote, BlitzCut, Miraflow, virvid, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026))
+- Fact pages read today: [Wikipedia: SpaceX COTS Demo Flight 1](https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1), [Space.com: wheel of cheese launched](https://www.space.com/10459-wheel-cheese-launched-space-private-spacecraft.html), [collectSPACE: Dragon recovery and cheese](https://www.collectspace.com/news/news-121010a-spacex-cots-demo-1-recovery-cheese-wheel.html), [Britannica: Dec 8](https://www.britannica.com/on-this-day/December-8), [royal.uk: Mary, Queen of Scots](https://www.royal.uk/mary-queen-scots-r1542-1567), [History.com: Mary born](https://www.history.com/this-day-in-history/December-8/mary-queen-of-scots-born), [Britannica Kids: Mary](https://kids.britannica.com/students/article/Mary-Queen-of-Scots/275717), [Smithsonian: chickadee memory](https://www.smithsonianmag.com/smart-news/black-capped-chickadees-are-masters-of-memory-and-scientists-are-finding-out-why-180984064/), [NPR: chickadee barcodes](https://www.npr.org/2024/04/05/1198909635/chickadee-bird-brain-memory-brain-pattern-food), [Audubon: chickadee brain cells](https://audubon.org/news/the-black-capped-chickadee-can-swap-old-brain-cells-new-ones), [UAF: Alaska chickadees](https://uaf.edu/news/archives/news-archives-2010-2021/alaska-chickadees-are-brainy-birds.php). Disputed/unsourced bits avoided: the Stewart-to-Stuart spelling (only "reportedly") cut for length, Mary's execution left out, neuron replacement told as "thinks ... may", no exact seed count or memory duration for chickadees.
+
+**Applied**
+- No change to the shorts engine. Timely angles: Dragon's first flight anniversary Dec 8; Mary, Queen of Scots born Dec 8; winter food caching.
+- Bottoms: parkour / runner / marbles; voices am_adam / bm_george / af_heart; video 2 uses poppins.
+- Long-form: Mercury (BepiColombo entered Mercury orbit on 21 Nov 2026), new `longform/engine/scenes_mercury.py`.
+
 ## 2026-12-06: same caption guidance (bold sans, white + black stroke, 2-5 word blocks); no change to shorts
 **Found**
 - Searches for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides as recent days (OpusClip, revid.ai, FluxNote, virvid, Miraflow, Pippit). BlitzCut's 2026 caption guide (May 2026) again recommends bold sans-serif (Montserrat/Poppins/Anton), white text with a thin black stroke, 2-5 word blocks or word-by-word, placed mid-frame away from the bottom 20% and right edge. Nothing new or dated this week. ([BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026))
