@@ -1676,6 +1676,39 @@
       ],
       "metricool_id": 456101096,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-08T10:00",
+      "slug": "01-dragon-cheese-orbit",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 457252511,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-08T12:00",
+      "slug": "02-mary-queen-six-days-old",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 457252538,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-08T18:00",
+      "slug": "03-chickadee-memory-barcodes",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 457252594,
+      "status": "scheduled"
     }
   ]
 }
