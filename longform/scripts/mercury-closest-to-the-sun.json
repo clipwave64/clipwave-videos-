@@ -1,0 +1,282 @@
+{
+  "slug": "mercury-closest-to-the-sun",
+  "title": "Mercury: The Shrinking Planet Closest to the Sun | Space Documentary",
+  "voice": "am_michael",
+  "speed": 0.94,
+  "chapters": [
+    {
+      "name": "Intro",
+      "scenes": [
+        {
+          "visual": "mercury_closeup",
+          "lines": [
+            "There is a planet where the Sun can rise, stop, slip back below the horizon, and then rise again.",
+            "Where daytime is hot enough to melt lead, yet there may be ice hiding in the shadows.",
+            "A planet that is slowly shrinking, wrinkling like a drying apple.",
+            "It is the closest planet to the Sun, and one of the hardest places in the solar system to reach.",
+            "Only three spacecraft have ever gone there, and the newest one arrived just a few weeks ago.",
+            "This is Mercury, the smallest planet of all.",
+            "So let's fly toward the Sun, and find out what makes this little world so strange."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Smallest Planet",
+      "scenes": [
+        {
+          "visual": "mercury_scale",
+          "lines": [
+            "Mercury is tiny. It is about four thousand eight hundred and eighty kilometers wide.",
+            "That's a little more than one third the width of Earth.",
+            "It is only slightly bigger than our own Moon.",
+            "Two of the solar system's moons, Jupiter's Ganymede and Saturn's Titan, are actually wider than Mercury.",
+            "But Mercury is no lightweight. It is the second densest planet, after Earth.",
+            "Mercury has no moons and no rings. It travels around the Sun completely alone."
+          ],
+          "callout": "Only slightly bigger than our Moon"
+        },
+        {
+          "visual": "mercury_closeup",
+          "lines": [
+            "From a distance, Mercury looks a lot like our Moon.",
+            "It's a grey, rocky ball, covered in craters from billions of years of impacts.",
+            "There is no real atmosphere to burn up incoming rocks, and no weather to erase the scars.",
+            "Instead it has an exosphere, an incredibly thin layer of atoms like oxygen, sodium, hydrogen, helium and potassium.",
+            "Its axis is tilted only about two degrees, so Mercury has no real seasons."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Fastest Year",
+      "scenes": [
+        {
+          "visual": "mercury_orbit",
+          "lines": [
+            "Mercury orbits the Sun at an average distance of about fifty eight million kilometers.",
+            "That's only about four tenths of Earth's distance. Sunlight gets there in just over three minutes.",
+            "It is also the fastest planet. A year on Mercury lasts only eighty eight Earth days.",
+            "Its orbit is the most stretched out of any planet.",
+            "At its farthest, Mercury is about one and a half times farther from the Sun than at its closest.",
+            "It swings from about forty six million kilometers out to almost seventy million."
+          ],
+          "callout": "1 year = 88 Earth days"
+        },
+        {
+          "visual": "mercury_closest",
+          "lines": [
+            "Here's a fact that surprises a lot of people.",
+            "Ask which planet is closest to Earth, and most of us would say Venus.",
+            "Venus does come closest at its nearest point. But averaged over time, the answer changes.",
+            "In twenty nineteen, a team writing in Physics Today worked out the average distances.",
+            "Venus averages about one point one four times the Earth to Sun distance away from us.",
+            "Mercury averages just one point zero four.",
+            "Because Mercury hugs the Sun, it never gets very far from anyone.",
+            "In fact, on average, Mercury is the closest planet to every other planet in the solar system, even Neptune."
+          ],
+          "callout": "Closest planet on average: Mercury"
+        }
+      ]
+    },
+    {
+      "name": "A Very Strange Day",
+      "scenes": [
+        {
+          "visual": "mercury_spin",
+          "lines": [
+            "Mercury spins slowly. One turn on its axis takes about fifty nine Earth days.",
+            "That spin is locked to its orbit in a special rhythm.",
+            "Mercury spins exactly three times for every two trips around the Sun.",
+            "Put those two motions together, and something weird happens.",
+            "From sunrise to the next sunrise, one full day on Mercury lasts one hundred and seventy six Earth days.",
+            "That is just over two Mercury years. A single day is longer than two of its years."
+          ],
+          "callout": "1 day = 176 Earth days"
+        },
+        {
+          "visual": "mercury_sunrise",
+          "lines": [
+            "Now imagine standing on Mercury's surface.",
+            "The sky is black, even in the daytime, because there is almost no air to scatter the light.",
+            "The Sun looks more than three times bigger than it does from Earth.",
+            "And its light can be up to seven times brighter.",
+            "Near its closest point to the Sun, Mercury's orbital speed briefly outruns its spin.",
+            "So from some places on the surface, the Sun rises, stops, sets back down, and then rises again.",
+            "At sunset, the same strange dance can happen in reverse."
+          ],
+          "callout": "Sun looks 3x bigger"
+        },
+        {
+          "visual": "mercury_temps",
+          "lines": [
+            "With those long days and no blanket of air, temperatures go wild.",
+            "In the daytime, the surface reaches about four hundred and thirty degrees Celsius.",
+            "That's hot enough to melt lead and tin.",
+            "But at night, all that heat escapes straight into space.",
+            "The temperature falls to about minus one hundred and eighty degrees Celsius.",
+            "That's a swing of more than six hundred degrees between day and night.",
+            "And yet Mercury is not the hottest planet. That title belongs to Venus, where a thick atmosphere traps the heat."
+          ],
+          "callout": "+430°C by day, -180°C at night"
+        }
+      ]
+    },
+    {
+      "name": "A Giant Iron Heart",
+      "scenes": [
+        {
+          "visual": "mercury_interior",
+          "lines": [
+            "Mercury's biggest secret is on the inside.",
+            "It has a huge metal core, about two thousand and seventy four kilometers in radius.",
+            "That is around eighty five percent of the whole planet's radius.",
+            "For comparison, Earth's core is only a bit more than half of Earth's radius.",
+            "The rocky mantle and crust on top are a thin shell by comparison.",
+            "There is evidence that part of the core is still molten.",
+            "Moving liquid metal may be what gives Mercury a magnetic field.",
+            "It's weak, only about one percent as strong as Earth's, but it's there.",
+            "Why is the core so big? Scientists are still debating.",
+            "One idea is that a giant collision long ago blasted away much of Mercury's original rocky outer layers."
+          ],
+          "callout": "Core = 85% of its radius"
+        },
+        {
+          "visual": "mercury_scarps",
+          "lines": [
+            "That iron heart has been cooling for billions of years.",
+            "As it cools, it contracts, and the whole planet gets smaller.",
+            "The crust can't shrink smoothly, so it cracks and buckles.",
+            "That creates giant cliffs called scarps, hundreds of kilometers long and up to about a mile, or one and a half kilometers, high.",
+            "The MESSENGER spacecraft mapped five thousand nine hundred and thirty four of these ridges and scarps.",
+            "In twenty fourteen, scientists led by Paul Byrne calculated that Mercury has shrunk by as much as seven kilometers in radius.",
+            "Earlier estimates had been just one to two kilometers.",
+            "Mercury really is a planet that is slowly wrinkling."
+          ],
+          "callout": "Shrunk by up to 7 km"
+        }
+      ]
+    },
+    {
+      "name": "Ice Near the Sun",
+      "scenes": [
+        {
+          "visual": "mercury_caloris",
+          "lines": [
+            "Mercury's surface has some huge scars.",
+            "The biggest is the Caloris Basin, about one thousand five hundred and fifty kilometers across.",
+            "It was blasted out by a giant impact early in Mercury's history.",
+            "Mercury also has features found nowhere else, called hollows.",
+            "These are bright, shallow pits that look surprisingly young.",
+            "Scientists think they form as some material in the rock is lost to space."
+          ],
+          "callout": "Caloris Basin: 1,550 km wide"
+        },
+        {
+          "visual": "mercury_ice",
+          "lines": [
+            "Now for the most surprising discovery of all.",
+            "Mercury is the planet closest to the Sun, but it seems to have water ice.",
+            "Because Mercury barely tilts, the floors of some deep craters near its poles never see sunlight.",
+            "They stay in permanent shadow, and stay incredibly cold.",
+            "In twenty twelve, NASA announced that MESSENGER's data strongly supported water ice in these polar craters.",
+            "In many places, the ice seems to be covered by a dark layer.",
+            "Scientists think that dark material may contain organic compounds.",
+            "So on the planet nearest the Sun, there may be ice hiding just out of reach of the light."
+          ],
+          "callout": "Ice in permanent shadow"
+        }
+      ]
+    },
+    {
+      "name": "Hard to Reach",
+      "scenes": [
+        {
+          "visual": "mercury_transfer",
+          "lines": [
+            "Mercury is close to us on average, so why has it had so few visitors?",
+            "The problem is the Sun's gravity.",
+            "As a spacecraft falls toward the Sun, it speeds up, like a car rolling downhill.",
+            "By the time it reaches Mercury, it would be going too fast to be captured into orbit.",
+            "So missions have to shed energy, using flybys of planets to slow down.",
+            "That's why trips to Mercury can take about as long as trips to Jupiter, even though Jupiter is far more distant."
+          ]
+        },
+        {
+          "visual": "mariner10_flyby",
+          "lines": [
+            "The first visitor was NASA's Mariner ten.",
+            "It reached Mercury in just one hundred and forty seven days, and flew past three times in nineteen seventy four and seventy five.",
+            "Those repeat visits were possible thanks to an orbit suggested by the Italian scientist Giuseppe Colombo, known as Bepi.",
+            "Mariner ten only ever saw one side of the planet lit up, so it mapped less than half of the surface."
+          ],
+          "callout": "Mariner 10, 1974-75"
+        },
+        {
+          "visual": "messenger_orbit",
+          "lines": [
+            "The second was NASA's MESSENGER.",
+            "It launched in two thousand four, and needed years of flybys before it could slip into orbit in March twenty eleven.",
+            "It was the first spacecraft ever to orbit Mercury.",
+            "Over four years it circled the planet more than four thousand times, mapping the whole surface.",
+            "It found the ice, the hollows, the shrinking, and surprising amounts of elements like sulfur, potassium and sodium.",
+            "When its fuel ran out, it crashed into Mercury on April thirtieth, twenty fifteen, at more than fourteen thousand kilometers per hour."
+          ],
+          "callout": "MESSENGER, 2011-2015"
+        }
+      ]
+    },
+    {
+      "name": "BepiColombo Arrives",
+      "scenes": [
+        {
+          "visual": "bepi_journey",
+          "lines": [
+            "The third visitor is here right now.",
+            "BepiColombo is a joint mission between the European Space Agency and Japan's space agency, JAXA, named in honor of Bepi Colombo.",
+            "It launched in twenty eighteen, and spent about eight years on a winding path through the inner solar system.",
+            "Along the way it made one flyby of Earth, two of Venus, and six of Mercury, all to slow down."
+          ],
+          "callout": "9 flybys to slow down"
+        },
+        {
+          "visual": "bepi_arrival",
+          "lines": [
+            "On November twenty first, twenty twenty six, BepiColombo entered orbit around Mercury.",
+            "It was a tense moment. A software glitch ended one engine burn early, and the spacecraft went into safe mode.",
+            "It ended up in a longer orbit than planned, but ESA says the mission is safe and on track.",
+            "BepiColombo is really two orbiters travelling together.",
+            "Europe's Mercury Planetary Orbiter will study the surface and interior.",
+            "Japan's Mio will study Mercury's magnetic field and its surroundings.",
+            "The two are planned to separate around December ninth and tenth, and the main science phase should start in April twenty twenty seven."
+          ],
+          "callout": "Two orbiters, one mission"
+        },
+        {
+          "visual": "mercury_closeup",
+          "lines": [
+            "BepiColombo will try to answer some big questions.",
+            "Why is Mercury's core so huge? How much ice is really hiding at the poles?",
+            "And how does a tiny planet so close to the Sun keep its magnetic field?",
+            "Mercury may be small, but it holds clues to how all the rocky planets formed, including our own.",
+            "So, what do you think BepiColombo will discover first? Tell me in the comments.",
+            "And if you enjoyed this trip to the Sun's closest neighbor, subscribe for more journeys across the solar system."
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "Mercury is the smallest planet and the closest to the Sun, and right now a new spacecraft, ESA and JAXA's BepiColombo, has just arrived there. In this documentary we explore how small Mercury is, its fast 88-day year and stretched orbit, why it is the closest planet to Earth on average, its 3-to-2 spin and 176-day solar day where the Sun can rise twice, its wild temperatures, its giant iron core and weak magnetic field, how the planet is shrinking and wrinkling into giant scarps, the Caloris Basin and hollows, water ice in permanently shadowed polar craters, why Mercury is so hard to reach, the Mariner 10 and MESSENGER missions, and BepiColombo's arrival in November 2026.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Mercury Facts; ESA, Meet Mercury; ESA, Why does it take so long to get to Mercury?; ESA, Latest updates: BepiColombo's arrival at Mercury (Nov 2026); Physics Today, Venus is not Earth's closest neighbor (Stockman, Monroe & Cordner, 2019); Space.com, Tiny planet Mercury is shrinking fast (Byrne et al., Nature Geoscience 2014); National Geographic, MESSENGER crash and discoveries (2015); NASA, Water ice on Mercury (MESSENGER, 2012); Wikipedia, BepiColombo.",
+  "tags": [
+    "mercury",
+    "space",
+    "solar system",
+    "bepicolombo",
+    "messenger",
+    "planets",
+    "astronomy",
+    "space documentary",
+    "sun",
+    "esa"
+  ]
+}
