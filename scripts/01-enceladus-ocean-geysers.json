@@ -1,0 +1,82 @@
+{
+  "slug": "01-enceladus-ocean-geysers",
+  "category": "SPACE FACT",
+  "theme": "#0ea5e9",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "One of Saturn's tiny moons is spraying its hidden ocean into space.",
+      "emoji": "🌊"
+    },
+    {
+      "text": "It's called Enceladus, and it's only about five hundred kilometers wide.",
+      "emoji": "🌑"
+    },
+    {
+      "text": "It has the whitest surface of anything in our solar system.",
+      "emoji": "❄️"
+    },
+    {
+      "text": "Its surface sits at about minus two hundred degrees Celsius.",
+      "emoji": "🥶"
+    },
+    {
+      "text": "In two thousand five, NASA's Cassini spacecraft spotted jets of water at its south pole.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "They shoot out of long cracks nicknamed the tiger stripes.",
+      "emoji": "🐯"
+    },
+    {
+      "text": "The spray leaves at around eight hundred miles per hour.",
+      "emoji": "💨"
+    },
+    {
+      "text": "So much ice escapes that it feeds Saturn's E ring.",
+      "emoji": "💍"
+    },
+    {
+      "text": "Gravity measurements showed the water comes from a global ocean under the ice.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "At the south pole, the ice may be just one to five kilometers thick.",
+      "emoji": "🧊"
+    },
+    {
+      "text": "Tiny silica grains hint at hot water vents on its seafloor.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "In twenty twenty three, scientists found phosphorus in its ice grains, a key ingredient for life.",
+      "emoji": "🧪"
+    },
+    {
+      "text": "Its ocean seems to hold at least a hundred times more phosphorus than Earth's.",
+      "emoji": "📈"
+    },
+    {
+      "text": "No life has been found there, and that question is still wide open.",
+      "emoji": "❓"
+    },
+    {
+      "text": "Should we send a probe to fly through those geysers again?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "This tiny moon sprays its hidden ocean into space 🌊",
+  "caption": "Saturn's moon Enceladus shoots jets of water from cracks at its south pole, fed by a global ocean under the ice. In 2023 scientists found phosphorus in the spray, a key ingredient for life.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#saturn",
+    "#enceladus",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

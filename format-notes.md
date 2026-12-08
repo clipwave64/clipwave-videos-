@@ -2,6 +2,16 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-08: same caption guidance; no change to shorts; new Mercury long-form scene set
+**Found**
+- Today's searches for faceless Shorts caption/format trends (Dec 2026) again returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid, Anijam, ShortGenius); nothing new or dated on captions, layout or length. ([OpusClip faceless playbook](https://opus.pro/blog/faceless-creator-playbook-2026), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/tiktok-caption-trends-2026))
+- Fact pages read today: [NASA: Enceladus](https://science.nasa.gov/saturn/moons/enceladus), [JPL: phosphates in Enceladus ocean](https://www.jpl.nasa.gov/news/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/), [National Geographic: Ada Lovelace](https://www.nationalgeographic.com/history/history-magazine/article/this-countess-of-computing-wrote-the-first-computer-program), [Wikipedia: Note G](https://en.wikipedia.org/wiki/Note_G), [Wikipedia: Arctic fox](https://en.wikipedia.org/wiki/Arctic_fox), [RCI: Arctic fox Svalbard to Canada](https://www.rcinet.ca/eye-on-the-arctic/2019/06/27/arctic-fox-migration-svalbard-canada-greenland-research-norway/), [Guinness: longest journey by a fox](https://www.guinnessworldrecords.com/world-records/582734-longest-journey-by-a-fox); Mercury long-form: [NASA Mercury facts](https://science.nasa.gov/mercury/facts), [ESA: Meet Mercury](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Meet_Mercury), [ESA: BepiColombo arrival updates](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury), [Physics Today: Venus is not Earth's closest neighbor](https://physicstoday.aip.org/opinion/venus-is-not-earths-closest-neighbor), [Space.com: Mercury shrinking](https://www.space.com/25102-planet-mercury-shrinking-fast.html).
+
+**Applied**
+- No change to the shorts engine. Timely angles: Ada Lovelace's birthday Dec 10; winter Arctic animals.
+- Bottoms: marbles / parkour / runner; voices am_michael / af_bella / am_adam; video 3 uses poppins.
+- Long-form: Mercury (BepiColombo's two orbiters separate Dec 9-10), new `longform/engine/scenes_mercury.py` (the 12-07 Mercury attempt was never committed).
+
 ## 2026-12-07: same caption guidance; no change to shorts; new Mercury long-form scene set
 **Found**
 - Today's search for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (revid.ai, Pippit, OpusClip, FluxNote, BlitzCut, Miraflow, virvid, Epidemic Sound); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026))

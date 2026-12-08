@@ -1,0 +1,82 @@
+{
+  "slug": "02-ada-lovelace-first-program",
+  "category": "TECH FACT",
+  "theme": "#a855f7",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first computer program was written about a century before electronic computers existed.",
+      "emoji": "💻"
+    },
+    {
+      "text": "Its author was Ada Lovelace, born in London on December tenth, eighteen fifteen.",
+      "emoji": "🎂"
+    },
+    {
+      "text": "Her father was the famous poet Lord Byron, but she never knew him.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Her mother made sure Ada studied math and science.",
+      "emoji": "📐"
+    },
+    {
+      "text": "At seventeen, Ada met inventor Charles Babbage and saw his calculating machine.",
+      "emoji": "⚙️"
+    },
+    {
+      "text": "Babbage then designed the Analytical Engine, which would run on punched cards.",
+      "emoji": "🃏"
+    },
+    {
+      "text": "Ada translated an article about it and added notes much longer than the article.",
+      "emoji": "✍️"
+    },
+    {
+      "text": "They were published in eighteen forty three, signed only with her initials.",
+      "emoji": "🔤"
+    },
+    {
+      "text": "Her Note G showed step by step how the engine could calculate Bernoulli numbers.",
+      "emoji": "🔢"
+    },
+    {
+      "text": "It's often called the first published computer program.",
+      "emoji": "🏆"
+    },
+    {
+      "text": "She saw machines could handle music or letters, not just numbers.",
+      "emoji": "🎵"
+    },
+    {
+      "text": "The engine was never built, so her program never ran in her lifetime.",
+      "emoji": "🚫"
+    },
+    {
+      "text": "Modern checks found two values swapped, so it also contained one of the first bugs.",
+      "emoji": "🐛"
+    },
+    {
+      "text": "In nineteen seventy nine, a programming language was named Ada in her honor.",
+      "emoji": "🖥️"
+    },
+    {
+      "text": "Would you have believed in computers in eighteen forty three?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first computer program was written in 1843 💻",
+  "caption": "Ada Lovelace, born 10 December 1815, published notes on Charles Babbage's Analytical Engine in 1843. Her Note G is often called the first published computer program, even though the machine was never built.",
+  "hashtags": [
+    "#history",
+    "#tech",
+    "#adalovelace",
+    "#coding",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
