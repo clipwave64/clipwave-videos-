@@ -2,6 +2,15 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-09: same caption guidance; no change to shorts
+**Found**
+- Today's search for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (revid.ai, OpusClip, Pippit, FluxNote, BlitzCut, Epidemic Sound, ShortGenius, Anijam, virvid, Miraflow); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
+- Fact pages read today: [ETHW: Reception of Transatlantic Radio Signals, 1901](https://ethw.org/Milestones%3AReception_of_Transatlantic_Radio_Signals%2C_1901), [History.com: Marconi sends first Atlantic wireless transmission](https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission), [Canadian Encyclopedia: Marconi](https://thecanadianencyclopedia.ca/en/article/guglielmo-marconi), [Oxford History of Science Museum: Atlantic crossing](https://www.mhs.ox.ac.uk/marconi/exhibition/atlanticcrossing.html), [USGS: How big are Hawaiian volcanoes](https://www.usgs.gov/faqs/how-big-are-hawaiian-volcanoes), [Britannica: Mauna Kea](https://www.britannica.com/place/Mauna-Kea), [USGS: Mauna Kea will erupt again](https://usgs.gov/volcanoes/mauna-kea/science/mauna-kea-will-erupt-again), [UH Hilo Maunakea visitor info](https://hilo.hawaii.edu/maunakea/visitor-information/brochure), [The Conversation: the decoy effect](https://theconversation.com/the-decoy-effect-how-you-are-influenced-to-choose-without-really-knowing-it-111259), [Wikipedia: Decoy effect](https://en.wikipedia.org/wiki/Decoy_effect). Disputed bits handled: Marconi's reception told with the doubts (weak signal, Kemp only witness); Everest compared by height above sea level (as USGS does), no telescope count for Mauna Kea; decoy effect told with the caveat that later studies found it weaker in some real shopping.
+
+**Applied**
+- No change to the shorts engine. Timely angles: 125th anniversary of Marconi's transatlantic signal (Dec 12); International Mountain Day (Dec 11); holiday shopping prices.
+- Bottoms: runner / marbles / parkour; voices bm_george / af_heart / am_michael; video 1 uses poppins.
+
 ## 2026-12-08: same caption guidance; no change to shorts; new Mercury long-form scene set
 **Found**
 - Today's searches for faceless Shorts caption/format trends (Dec 2026) again returned the same vendor guides already logged (OpusClip, revid.ai, Pippit, FluxNote, BlitzCut, virvid, Anijam, ShortGenius); nothing new or dated on captions, layout or length. ([OpusClip faceless playbook](https://opus.pro/blog/faceless-creator-playbook-2026), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/tiktok-caption-trends-2026))

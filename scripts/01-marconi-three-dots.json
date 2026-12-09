@@ -1,0 +1,74 @@
+{
+  "slug": "01-marconi-three-dots",
+  "category": "HISTORY FACT",
+  "theme": "#0ea5e9",
+  "voice": "bm_george",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "One hundred twenty five years ago this week, a radio signal crossed the Atlantic for the first time.",
+      "emoji": "📻"
+    },
+    {
+      "text": "On December twelfth, nineteen oh one, the message was one letter: S, three quick dots in Morse code.",
+      "emoji": "✉️"
+    },
+    {
+      "text": "It flew from Cornwall, England, to Newfoundland, about three thousand five hundred kilometers.",
+      "emoji": "📍"
+    },
+    {
+      "text": "Guglielmo Marconi, the man behind it, was only twenty seven.",
+      "emoji": "🧑‍🔬"
+    },
+    {
+      "text": "The wind wrecked his balloons and blew one kite away.",
+      "emoji": "🌬️"
+    },
+    {
+      "text": "So he flew another kite, trailing a long wire as his antenna.",
+      "emoji": "🪁"
+    },
+    {
+      "text": "He listened through a telephone earpiece and asked: can you hear anything, Mr Kemp?",
+      "emoji": "🎧"
+    },
+    {
+      "text": "Experts doubted it: the signal was too weak to print, and Kemp was the only witness.",
+      "emoji": "🤔"
+    },
+    {
+      "text": "Many thought Earth's curve would block radio waves after a few hundred kilometers.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "Today we know the waves bounced off a charged layer high in the sky.",
+      "emoji": "⚡"
+    },
+    {
+      "text": "Two months later, Marconi picked up signals on a ship far out at sea.",
+      "emoji": "🚢"
+    },
+    {
+      "text": "In nineteen oh nine, he shared the Nobel Prize in Physics.",
+      "emoji": "🏅"
+    },
+    {
+      "text": "Would you have believed a message of just three dots?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first radio signal across the Atlantic was 3 dots 📻",
+  "caption": "On 12 December 1901, Guglielmo Marconi heard the Morse letter S, sent from Poldhu in Cornwall, on Signal Hill in Newfoundland, about 3,500 km away. His antenna was a wire hanging from a kite.",
+  "hashtags": [
+    "#history",
+    "#historyfacts",
+    "#marconi",
+    "#radio",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
