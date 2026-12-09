@@ -1752,6 +1752,39 @@
       "type": "long-form video",
       "metricool_id": 458933123,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-10T10:00",
+      "slug": "01-marconi-three-dots",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 460372088,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-10T12:00",
+      "slug": "02-mauna-kea-tallest-mountain",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 460372106,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-10T18:00",
+      "slug": "03-decoy-effect-pricing",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 460372121,
+      "status": "scheduled"
     }
   ]
 }
