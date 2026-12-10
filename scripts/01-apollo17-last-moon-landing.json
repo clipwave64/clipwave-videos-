@@ -1,0 +1,78 @@
+{
+  "slug": "01-apollo17-last-moon-landing",
+  "category": "SPACE FACT",
+  "theme": "#6366f1",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The last time humans landed on the Moon was fifty four years ago this week.",
+      "emoji": "🌕"
+    },
+    {
+      "text": "On December eleventh, nineteen seventy two, Apollo seventeen's lander touched down in a valley called Taurus-Littrow.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "Gene Cernan and Jack Schmitt walked on the surface, while Ron Evans circled above in the command module.",
+      "emoji": "👨‍🚀"
+    },
+    {
+      "text": "Schmitt was a geologist, the first trained scientist to walk on the Moon.",
+      "emoji": "🪨"
+    },
+    {
+      "text": "They stayed for about seventy five hours, the longest of any Apollo landing.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "Their electric rover carried them about twenty two miles across the valley.",
+      "emoji": "🚙"
+    },
+    {
+      "text": "When a fender broke off, they patched it with maps, tape and clamps.",
+      "emoji": "🗺️"
+    },
+    {
+      "text": "Then Schmitt spotted something nobody expected and shouted, there is orange soil!",
+      "emoji": "🟠"
+    },
+    {
+      "text": "Back on Earth, scientists found it was made of tiny glass beads from ancient volcanic fountains.",
+      "emoji": "🌋"
+    },
+    {
+      "text": "The crew brought home about two hundred fifty pounds of rock and soil.",
+      "emoji": "🎒"
+    },
+    {
+      "text": "Before climbing back in, Cernan said they would leave as they came, with peace and hope for all mankind.",
+      "emoji": "🕊️"
+    },
+    {
+      "text": "No human has stood on the Moon since then.",
+      "emoji": "👣"
+    },
+    {
+      "text": "NASA's Artemis program now plans to send astronauts back.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "Would you volunteer to be the next person on the Moon?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The last Moon landing was 54 years ago this week 🌕",
+  "caption": "On 11 December 1972, Apollo 17 landed in the Taurus-Littrow valley. Geologist Jack Schmitt found orange soil made of volcanic glass beads, and nobody has walked on the Moon since.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#apollo17",
+    "#moon",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

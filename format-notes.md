@@ -2,6 +2,15 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-10: same caption guidance; no change to shorts
+**Found**
+- Today's search for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (revid.ai, OpusClip, FluxNote, Pippit, BlitzCut, Epidemic Sound, ShortGenius, Anijam, virvid, Miraflow); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
+- Fact pages read today: [NASA: 50 years ago, Apollo 17 lands at Taurus-Littrow](https://www.nasa.gov/feature/50-years-ago-apollo-17-lands-at-taurus-littrow), [NSSDC: Apollo 17](https://nssdc.gsfc.nasa.gov/planetary//lunar/apollo17info.html), [UTMSI: Juggling five jobs from behind](https://utmsi.utexas.edu/science-and-the-sea/print-article/juggling-five-jobs-from-behind/), [National Geographic: fish that lives in a sea cucumber's bum](https://www.nationalgeographic.com/science/article/how-this-fish-survives-in-a-sea-cucumbers-bum), [Smithsonian: why do we get prune fingers](https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/), [Popular Science: why fingers wrinkle](https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/), [NPR: why fingers wrinkle](https://www.npr.org/sections/thetwo-way/2011/06/29/137506950/why-do-fingers-wrinkle-when-they-get-wet). Disputed bits handled: the grip/tread idea told as "some scientists think" with the 2014 study that found no advantage; sea-cucumber nutrient absorption through the anus (new, unconfirmed) left out.
+
+**Applied**
+- No change to the shorts engine. Timely angle: Apollo 17 landed 11 Dec 1972 (54th anniversary on the posting day).
+- Bottoms: parkour / runner / marbles; voices af_bella / am_adam / bm_george; video 1 uses poppins.
+
 ## 2026-12-09: same caption guidance; no change to shorts
 **Found**
 - Today's search for faceless Shorts caption/format trends (Dec 2026) returned the same vendor guides already logged (revid.ai, OpusClip, Pippit, FluxNote, BlitzCut, Epidemic Sound, ShortGenius, Anijam, virvid, Miraflow); nothing new or dated on captions, layout or length. ([OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026), [BlitzCut](https://blitzcutai.com/blog/best-caption-style-youtube-shorts-2026))
