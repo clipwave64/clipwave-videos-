@@ -2,13 +2,13 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
-## 2026-12-11: word-by-word captions confirmed; no change to shorts
+## 2026-12-11: word-by-word captions confirmed; long-word caption fix
 **Found**
 - revid.ai's "Anatomy of a Viral Short in 2026" (updated 6 Nov 2026) still recommends word-by-word animated captions for voiceover videos, a hook of about the first 10-15 words, and cutting any line a visual can carry; nothing new on layout, fonts or colors. Other results were the same vendor guides already logged (OpusClip, Pippit, ShortGenius, virvid, Epidemic Sound). ([revid.ai](https://www.revid.ai/blog/the-anatomy-of-a-viral-short-2026), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))
 - Fact pages read today: [EBSCO: Michelson measures the diameter of a star](https://www.ebsco.com/research-starters/history/michelson-measures-diameter-star), [Wikipedia: Michelson stellar interferometer](https://en.wikipedia.org/wiki/Michelson_stellar_interferometer), [Wikipedia: Betelgeuse](https://en.wikipedia.org/wiki/Betelgeuse), [Science News: shrimps spew bubbles as hot as the sun](https://www.sciencenews.org/article/shrimps-spew-bubbles-hot-sun), [Science News: snapping shrimp whip up a riot of bubbles](https://www.sciencenews.org/article/snapping-shrimp-whip-riot-bubbles), [Univ. of Twente: sound and light of the snapping shrimp](https://pofv2.tmp.utwente.nl/research/turbulencebubbles/snappingshrimp), [UTMSI: snapping shrimp](https://utmsi.utexas.edu/science-and-the-sea/radio-program/snapping-shrimp/), [Illinois Extension: poinsettia](https://extension.illinois.edu/blogs/hort-home-landscape/2016-12-09-plant-week-poinsettia), [WSU Extension: poinsettias](https://extension.wsu.edu/yakima/2025/12/13/poinsettias/), [Clemson HGIC](https://hgic.clemson.edu/?p=11674). Hedged: Great Dimming cause told as "astronomers think" dust; shrimp bubble temperature as "may get as hot as".
 
 **Applied**
-- No engine change: our captions are already word-by-word, hooks kept to one short sentence. Bottoms varied: parkour (Betelgeuse), runner (pistol shrimp), marbles (poinsettia). Topics tied to dates: National Poinsettia Day (12 Dec) and the 106th anniversary of the Betelgeuse measurement (13 Dec).
+- Captions already word-by-word, hooks kept to one short sentence. Small engine fix (make_video.py): a caption chunk with one word wider than the safe area (e.g. SHRIMPOLUMINESCENCE) now shrinks its font instead of running off both edges; tested on the pistol-shrimp render. Bottoms varied: parkour (Betelgeuse), runner (pistol shrimp), marbles (poinsettia). Topics tied to dates: National Poinsettia Day (12 Dec) and the 106th anniversary of the Betelgeuse measurement (13 Dec).
 
 ## 2026-12-10: same caption guidance; no change to shorts
 **Found**
