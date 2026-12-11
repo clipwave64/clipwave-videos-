@@ -289,6 +289,11 @@ def render(script_path, out_dir):
                 f = ImageFont.truetype(cap_font, int(CAP_SIZE * pop))
                 space = d.textlength(" ", font=f)
                 widths = [d.textlength(w, font=f) for w in txt_words]
+                # shrink the font if a single long word is wider than the safe area
+                if max(widths) > W - 140:
+                    f = ImageFont.truetype(cap_font, max(20, int(CAP_SIZE * pop * (W - 140) / max(widths))))
+                    space = d.textlength(" ", font=f)
+                    widths = [d.textlength(w, font=f) for w in txt_words]
                 # wrap into lines if too wide
                 lines, line, lw_ = [], [], 0
                 for i, wdt in enumerate(widths):

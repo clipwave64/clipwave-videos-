@@ -1,0 +1,74 @@
+{
+  "slug": "01-betelgeuse-first-star-measured",
+  "category": "SPACE FACT",
+  "theme": "#ef4444",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "There's a star you can see from your window that would swallow Earth if it replaced our Sun.",
+      "emoji": "🔴"
+    },
+    {
+      "text": "It's called Betelgeuse, the red shoulder of Orion, about five hundred and fifty light-years away.",
+      "emoji": "🏹"
+    },
+    {
+      "text": "For centuries, every star looked like a tiny dot, far too small to measure.",
+      "emoji": "✨"
+    },
+    {
+      "text": "That changed on December thirteenth, nineteen twenty, at Mount Wilson in California.",
+      "emoji": "📅"
+    },
+    {
+      "text": "Astronomers Albert Michelson and Francis Pease fitted a beam with mirrors, about six meters long, to a huge telescope.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "By combining starlight from both ends, they measured a disk less than one seventy thousandth of a degree wide.",
+      "emoji": "📐"
+    },
+    {
+      "text": "It was the first time anyone had measured the size of a star other than the Sun.",
+      "emoji": "🥇"
+    },
+    {
+      "text": "Their answer was about three hundred times wider than the Sun, roughly the size of Mars's orbit.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "Today we know Betelgeuse pulses, swelling and shrinking over about four hundred days.",
+      "emoji": "💓"
+    },
+    {
+      "text": "Modern estimates make it even bigger, over six hundred times the Sun's width.",
+      "emoji": "📏"
+    },
+    {
+      "text": "In late twenty nineteen it suddenly dimmed, and astronomers think a cloud of dust was partly to blame.",
+      "emoji": "🌫️"
+    },
+    {
+      "text": "One day it will explode as a supernova, probably sometime in the next hundred thousand years.",
+      "emoji": "💥"
+    },
+    {
+      "text": "Would you want to see it explode in your lifetime?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first star ever measured is a monster 🔴",
+  "caption": "On 13 December 1920, Michelson and Pease measured Betelgeuse at Mount Wilson, the first star other than the Sun to have its size measured. Placed where our Sun is, it would swallow the orbits of Earth and Mars.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#betelgeuse",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
