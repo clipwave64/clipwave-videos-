@@ -575,6 +575,9 @@ def make(visual, dur, occurrence):
     if visual.startswith(("uranus_", "miranda_")) or visual == "voyager_uranus":
         import scenes_uranus
         return scenes_uranus.make(visual, dur, occurrence)
+    if visual.startswith(("pluto_", "nh_")) or visual == "arrokoth":
+        import scenes_pluto
+        return scenes_pluto.make(visual, dur, occurrence)
     if visual.startswith(("mercury_", "mariner10_", "messenger_", "bepi_")):
         import scenes_mercury
         return scenes_mercury.make(visual, dur, occurrence)

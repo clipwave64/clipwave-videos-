@@ -1,0 +1,300 @@
+{
+  "slug": "pluto-frozen-heart",
+  "title": "Pluto: The Dwarf Planet with a Frozen Heart | Space Documentary",
+  "voice": "am_adam",
+  "speed": 0.94,
+  "chapters": [
+    {
+      "name": "Intro",
+      "scenes": [
+        {
+          "visual": "pluto_closeup",
+          "lines": [
+            "Far beyond Neptune, more than three and a half billion miles from the Sun, there is a small, frozen world with a giant heart on its face.",
+            "A world with mountains made of water ice, glaciers made of frozen nitrogen, and a blue sky.",
+            "It was found by a twenty-four-year-old farm boy, named by an eleven-year-old girl, and for seventy-six years it was called the ninth planet.",
+            "Then, one summer day in two thousand six, astronomers voted, and it wasn't a planet anymore.",
+            "Nine years later, a spacecraft finally flew past it, and showed us that this little world is far more alive than anyone expected.",
+            "This is Pluto.",
+            "So let's travel to the edge of the solar system, and find out what makes Pluto so special."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Search for Planet X",
+      "scenes": [
+        {
+          "visual": "pluto_planetx",
+          "lines": [
+            "Our story starts with a rich American named Percival Lowell.",
+            "In nineteen oh six, he began searching for an unseen world beyond Neptune, which he called Planet X.",
+            "He thought its gravity was tugging on the orbit of Uranus.",
+            "Lowell died in nineteen sixteen without finding it, but the observatory he founded in Flagstaff, Arizona, kept looking."
+          ]
+        },
+        {
+          "visual": "pluto_farm",
+          "lines": [
+            "Meanwhile, on a farm near Burdett, Kansas, a young man named Clyde Tombaugh was building his own telescopes.",
+            "He used parts of his father's old Buick, tubing from a grain elevator, and gears from farm machinery.",
+            "In nineteen twenty-eight, a hailstorm destroyed his family's crops, and with it his hopes of paying for college.",
+            "So he sent his careful drawings of Mars and Jupiter to the Lowell Observatory, hoping for some advice.",
+            "Instead, they offered him a job."
+          ],
+          "callout": "Telescope parts: an old Buick axle and farm machinery"
+        },
+        {
+          "visual": "pluto_discovery",
+          "lines": [
+            "In early nineteen twenty-nine, Tombaugh arrived in Flagstaff and began photographing the night sky.",
+            "His job was to take pictures of the same patch of sky a few nights apart, then compare them in a machine called a blink comparator.",
+            "Stars stay in place, but anything closer that moves around the Sun seems to jump back and forth.",
+            "On the afternoon of February eighteenth, nineteen thirty, he saw it: a faint dot that jumped between plates taken on January twenty-third and twenty-ninth.",
+            "He was twenty-four years old, and he had just found a new world."
+          ],
+          "callout": "Found February 18, 1930"
+        }
+      ]
+    },
+    {
+      "name": "A Name from Oxford",
+      "scenes": [
+        {
+          "visual": "pluto_naming",
+          "lines": [
+            "The observatory announced the discovery on March thirteenth, nineteen thirty.",
+            "In Oxford, England, an eleven-year-old girl named Venetia Burney had an idea.",
+            "She suggested Pluto, the Roman god of the underworld, a fitting name for a dark, cold place at the edge of the solar system.",
+            "The astronomers loved it, partly because its first two letters, P and L, are the initials of Percival Lowell.",
+            "But Pluto turned out to be far too small to explain Uranus's orbit.",
+            "Later, better measurements of Neptune's mass, from the Voyager two spacecraft, showed that no Planet X was needed at all.",
+            "Tombaugh had found Pluto because he searched carefully, not because the prediction was right."
+          ],
+          "callout": "Named by Venetia Burney, age 11"
+        }
+      ]
+    },
+    {
+      "name": "A Tiny, Distant World",
+      "scenes": [
+        {
+          "visual": "pluto_scale",
+          "lines": [
+            "So how small is Pluto?",
+            "It is about one thousand four hundred and seventy-seven miles wide, roughly half the width of the United States.",
+            "That makes it only about two thirds as wide as our own Moon, with about one sixth of the Moon's mass."
+          ],
+          "callout": "About 2,377 km wide"
+        },
+        {
+          "visual": "pluto_orbit",
+          "lines": [
+            "Pluto is also incredibly far away, on average about thirty-nine times farther from the Sun than Earth is.",
+            "Sunlight takes about five and a half hours to get there.",
+            "It takes Pluto about two hundred and forty-eight Earth years to go around the Sun once.",
+            "Since its discovery in nineteen thirty, it hasn't even finished half an orbit.",
+            "And its orbit is stretched and tilted, unlike the orbits of the big planets.",
+            "From nineteen seventy-nine to nineteen ninety-nine, Pluto was actually closer to the Sun than Neptune."
+          ],
+          "callout": "1 year = 248 Earth years"
+        },
+        {
+          "visual": "pluto_surface",
+          "lines": [
+            "Standing on Pluto, the Sun would look like a very bright star.",
+            "At noon, it is about nine hundred times dimmer than on Earth, but still around three hundred times brighter than a full Moon.",
+            "The average temperature is around minus three hundred and eighty-seven degrees Fahrenheit, or minus two hundred and thirty-two Celsius.",
+            "And a day on Pluto lasts about one hundred and fifty-three hours, more than six Earth days."
+          ],
+          "callout": "Average: about -232 °C"
+        }
+      ]
+    },
+    {
+      "name": "Pluto and Charon",
+      "scenes": [
+        {
+          "visual": "pluto_charon",
+          "lines": [
+            "In nineteen seventy-eight, astronomers James Christy and Robert Harrington noticed a bump on blurry images of Pluto.",
+            "It was a moon, and it was huge compared with Pluto.",
+            "They named it Charon, after the ferryman of the underworld in Greek myth.",
+            "Christy also liked it because it started with the same letters as his wife Charlene's name.",
+            "Charon is about seven hundred and fifty-four miles wide, about half the size of Pluto.",
+            "The two are locked together, always showing each other the same face.",
+            "Charon goes around Pluto every six point four days, exactly as long as one Pluto day.",
+            "So from one side of Pluto, Charon hangs in the same spot in the sky forever, and from the other side, you would never see it at all."
+          ],
+          "callout": "Charon: about half Pluto's size"
+        },
+        {
+          "visual": "pluto_moons",
+          "lines": [
+            "Pluto has four more, much smaller moons.",
+            "Nix and Hydra were found in two thousand five, then Kerberos and Styx in two thousand eleven and two thousand twelve.",
+            "All five have names linked to the underworld of ancient myth."
+          ],
+          "callout": "5 known moons"
+        }
+      ]
+    },
+    {
+      "name": "The Day Pluto Was Demoted",
+      "scenes": [
+        {
+          "visual": "pluto_kuiper",
+          "lines": [
+            "In the nineteen nineties, astronomers began finding more and more icy objects beyond Neptune.",
+            "It is part of a huge ring of frozen leftovers from the birth of the solar system, called the Kuiper Belt.",
+            "Then in two thousand five, astronomer Mike Brown's team announced a distant world that seemed slightly larger than Pluto.",
+            "Astronomers had to decide what a planet really is."
+          ]
+        },
+        {
+          "visual": "pluto_vote",
+          "lines": [
+            "On August twenty-fourth, two thousand six, at a meeting of the International Astronomical Union in Prague, they voted.",
+            "A planet, they decided, must go around the Sun, be big enough for gravity to pull it into a round shape, and clear the neighborhood around its orbit.",
+            "Pluto passes the first two tests, but not the third.",
+            "So Pluto became a dwarf planet, and the solar system went from nine planets to eight.",
+            "The decision is still debated today, and some scientists argue that Pluto should be called a planet again."
+          ],
+          "callout": "2006: dwarf planet"
+        }
+      ]
+    },
+    {
+      "name": "New Horizons",
+      "scenes": [
+        {
+          "visual": "nh_journey",
+          "lines": [
+            "Just months before that vote, a spacecraft about the size of a grand piano had already left Earth.",
+            "NASA's New Horizons launched on January nineteenth, two thousand six, at about thirty-six thousand miles per hour, the fastest spacecraft ever launched from Earth.",
+            "About a year later it swung past Jupiter, using the giant planet's gravity for an extra push.",
+            "Then it slept for long stretches, waking up now and then for checkups, as it crossed billions of miles of empty space."
+          ],
+          "callout": "Launched January 19, 2006"
+        },
+        {
+          "visual": "nh_flyby",
+          "lines": [
+            "On July fourteenth, two thousand fifteen, after more than nine years in flight, New Horizons flew past Pluto.",
+            "At closest approach, it was only about seven thousand eight hundred miles above the surface.",
+            "Radio signals took more than four hours to cross the gap to Earth, so it took fifteen months to send all the data home.",
+            "And on board, in a small aluminum capsule, was about an ounce of Clyde Tombaugh's ashes, flying past the world he discovered."
+          ],
+          "callout": "Closest approach: July 14, 2015"
+        }
+      ]
+    },
+    {
+      "name": "The Heart of Pluto",
+      "scenes": [
+        {
+          "visual": "pluto_heart",
+          "lines": [
+            "The first close-up pictures stunned the whole world.",
+            "Across Pluto's face was a huge, bright, heart-shaped region, now named Tombaugh Regio after its discoverer.",
+            "The left side of the heart is a vast, smooth plain of frozen nitrogen called Sputnik Planitia.",
+            "In places, this nitrogen ice is thought to be several miles deep."
+          ]
+        },
+        {
+          "visual": "pluto_cells",
+          "lines": [
+            "The plain is broken into giant cells, each about ten to thirty miles across.",
+            "Scientists think the nitrogen ice is slowly churning, like a lava lamp.",
+            "Warmer ice rises up in the middle of each cell, spreads out, cools, and sinks again at the edges.",
+            "That slow churning keeps renewing the surface, and the cells are thought to be less than a million years old.",
+            "There are no impact craters at all on the plain, which tells us its surface is young, in geological terms."
+          ],
+          "callout": "Cells: 10 to 30 miles across"
+        },
+        {
+          "visual": "pluto_mountains",
+          "lines": [
+            "Around the edges of the plain, New Horizons found glaciers of nitrogen ice flowing down from the highlands.",
+            "Water ice is as hard as rock at these temperatures, so it builds Pluto's mountains.",
+            "The tallest of these icy mountains reach about two to three kilometres high.",
+            "Nitrogen ice is softer, and even at minus three hundred and ninety degrees Fahrenheit, it can still slowly creep and flow."
+          ],
+          "callout": "Mountains of water ice"
+        }
+      ]
+    },
+    {
+      "name": "A Blue Sky",
+      "scenes": [
+        {
+          "visual": "pluto_haze",
+          "lines": [
+            "As New Horizons flew past, it looked back at Pluto with the Sun behind it.",
+            "A glowing ring of haze lit up all around the dwarf planet.",
+            "Pluto has a thin atmosphere, mostly nitrogen, with some methane and carbon monoxide.",
+            "Sunlight breaks apart these gases high in the sky and builds tiny haze particles, stacked in many thin layers.",
+            "Those particles scatter blue light, giving Pluto a blue sky.",
+            "As they grow, they drift down and settle on the ground as dark reddish material, helping give parts of Pluto their red-brown color."
+          ],
+          "callout": "Haze layers far above the surface"
+        },
+        {
+          "visual": "pluto_seasons",
+          "lines": [
+            "Pluto's air also changes with its long, stretched orbit.",
+            "When Pluto is closer to the Sun, ices warm up and the atmosphere grows.",
+            "As it moves away and gets colder, much of that atmosphere may freeze and fall back to the ground as snow."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Secrets and Beyond",
+      "scenes": [
+        {
+          "visual": "pluto_interior",
+          "lines": [
+            "There may be an even bigger surprise hiding inside.",
+            "Some scientists think there could be an ocean of liquid water deep beneath Pluto's icy crust.",
+            "It hasn't been confirmed, but the shape and position of the heart give researchers clues that something could lie underneath."
+          ],
+          "callout": "A hidden ocean? Not yet confirmed"
+        },
+        {
+          "visual": "arrokoth",
+          "lines": [
+            "After Pluto, New Horizons kept going, deeper into the Kuiper Belt.",
+            "On January first, two thousand nineteen, it flew past a small object called Arrokoth, about a billion miles beyond Pluto.",
+            "Arrokoth is about twenty-two miles long, made of two lobes stuck together like a flattened snowman.",
+            "It is the most distant object ever explored by a spacecraft."
+          ],
+          "callout": "Arrokoth: most distant object explored"
+        },
+        {
+          "visual": "pluto_closeup",
+          "lines": [
+            "Pluto may not be called a planet anymore, but it turned out to be one of the most surprising worlds we have ever seen.",
+            "A frozen heart that churns like a lava lamp, glaciers of nitrogen, mountains of ice, and a blue sky, billions of miles from home.",
+            "Even today, nearly a hundred years after a farm boy spotted a tiny moving dot, Pluto still has secrets to share.",
+            "So what do you think, should Pluto be a planet again?",
+            "Tell me in the comments, and subscribe for more journeys across our solar system."
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "Pluto was found by a 24-year-old farm boy, named by an 11-year-old girl, and called the ninth planet for 76 years. In this documentary we explore the search for Planet X and Clyde Tombaugh's discovery on February 18, 1930, how Venetia Burney named Pluto, how small and far away Pluto really is, its 248-year orbit, its giant moon Charon and four smaller moons, why astronomers voted in 2006 to make it a dwarf planet, NASA's New Horizons flyby on July 14, 2015, the heart-shaped Tombaugh Regio and the churning nitrogen ice of Sputnik Planitia, mountains of water ice and nitrogen glaciers, Pluto's blue haze, a possible hidden ocean, and New Horizons' visit to Arrokoth, the most distant object ever explored.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA, Pluto Facts; NASA, Charon; NASA, 15 Years Ago: New Horizons Launched to Pluto and Beyond; NASA, Looking Back at the Year of Pluto; NASA Scientific Visualization Studio, Pluto's Heart: A Cosmic 'Lava Lamp'; NASA, Arrokoth Facts; PBS NewsHour, New Horizons spots hazy silhouette and flowing glaciers (2015); American Astronomical Society, This Month in Astronomical History: the discovery of Pluto; EBSCO Research Starters, Tombaugh discovers Pluto; Saturday Evening Post, The farm boy who found Pluto (2026); National Geographic, Pluto not a planet, astronomers rule (2006); ABC News/AP, Astronomer's ashes nearing icy world he discovered (2015).",
+  "tags": [
+    "pluto",
+    "space",
+    "dwarf planet",
+    "new horizons",
+    "solar system",
+    "kuiper belt",
+    "charon",
+    "astronomy",
+    "space documentary",
+    "nasa"
+  ]
+}

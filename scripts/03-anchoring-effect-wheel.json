@@ -1,0 +1,82 @@
+{
+  "slug": "03-anchoring-effect-wheel",
+  "category": "PSYCHOLOGY FACT",
+  "theme": "#d97706",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "A random number on a spinning wheel can change what you think is true.",
+      "emoji": "🎡"
+    },
+    {
+      "text": "Psychologists Amos Tversky and Daniel Kahneman spun a wheel rigged to stop on ten or sixty-five.",
+      "emoji": "🎯"
+    },
+    {
+      "text": "After seeing the number, people guessed what percentage of United Nations countries are in Africa.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "People who saw ten guessed about twenty-five percent on average.",
+      "emoji": "🔟"
+    },
+    {
+      "text": "People who saw sixty-five guessed about forty-five percent.",
+      "emoji": "📈"
+    },
+    {
+      "text": "The number meant nothing, but it pulled their guesses.",
+      "emoji": "🧲"
+    },
+    {
+      "text": "This is called the anchoring effect.",
+      "emoji": "⚓"
+    },
+    {
+      "text": "In another test, people had five seconds to estimate eight times seven times six, all the way down to one.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "Their middle guess was two thousand two hundred fifty.",
+      "emoji": "🔢"
+    },
+    {
+      "text": "Others saw the same numbers in reverse, starting with one times two, and guessed just five hundred twelve.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "The real answer is forty thousand three hundred twenty.",
+      "emoji": "🤯"
+    },
+    {
+      "text": "Even real estate agents and judges can be swayed by anchors.",
+      "emoji": "🏠"
+    },
+    {
+      "text": "Some later studies found it weaker with truly random numbers.",
+      "emoji": "🔬"
+    },
+    {
+      "text": "So next time you see a crossed-out price, ask if it's anchoring you.",
+      "emoji": "🏷️"
+    },
+    {
+      "text": "What's the last price that anchored you?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A random number can change your answer 🎡",
+  "caption": "In Tversky and Kahneman's classic study, a wheel that stopped on 10 or 65 shifted people's guesses about African countries in the UN from about 25% to 45%. It's called the anchoring effect, and it's worth remembering during holiday sales.",
+  "hashtags": [
+    "#psychology",
+    "#psychologyfacts",
+    "#brain",
+    "#mindset",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

@@ -2,6 +2,16 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-12: same caption guidance; no change to shorts; new Pluto long-form scene set
+**Found**
+- Mean CEO's "YouTube Shorts Trends, December 2026" (9 Dec 2026) repeats the usual advice: hook in the first second with the surprising claim, design for sound-off viewing with bold readable captions, structure hook > context > proof > takeaway; 50-60 s suggested for explainers (our length stays fixed at ~65 s by the owner). Other results were the same vendor guides already logged (revid.ai, OpusClip, Pippit, FluxNote, BlitzCut). ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))
+- Fact pages read today: [NZHistory: Tasman sights the Southern Alps](https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz), [Te Ara: Tasman biography](https://teara.govt.nz/en/biographies/1t17/tasman-abel-janszoon), [Te Ara: naming of New Zealand](https://teara.govt.nz/mi/node/20574), [History.com: what's new about New Zealand](https://www.history.com/news/whats-new-about-new-zealand), [NHM: how much slime can a hagfish make](https://nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html), [Popular Science: hagfish slime 10,000x](https://www.popsci.com/hagfish-slime-expands/), [National Geographic: hagfish filmed choking sharks](https://www.nationalgeographic.com/science/article/hagfish-filmed-choking-sharks-with-slime-and-actively-hunting-fish), [KQED: hagfish slime](https://www.kqed.org/science/1981309/how-hagfish-unleash-a-torrent-of-slime), [UTMSI: secrets of hagfish slime](https://utmsi.utexas.edu/?p=4920), [Wikipedia: Anchoring effect](https://en.wikipedia.org/wiki/Anchoring_effect). Disputed bits handled: anchoring told with the caveat that clearly random anchors sometimes show a weaker effect; Golden Bay clash told neutrally (four Dutch sailors died).
+
+**Applied**
+- No change to the shorts engine; hooks kept to one short sentence. Timely angles: 384th anniversary of Tasman sighting New Zealand (13 Dec, posting day); holiday sale prices (anchoring).
+- Bottoms: parkour / runner / marbles; voices am_adam / af_heart / am_michael; video 1 uses poppins.
+- Long-form: Pluto, new `longform/engine/scenes_pluto.py` (all procedural).
+
 ## 2026-12-11: word-by-word captions confirmed; long-word caption fix
 **Found**
 - revid.ai's "Anatomy of a Viral Short in 2026" (updated 6 Nov 2026) still recommends word-by-word animated captions for voiceover videos, a hook of about the first 10-15 words, and cutting any line a visual can carry; nothing new on layout, fonts or colors. Other results were the same vendor guides already logged (OpusClip, Pippit, ShortGenius, virvid, Epidemic Sound). ([revid.ai](https://www.revid.ai/blog/the-anatomy-of-a-viral-short-2026), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))

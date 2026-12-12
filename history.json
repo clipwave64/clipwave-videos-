@@ -797,6 +797,21 @@
     },
     "Betelgeuse first star (other than Sun) measured: Dec 13 1920, Michelson & Pease (with Anderson), ~6 m interferometer on Mt Wilson 100-inch Hooker; 0.047 arcsec; ~300x Sun, ~Mars orbit; modern 640-764 R_sun, ~548 ly, pulses ~400 days, 2019-20 Great Dimming (dust), supernova within ~100,000 yrs",
     "Pistol/snapping shrimp: claw jet up to ~30 m/s makes cavitation bubble; collapse shock wave stuns prey; snap = bubble not claw (Versluis, Schmitz, von der Heydt, Lohse, Science 2000, 40,500 fps); shrimpoluminescence flash (Lohse, Schmitz, Versluis, Nature 2001); maybe as hot as Sun's surface; colonies interfere with navy sonar",
-    "Poinsettia red parts are bracts (leaves), true flowers small yellow-green buds (cyathia); need 14 h unbroken darkness nightly from ~Oct 1; native Mexico/Central America, shrub 10-15 ft; Aztec cuetlaxochitl for dye/medicine; Joel Poinsett first US ambassador to Mexico sent cuttings to SC 1820s; Dec 12 National Poinsettia Day (his death, 1851); Ohio State: 50-lb child >500 leaves"
+    "Poinsettia red parts are bracts (leaves), true flowers small yellow-green buds (cyathia); need 14 h unbroken darkness nightly from ~Oct 1; native Mexico/Central America, shrub 10-15 ft; Aztec cuetlaxochitl for dye/medicine; Joel Poinsett first US ambassador to Mexico sent cuttings to SC 1820s; Dec 12 National Poinsettia Day (his death, 1851); Ohio State: 50-lb child >500 leaves",
+    {
+      "date": "2026-12-12",
+      "niche": "history",
+      "topic": "Abel Tasman first European to sight New Zealand: noon Dec 13 1642 off Punakaiki (Southern Alps/Paparoa); left Batavia Aug 14 1642, 110 men, Heemskerck & Zeehaen, VOC; Golden Bay Dec 18-19 first known European-Maori encounter, 4 Dutch died, 'Murderers Bay'; never landed; named Staten Landt, Blaeu renamed Nieuw Zeeland after Zeeland; Cook 1769"
+    },
+    {
+      "date": "2026-12-12",
+      "niche": "animals",
+      "topic": "Hagfish slime: ~100 glands, mucus+thread skeins swell ~10,000x in <0.5 s, Pacific hagfish ~24 L, 99.996% seawater; Zintzen et al. 2011 Sci Rep baited cameras, sharks choke, hagfish unhurt; loose skin vs teeth; ties knots to scrape slime; no jaws/backbone, keratin plates; ~300 Myr; threads studied as nylon alternative"
+    },
+    {
+      "date": "2026-12-12",
+      "niche": "psychology",
+      "topic": "Anchoring effect: Tversky & Kahneman 1974 wheel rigged to 10 or 65, % of UN countries in Africa ~25% vs ~45%; 8x7x..x1 median 2,250 vs 1x2x..x8 512, true 40,320; agents (Northcraft & Neale) and judges (Englich & Mussweiler) swayed; weaker with clearly random anchors"
+    }
   ]
 }

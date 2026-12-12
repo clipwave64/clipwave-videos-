@@ -24,3 +24,5 @@ Uranus video: `scripts/uranus-sideways-planet.json`, scenes in `engine/scenes_ur
 Neptune video: `scripts/neptune-windiest-planet.json`, scenes in `engine/scenes_neptune.py` (visuals `neptune_*`, `triton_closeup`, `triton_geysers`, `voyager_neptune`; `Neptune` draws the planet with its Great Dark Spot, faint rings and the Adams ring arcs), thumbnail `engine/thumbnail_neptune.py`.
 
 Mercury video: `scripts/mercury-closest-to-the-sun.json`, scenes in `engine/scenes_mercury.py` (visuals `mercury_*`, `mariner10_flyby`, `messenger_orbit`, `bepi_journey`, `bepi_arrival`; `merc_tex()` draws the cratered surface with the Caloris Basin, `merc_terrain()` the surface/scarp landscapes), thumbnail `engine/thumbnail_mercury.py`.
+
+Pluto video: `scripts/pluto-frozen-heart.json`, scenes in `engine/scenes_pluto.py` (visuals `pluto_*`, `nh_journey`, `nh_flyby`, `arrokoth`; `pluto_tex()` draws the crust with the heart-shaped Tombaugh Regio, `charon_tex()` Charon with its red pole, `draw_nh()` a simplified New Horizons), thumbnail `engine/thumbnail_pluto.py`.
