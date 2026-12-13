@@ -812,6 +812,21 @@
       "date": "2026-12-12",
       "niche": "psychology",
       "topic": "Anchoring effect: Tversky & Kahneman 1974 wheel rigged to 10 or 65, % of UN countries in Africa ~25% vs ~45%; 8x7x..x1 median 2,250 vs 1x2x..x8 512, true 40,320; agents (Northcraft & Neale) and judges (Englich & Mussweiler) swayed; weaker with clearly random anchors"
+    },
+    {
+      "date": "2026-12-13",
+      "niche": "space",
+      "topic": "Mariner 2: first successful planetary flyby, Venus Dec 14 1962, ~21,600 mi; Mariner 1 destroyed Jul 22 1962 (missing overbar in software); launched Aug 27 1962, 110 days, solar array failed; Venus scorching hot + thick atmosphere, no appreciable magnetic field, confirmed solar wind; 8 1/3 bits/s; last signal Jan 3 1963, heliocentric orbit (NASA, Wikipedia)"
+    },
+    {
+      "date": "2026-12-13",
+      "niche": "animals",
+      "topic": "Electric eels: Volta's electric eel up to 860 volts (strongest known animal), not true eels but knifefish; 2019 de Santana et al. 107 specimens, 3 species (E. electricus, voltai, varii); ~8 ft; organs ~80% of body; shocks ~2 ms; breathe air ~every 10 min; Iriri River lake 100+ eels hunting in groups, herding tetras, 2-10 eels strike together (Smithsonian 2019, 2021)"
+    },
+    {
+      "date": "2026-12-13",
+      "niche": "psychology",
+      "topic": "Halo effect: Thorndike 1920 'A Constant Error in Psychological Ratings', officers rated soldiers (physique, intelligence, leadership, character), 'too high and too even'; Dion et al. 1972 attractive = kinder, better jobs; Landy & Sigall 1974 essay graded higher with attractive author, biggest for poor essay; Nisbett & Wilson 1977 warm vs cold lecturer, students unaware; horn effect (Simply Psychology, Wikipedia)"
     }
   ]
 }

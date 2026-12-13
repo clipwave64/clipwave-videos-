@@ -1,0 +1,74 @@
+{
+  "slug": "01-mariner-2-venus-flyby",
+  "category": "SPACE FACT",
+  "theme": "#f59e0b",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Sixty-four years ago today, a spacecraft flew past another planet for the very first time.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "It was NASA's Mariner two, and on December fourteenth, nineteen sixty-two, it swept past Venus.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "Its twin, Mariner one, failed: its rocket veered off course and was destroyed minutes after launch.",
+      "emoji": "💥"
+    },
+    {
+      "text": "Engineers traced the problem partly to one missing bar over a symbol in the software.",
+      "emoji": "💻"
+    },
+    {
+      "text": "Five weeks later, Mariner two launched.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "The trip took one hundred ten days, and a solar panel failed along the way.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "At its closest, it passed about twenty-one thousand six hundred miles from Venus.",
+      "emoji": "📏"
+    },
+    {
+      "text": "The verdict: Venus is scorching hot, with an atmosphere much thicker than Earth's.",
+      "emoji": "🌡️"
+    },
+    {
+      "text": "It also found no strong magnetic field, and confirmed the solar wind streams through space.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "All of this came home at just eight and a third bits per second.",
+      "emoji": "📡"
+    },
+    {
+      "text": "At that speed, sending one modern phone photo would take more than a month.",
+      "emoji": "📱"
+    },
+    {
+      "text": "It went silent in January nineteen sixty-three, and it still orbits the Sun.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "Which planet should we explore in the next video?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first spacecraft to visit another planet 🚀",
+  "caption": "On Dec 14, 1962, NASA's Mariner 2 flew past Venus, the first successful visit to another planet. It found a scorching world with a thick atmosphere, sending data home at just 8⅓ bits per second.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#venus",
+    "#nasa",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-13: no new format signal; no change to shorts
+**Found**
+- Searches for December 2026 faceless Shorts guidance returned the same guides already logged (Mean CEO December 2026, Pippit, revid.ai, FluxNote, OpusClip). EasyViral's "We analyzed 500 viral faceless Shorts" (updated 20 Oct 2026) repeats: hook in the first second with visual + on-screen text + audio together, bold high-contrast sans-serif captions in the middle of the frame clear of the right-side buttons, about 120-170 words for a 45-60 s Short, music mixed low. ([EasyViral](https://easyviral.ai/api/blog-md/we-analyzed-500-viral-faceless-shorts), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/))
+- Fact pages read today: [NASA: 60 years ago, Mariner 2 first to explore Venus](https://www.nasa.gov/history/60-years-ago-mariner-2-first-to-explore-venus/), [Wikipedia: Mariner 2](https://en.wikipedia.org/wiki/Mariner_2), [Smithsonian: researchers triple electric eel species](https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/), [Smithsonian: electric eels hunting in a group](https://si.edu/es/newsdesk/releases/scientists-discover-electric-eels-hunting-group), [Simply Psychology: halo effect](https://www.simplypsychology.org/?p=11536), [Wikipedia: halo effect](https://en.wikipedia.org/wiki/Halo_effect)
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions); the hook states the most surprising claim in sentence 1. Mariner 2 is tied to its anniversary on the posting day (Dec 14). Bottoms: parkour / marbles / runner; fonts poppins / montserrat / montserrat.
+
 ## 2026-12-12: same caption guidance; no change to shorts; new Pluto long-form scene set
 **Found**
 - Mean CEO's "YouTube Shorts Trends, December 2026" (9 Dec 2026) repeats the usual advice: hook in the first second with the surprising claim, design for sound-off viewing with bold readable captions, structure hook > context > proof > takeaway; 50-60 s suggested for explainers (our length stays fixed at ~65 s by the owner). Other results were the same vendor guides already logged (revid.ai, OpusClip, Pippit, FluxNote, BlitzCut). ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))
