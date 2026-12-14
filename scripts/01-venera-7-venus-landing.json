@@ -1,0 +1,74 @@
+{
+  "slug": "01-venera-7-venus-landing",
+  "category": "SPACE FACT",
+  "theme": "#ef4444",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Fifty-six years ago today, a spacecraft crash-landed on Venus, and at first nobody knew it had survived.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "It was the Soviet probe Venera seven, and it touched down on December fifteenth, nineteen seventy.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "The lander was built to survive crushing pressure and nearly six hundred degrees Celsius.",
+      "emoji": "🛡️"
+    },
+    {
+      "text": "But on the way down, its parachute ripped and failed.",
+      "emoji": "🪂"
+    },
+    {
+      "text": "The probe fell the rest of the way and hit the ground at about thirty-seven miles per hour.",
+      "emoji": "💥"
+    },
+    {
+      "text": "Back on Earth, the signal seemed to vanish, and the mission looked like a crash.",
+      "emoji": "📡"
+    },
+    {
+      "text": "Then engineers went back over the recordings and found something hidden in the noise.",
+      "emoji": "🔍"
+    },
+    {
+      "text": "A faint signal had kept coming from the surface for about twenty-three more minutes.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "The lander had probably bounced onto its side, pointing its antenna away from Earth.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "That whisper made it the first spacecraft to send data from the surface of another planet.",
+      "emoji": "🏆"
+    },
+    {
+      "text": "It measured about four hundred seventy-five degrees Celsius, hot enough to melt lead.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "The air pressure was around ninety times Earth's, like being deep under the ocean.",
+      "emoji": "🌊"
+    },
+    {
+      "text": "Would you send a robot to Venus or Mars next?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "This Venus lander survived, and nobody noticed 🪐",
+  "caption": "On Dec 15, 1970, the Soviet probe Venera 7 crashed onto Venus after its parachute failed, yet it kept sending a faint signal for about 23 minutes. It was the first spacecraft to send data from another planet's surface.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#venus",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
