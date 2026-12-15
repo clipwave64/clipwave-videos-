@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-15: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts caption/format guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote text-overlay tips, virvid, Pippit, Miraflow); nothing new on layout, caption style or hooks. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-shorts-text-overlay-tips-2026))
+- Fact pages read today: [NPS: Boston Tea Party in real time](https://home.nps.gov/articles/000/boston-tea-party-in-real-time.htm), [History.com: Boston Tea Party surprising facts](https://www.history.com/articles/boston-tea-party-surprising-facts), [Today I Found Out: why it's called the Clarke orbit](https://www.todayifoundout.com/index.php/2024/09/the-surprisingly-interesting-story-behind-why-the-geosynchronous-region-around-the-earth-is-called-the-clark-orbit/), [CBS: the day Arthur C. Clarke helped invent the future](https://www.cbsnews.com/news/the-day-arthur-c-clarke-helped-invent-the-future), [MIT: Clarke and the global communications satellite](https://web.mit.edu/m-i-t/science_fiction/jenkins/jenkins_4.html), [Smithsonian Human Origins: our big hungry brain](https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain), [Scientific American: why does the brain need so much power](https://www.scientificamerican.com/article/why-does-the-brain-need-s/), [ScienceBlog: brain 2% of weight, 20% of calories](https://scienceblog.com/your-brain-is-only-about-2-percent-of-your-body-weight-but-uses-about-20-percent-of-the-calories-your-body-burns-at-rest-and-most-mental-tasks-raise-local-blood-flow-by-only-about-5-percent-or-less/). Hedged: Clarke "wasn't the first to hint at it" (Oberth, Noordung earlier); kids' brain energy slowing growth told as "scientists think".
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions, one-sentence hook). Timely angles on the posting day (Dec 16): Boston Tea Party anniversary and Arthur C. Clarke's birthday. Bottoms: parkour / marbles / runner; voices am_michael / am_adam / af_heart; video 2 uses poppins.
+
 ## 2026-12-14: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts caption/format guidance returned the same guides already logged (Mean CEO December 2026, revid.ai, OpusClip, FluxNote, Pippit, virvid, Miraflow); nothing new on layout, caption style or hooks. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/youtube-shorts-text-on-screen-format-2026))

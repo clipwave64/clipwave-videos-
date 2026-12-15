@@ -1,0 +1,74 @@
+{
+  "slug": "01-arthur-clarke-satellites",
+  "category": "SPACE FACT",
+  "theme": "#6366f1",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "A science fiction writer described how satellites could connect the world twelve years before Sputnik.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "His name was Arthur C. Clarke, born on December sixteenth, nineteen seventeen, in England.",
+      "emoji": "🎂"
+    },
+    {
+      "text": "In October nineteen forty five, he wrote an article for a magazine called Wireless World.",
+      "emoji": "📰"
+    },
+    {
+      "text": "It asked whether rocket stations could give the whole world radio coverage.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "His plan was to put relay stations very high above the equator.",
+      "emoji": "⬆️"
+    },
+    {
+      "text": "At about thirty six thousand kilometers up, one orbit takes a full day.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "So a satellite there seems to hang still over the same spot on Earth.",
+      "emoji": "📍"
+    },
+    {
+      "text": "He worked out that just three of them, spaced evenly, could cover almost the whole planet.",
+      "emoji": "🔺"
+    },
+    {
+      "text": "Others had hinted at the idea before, but his plan was the clearest.",
+      "emoji": "💡"
+    },
+    {
+      "text": "In nineteen sixty four, Syncom Three became the first satellite parked in that orbit.",
+      "emoji": "✅"
+    },
+    {
+      "text": "A year later, Early Bird became the first commercial satellite there.",
+      "emoji": "📺"
+    },
+    {
+      "text": "Today, that ring around Earth is often called the Clarke Belt.",
+      "emoji": "💍"
+    },
+    {
+      "text": "Which science fiction idea do you think comes true next?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A sci-fi writer planned our satellites in 1945 🛰️",
+  "caption": "In 1945, 12 years before Sputnik, Arthur C. Clarke explained how 3 satellites high above the equator could cover the world. Today that orbit is called the Clarke Belt.",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#satellites",
+    "#history",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
