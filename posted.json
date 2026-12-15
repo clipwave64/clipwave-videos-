@@ -1960,6 +1960,39 @@
       ],
       "metricool_id": 467149730,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-16T10:00",
+      "slug": "01-arthur-clarke-satellites",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 468940340,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-16T12:00",
+      "slug": "02-boston-tea-party",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 468940380,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-16T18:00",
+      "slug": "03-brain-energy-hog",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 468940411,
+      "status": "scheduled"
     }
   ]
 }
