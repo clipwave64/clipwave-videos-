@@ -26,3 +26,5 @@ Neptune video: `scripts/neptune-windiest-planet.json`, scenes in `engine/scenes_
 Mercury video: `scripts/mercury-closest-to-the-sun.json`, scenes in `engine/scenes_mercury.py` (visuals `mercury_*`, `mariner10_flyby`, `messenger_orbit`, `bepi_journey`, `bepi_arrival`; `merc_tex()` draws the cratered surface with the Caloris Basin, `merc_terrain()` the surface/scarp landscapes), thumbnail `engine/thumbnail_mercury.py`.
 
 Pluto video: `scripts/pluto-frozen-heart.json`, scenes in `engine/scenes_pluto.py` (visuals `pluto_*`, `nh_journey`, `nh_flyby`, `arrokoth`; `pluto_tex()` draws the crust with the heart-shaped Tombaugh Regio, `charon_tex()` Charon with its red pole, `draw_nh()` a simplified New Horizons), thumbnail `engine/thumbnail_pluto.py`.
+
+Moon video: `scripts/moon-earths-companion.json`, scenes in `engine/scenes_moon.py` (visuals `moon_*`; `moon_tex()` draws the near-side lava plains and the heavily cratered far side, `moon_terrain()`/`lunar_view()` the grey surface with Earth in a black sky, `draw_lander()`/`draw_astronaut()` simplified Apollo figures), thumbnail `engine/thumbnail_moon.py`.

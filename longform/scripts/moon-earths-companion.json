@@ -1,0 +1,277 @@
+{
+ "slug": "moon-earths-companion",
+ "title": "The Moon: Earth's Strange Companion | Space Documentary",
+ "voice": "bm_george",
+ "speed": 0.94,
+ "chapters": [
+  {
+   "name": "Intro",
+   "scenes": [
+    {
+     "visual": "moon_closeup",
+     "lines": [
+      "Every night for billions of years, the same grey face has looked down on Earth.",
+      "It pulls on our oceans, it lights up our nights, and it is slowly changing the length of our days.",
+      "It was born in one of the most violent crashes in the history of the solar system.",
+      "It shakes with moonquakes, it hides ice in craters colder than Pluto's surface, and it still carries the footprints of twelve human beings.",
+      "And after more than fifty years away, people have finally started going back.",
+      "This is the Moon.",
+      "So let's take a closer look at our nearest neighbour in space, and find out why it's far stranger than it looks."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "A Violent Birth",
+   "scenes": [
+    {
+     "visual": "moon_impact",
+     "lines": [
+      "Scientists think the Moon was born about four and a half billion years ago, when the solar system was still young and chaotic.",
+      "The leading idea is called the giant impact hypothesis.",
+      "A body roughly the size of Mars, which scientists call Theia, slammed into the young Earth.",
+      "The crash flung huge amounts of molten and vaporized rock into space.",
+      "That debris came together in orbit and formed the Moon. One computer simulation suggests it may have happened in just a matter of hours."
+     ],
+     "callout": "About 4.5 billion years ago"
+    },
+    {
+     "visual": "moon_closeup",
+     "lines": [
+      "Rocks brought back by the Apollo astronauts support this idea.",
+      "Their ages suggest the Moon formed around sixty million years after the solar system began.",
+      "The young Moon was covered by an ocean of magma, which slowly cooled over tens to hundreds of millions of years and hardened into the crust we see today.",
+      "Not every detail is settled, and scientists still debate exactly what Theia was made of. But a giant collision is the best explanation we have."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Size and Distance",
+   "scenes": [
+    {
+     "visual": "moon_scale",
+     "lines": [
+      "The Moon is about three thousand four hundred seventy six kilometres across.",
+      "That's a little more than a quarter of Earth's width, so about four Moons would fit side by side across our planet.",
+      "Earth is about eighty one times more massive, and on the Moon, gravity is only one sixth as strong as it is here.",
+      "Compared to the planet it circles, it's one of the biggest moons in the solar system."
+     ],
+     "callout": "Diameter: 3,476 km"
+    },
+    {
+     "visual": "moon_distance",
+     "lines": [
+      "On average, the Moon sits about three hundred eighty four thousand kilometres away.",
+      "That gap is so big that you could line up about thirty Earth sized planets between us and the Moon.",
+      "And here's a lucky coincidence. The Sun is about four hundred times wider than the Moon, but also about four hundred times farther away.",
+      "That's why the two look almost exactly the same size in our sky, and why the Moon can cover the Sun perfectly during a total solar eclipse."
+     ],
+     "callout": "Average distance: 384,400 km"
+    }
+   ]
+  },
+  {
+   "name": "The Hidden Side",
+   "scenes": [
+    {
+     "visual": "moon_tidal",
+     "lines": [
+      "The Moon spins once every twenty seven point three days, which is exactly how long it takes to go around Earth.",
+      "Because the spin and the orbit match, the Moon always shows us the same face.",
+      "This is called tidal locking, and it isn't rare. All the large moons in our solar system are tidally locked to their planets.",
+      "It happened long ago. Earth's gravity stretched the young Moon into a slight football shape, and the flexing slowly braked its spin until one turn matched one orbit."
+     ]
+    },
+    {
+     "visual": "moon_farside",
+     "lines": [
+      "That means the other half, the far side, is always turned away from us.",
+      "People often call it the dark side, but that's a myth. The far side gets just as much sunlight as the near side. We simply never see it from Earth.",
+      "And it looks surprisingly different. The far side has far more craters, and very few of the dark plains that cover the side we know.",
+      "Its crust is also thicker, up to about sixty kilometres, compared to about forty on the near side."
+     ]
+    },
+    {
+     "visual": "moon_luna3",
+     "lines": [
+      "For all of human history, nobody had ever seen the far side.",
+      "That changed in October nineteen fifty nine, when the Soviet probe Luna 3 swung around the Moon.",
+      "It took twenty nine photographs on ordinary thirty five millimetre film, then developed, fixed and dried the film automatically on board.",
+      "A scanner turned each picture into a radio signal and beamed it home. The images were noisy, but for the first time, people saw the hidden face of the Moon."
+     ],
+     "callout": "Luna 3, October 1959"
+    }
+   ]
+  },
+  {
+   "name": "Seas of Lava",
+   "scenes": [
+    {
+     "visual": "moon_maria",
+     "lines": [
+      "Look up at a full Moon and you'll see dark patches on its face. Some people see a face, others see a rabbit.",
+      "Early astronomers thought these patches might be seas, so they named them maria, the Latin word for seas.",
+      "But there's no water in them. They are huge plains of hardened lava.",
+      "Long ago, giant impacts blasted enormous basins into the surface. Then, between about four point two and one point two billion years ago, lava welled up and flooded them.",
+      "Dark volcanic rock is why they stand out so clearly against the brighter highlands."
+     ]
+    },
+    {
+     "visual": "moon_craters",
+     "lines": [
+      "The bright highlands, meanwhile, are packed with craters.",
+      "The Moon has almost no atmosphere to burn up incoming space rocks, so they strike the surface at full speed.",
+      "One of the most famous is Tycho, a crater more than eighty five kilometres wide, with bright streaks of debris that stretch across the Moon.",
+      "Because there is no wind or rain to wipe them away, craters can survive for billions of years.",
+      "By counting them, scientists can work out how old different parts of the surface are, a little like reading the rings of a tree."
+     ],
+     "callout": "Tycho crater: about 85 km wide"
+    }
+   ]
+  },
+  {
+   "name": "A Restless World",
+   "scenes": [
+    {
+     "visual": "moon_surface",
+     "lines": [
+      "The Moon looks dead and still, but it isn't quite as quiet as it seems.",
+      "Nearly the whole surface is covered in a layer of dust and broken rock called regolith.",
+      "With almost no air to hold heat, temperatures swing wildly. In full sunlight, the ground reaches about one hundred twenty seven degrees Celsius.",
+      "In darkness, it plunges to about minus one hundred seventy three degrees."
+     ]
+    },
+    {
+     "visual": "moon_quake",
+     "lines": [
+      "Apollo astronauts left seismometers on the surface, and they recorded something surprising: moonquakes.",
+      "Some happen hundreds of kilometres deep, caused by Earth's gravity stretching the Moon's interior.",
+      "Others come from meteorite impacts, or from rock expanding and shrinking as the surface heats up and cools down.",
+      "And some happen because the Moon is slowly shrinking as its insides cool. Scientists estimate it has shrunk by about fifty metres across over the last several hundred million years.",
+      "These shallow quakes can reach magnitude five point five and last more than ten minutes."
+     ],
+     "callout": "Moonquakes"
+    }
+   ]
+  },
+  {
+   "name": "Tides and Time",
+   "scenes": [
+    {
+     "visual": "moon_tides",
+     "lines": [
+      "Every day, the oceans rise and fall, and the Moon is the main reason why.",
+      "Its gravity pulls on Earth's oceans, raising two bulges of water, one facing the Moon and one on the opposite side.",
+      "As Earth spins through those bulges, coastlines get high and low tides.",
+      "Even the solid ground rises and falls by several centimetres with each tide."
+     ]
+    },
+    {
+     "visual": "moon_recede",
+     "lines": [
+      "But those tides do something else, too.",
+      "The friction of the oceans slowly slows down Earth's spin, so our days are gradually getting longer.",
+      "And at the same time, the Moon is drifting away from us, by about three point eight centimetres every year.",
+      "We know this because Apollo astronauts left mirrors on the Moon, and scientists bounce lasers off them to measure the distance.",
+      "So the Moon formed much closer to Earth than it is today, and early Earth spun much faster."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Footprints on the Moon",
+   "scenes": [
+    {
+     "visual": "moon_descent",
+     "lines": [
+      "On the twentieth of July, nineteen sixty nine, the Apollo eleven lunar module touched down on the Sea of Tranquility.",
+      "A few hours later, Neil Armstrong became the first human to step onto another world.",
+      "Buzz Aldrin joined him about nineteen minutes later, and the two spent around two hours outside."
+     ],
+     "callout": "Apollo 11, July 1969"
+    },
+    {
+     "visual": "moon_apollo",
+     "lines": [
+      "Over the next three and a half years, NASA landed six crews on the Moon.",
+      "In total, twelve astronauts walked on its surface, and together they brought back three hundred eighty two kilograms of lunar rock and soil.",
+      "The last two, Eugene Cernan and Harrison Schmitt of Apollo seventeen, left the Moon in December nineteen seventy two.",
+      "No human has stood on the Moon since."
+     ],
+     "callout": "12 people have walked on the Moon"
+    },
+    {
+     "visual": "moon_footprints",
+     "lines": [
+      "But they left their mark.",
+      "With no wind and no rain, the astronauts' bootprints and rover tracks are still there.",
+      "NASA's Lunar Reconnaissance Orbiter has photographed the landing sites, and the trails the astronauts walked are still visible decades later."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ice in the Dark",
+   "scenes": [
+    {
+     "visual": "moon_shadow",
+     "lines": [
+      "For a long time, people thought the Moon was bone dry. It isn't.",
+      "Near the poles, the Sun always stays low on the horizon, and the floors of some deep craters never see sunlight at all.",
+      "These permanently shadowed craters are among the coldest places ever measured, reaching about minus two hundred forty eight degrees Celsius.",
+      "And in that darkness, scientists have found signs of frozen water.",
+      "In twenty twenty, NASA's flying observatory SOFIA even confirmed water molecules on the sunlit surface, in Clavius crater."
+     ],
+     "callout": "Coldest spots: about -248 °C"
+    },
+    {
+     "visual": "moon_interior",
+     "lines": [
+      "That ice could be incredibly valuable. Future astronauts could melt it for drinking water, or split it into oxygen to breathe and hydrogen for rocket fuel.",
+      "The Moon also has a layered interior, much like Earth: a crust, a rocky mantle, and a small iron core.",
+      "Scientists think the solid inner core is only about two hundred forty kilometres in radius, wrapped in a shell of liquid iron."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Going Back",
+   "scenes": [
+    {
+     "visual": "moon_artemis",
+     "lines": [
+      "In April twenty twenty six, humans finally returned to the Moon's neighbourhood.",
+      "NASA's Artemis two mission launched on April first, carrying Reid Wiseman, Victor Glover, Christina Koch and Canada's Jeremy Hansen.",
+      "Their Orion spacecraft swung around the far side of the Moon, passing about six and a half thousand kilometres above the surface.",
+      "At their farthest point, they were more than four hundred thousand kilometres from home, farther than any humans had ever travelled.",
+      "Nearly ten days after launch, they splashed down safely in the Pacific Ocean."
+     ],
+     "callout": "Artemis II, April 2026"
+    },
+    {
+     "visual": "moon_closeup",
+     "lines": [
+      "NASA's next step is a crewed test in Earth orbit, practising with the commercial landers that will carry astronauts down to the surface.",
+      "After that, NASA is aiming to land astronauts near the Moon's south pole, close to that hidden ice, as soon as twenty twenty eight.",
+      "Billions of years after it was born from a cosmic crash, the Moon is becoming a destination again.",
+      "If you could go to the Moon, would you rather explore the hidden far side, or the icy craters of the south pole? Tell me in the comments, and subscribe for more journeys through space."
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "The Moon was born in a giant collision, hides ice in craters colder than Pluto, and still carries the footprints of twelve people. In this documentary we explore the giant impact that probably created the Moon about 4.5 billion years ago, how big and how far away it really is, why we always see the same face (tidal locking), the myth of the 'dark side', Luna 3's first photos of the far side in 1959, the lava seas called maria, craters like Tycho, moonquakes and the shrinking Moon, how the Moon drives our tides and is drifting away 3.8 cm a year, the Apollo landings from 1969 to 1972, water ice in permanently shadowed polar craters, and NASA's Artemis II flyby in April 2026 and the plan to land near the south pole.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Science, Earth's Moon Facts; NASA Science, How the Moon Formed; NASA Science, Moonquakes; NASA Science, Tidal Locking; NASA Science, First Close-up of the Far Side of the Moon (Luna 3); NASA, 10 Cool Things NASA's Lunar Reconnaissance Orbiter Is Teaching Us About the Moon; NASA, NASA Welcomes Record-Setting Artemis II Moonfarers Back to Earth (April 2026); KOMO News, Artemis II success builds momentum for future missions (2026); Royal Museums Greenwich, Everything you've ever wanted to know about the Moon; Royal Museums Greenwich, How many people have walked on the Moon?; Popular Science, Our First Look at the Moon's Far Side.",
+ "tags": [
+  "moon",
+  "space",
+  "earth's moon",
+  "apollo",
+  "artemis",
+  "far side of the moon",
+  "solar system",
+  "astronomy",
+  "space documentary",
+  "nasa"
+ ]
+}
