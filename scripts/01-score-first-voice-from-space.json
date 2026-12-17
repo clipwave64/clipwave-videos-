@@ -1,0 +1,78 @@
+{
+  "slug": "01-score-first-voice-from-space",
+  "category": "SPACE FACT",
+  "theme": "#ef4444",
+  "voice": "af_heart",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first human voice ever broadcast from space was a Christmas message.",
+      "emoji": "🎄"
+    },
+    {
+      "text": "On December eighteenth, nineteen fifty eight, the United States launched a secret satellite called SCORE.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "The name stood for Signal Communication by Orbital Relay Equipment.",
+      "emoji": "📡"
+    },
+    {
+      "text": "The secret was so tight that only thirty five people knew what the mission really was.",
+      "emoji": "🤫"
+    },
+    {
+      "text": "The launch crew thought they were just testing an Atlas missile.",
+      "emoji": "🧑‍🔧"
+    },
+    {
+      "text": "But the whole Atlas went into orbit, making it the heaviest object in space at the time.",
+      "emoji": "🏋️"
+    },
+    {
+      "text": "Inside was a radio and two tape recorders, each holding about four minutes of sound.",
+      "emoji": "📼"
+    },
+    {
+      "text": "The first test failed when a tape recorder jammed, so the team switched to the backup.",
+      "emoji": "⚠️"
+    },
+    {
+      "text": "On December nineteenth, during its thirteenth orbit, the satellite played a recording of President Eisenhower.",
+      "emoji": "🎙️"
+    },
+    {
+      "text": "He said his voice was coming from a satellite circling in outer space.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "His message was America's wish for peace on earth and goodwill toward men everywhere.",
+      "emoji": "🕊️"
+    },
+    {
+      "text": "SCORE also caught messages from the ground and played them back, like a talking mailbox in the sky.",
+      "emoji": "📬"
+    },
+    {
+      "text": "Its batteries lasted about twelve days, and it burned up in January nineteen fifty nine.",
+      "emoji": "🔋"
+    },
+    {
+      "text": "What message would you send from space?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first voice from space was a Christmas message 🎄",
+  "caption": "On December 18, 1958, the US secretly launched SCORE, the first communications satellite. A day later it beamed President Eisenhower's Christmas wish for peace on earth down from orbit, the first human voice broadcast from space.",
+  "hashtags": [
+    "#space",
+    "#spacehistory",
+    "#satellite",
+    "#christmas",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

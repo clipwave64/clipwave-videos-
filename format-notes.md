@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-17: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts caption/format guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow, BlitzCut); nothing new on layout, caption style or hooks. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-youtube-shorts-strategy-2026))
+- Fact pages read today: [Wikipedia: SCORE (satellite)](https://en.wikipedia.org/wiki/SCORE_(satellite)), [Astronomy.com: Dec 18, 1958, the U.S. scores in the Space Race](https://www.astronomy.com/today-in-the-history-of-astronomy/dec-18-1958-the-u-s-scores-in-the-space-race/), [Smithsonian: first voice from space had a Christmasy message](https://www.smithsonianmag.com/smart-news/first-voice-space-had-christmasy-message-180961541/), [NHM: Piltdown Man hoax](https://www.nhm.ac.uk/discover/piltdown-man-hoax.html), [Snow Leopard Trust: behavior](https://snowleopard.org/snow-leopard-facts/behavior/), [WWF Canada: 7 facts about snow leopards](https://wwf.ca/stories/7-fascinating-facts-snow-leopards/), [BBC Wildlife: snow leopard facts](https://www.discoverwildlife.com/animals/mammals/facts-about-snow-leopards). Left out: the oft-quoted 15 m snow leopard leap and "one meal lasts two weeks" (single unsourced claims); population told as "a few thousand are thought to be left" (estimates differ); Dawson named as "most likely" hoaxer per the 2016 study.
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions, one-sentence hook). Timely angles on the posting day (Dec 18): SCORE launch anniversary (Christmas message) and Piltdown Man unveiling anniversary. Bottoms: parkour / marbles / runner; voices af_heart / bm_george / am_adam; video 2 uses poppins.
+
 ## 2026-12-16: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts format/caption guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow); nothing new on layout, caption style or hooks. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-youtube-shorts-strategy-2026))
