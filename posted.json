@@ -2069,6 +2069,39 @@
       ],
       "metricool_id": 472320683,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-19T10:00",
+      "slug": "01-gaia-billion-star-camera",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 473985153,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-19T12:00",
+      "slug": "02-christmas-carol-written-in-six-weeks",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 473985179,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-19T18:00",
+      "slug": "03-taller-in-the-morning",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 473985226,
+      "status": "scheduled"
     }
   ]
 }
