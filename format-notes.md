@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-18: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts format/caption guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow). New: YouMind (Dec 14, 2026) on repeatable formats: state the counterintuitive outcome at 0:00, then a few causal beats, original voiceover only; nothing new on caption style. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))
+- Fact pages read today: [ESA: Gaia factsheet](https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_factsheet), [ESA: Farewell Gaia](https://www.esa.int/Enabling_Support/Operations/Farewell_Gaia!_Spacecraft_operations_come_to_an_end), [NEA: ten things about A Christmas Carol](https://www.arts.gov/stories/blog/2020/ten-things-know-about-charles-dickens-christmas-carol), [Library of Congress: a tale of two publishings](https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/), [Smithsonian: A Christmas Carol and Victorian Christmas](https://www.smithsonianmag.com/smart-news/a-christmas-carol-marvelously-captured-the-holidays-victorian-spirit-and-inspired-new-traditions-for-centuries-to-come-180985649/), [ScienceBlog: taller when you wake](https://scienceblog.com/measurably-taller-wake-go-bed-lose-again-nightfall/). Left out: an exact Dickens profit figure (sources differ); "first hour" height loss told as "small studies found".
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions, one-sentence hook stating the surprising outcome). Timely angles on the posting day (Dec 19): Gaia launch anniversary and A Christmas Carol publication anniversary. Bottoms: runner / parkour / marbles; voices am_michael / af_bella / am_adam; video 2 uses poppins.
+
 ## 2026-12-17: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts caption/format guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow, BlitzCut); nothing new on layout, caption style or hooks. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [FluxNote](https://fluxnote.io/guides/faceless-youtube-shorts-strategy-2026))
