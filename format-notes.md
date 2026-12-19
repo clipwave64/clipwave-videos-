@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-19: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, revid.ai, Pippit, FluxNote, Miraflow, YouMind). Anijam (refreshed Dec 2026): hook in the first 2-3 s, captions because ~85% of mobile viewers watch muted, and faceless channels with a consistent voiceover/avatar retain better than generic stock narration; nothing new on caption styling or layout. ([Anijam](https://www.anijam.ai/blog/youtube-shorts-trends/), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/))
+- Fact pages read today: [Space.com: Apollo 8](https://www.space.com/17362-apollo-8.html), [Smithsonian: first crossword at 100](https://www.smithsonianmag.com/history/whats-a-9-letter-word-for-a-100-year-old-puzzle-180948613/), [Wikipedia: Arthur Wynne](https://en.wikipedia.org/wiki/Arthur_Wynne), [PBS: crossword trivia](https://www.pbs.org/wgbh/masterpiece/specialfeatures/crossword-puzzle-trivia-surprising-facts-and-history), [Live Science: Santa's reindeer](https://livescience.com/32149-are-santas-reindeer-males.html), [Snopes citing UAF Reindeer Research Program](https://www.snopes.com/fact-check/reindeer-games), [Almanac: reindeer antlers](https://www.almanac.com/why-santas-reindeer-are-female)
+
+**Applied today**
+- Kept the current split-screen style with Dr. Swordfish, Montserrat captions, counterintuitive outcome in sentence 1; bottoms runner / parkour / marbles; voices am_michael / af_heart / af_bella. Topics lean into the Christmas week (Apollo 8 anniversary Dec 21, first crossword Dec 21, reindeer antlers).
+
 ## 2026-12-18: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts format/caption guidance returned the same guides already logged (Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow). New: YouMind (Dec 14, 2026) on repeatable formats: state the counterintuitive outcome at 0:00, then a few causal beats, original voiceover only; nothing new on caption style. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [OpusClip](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices))
