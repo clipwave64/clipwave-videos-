@@ -1,0 +1,78 @@
+{
+  "slug": "01-solstice-earliest-sunset",
+  "category": "SPACE FACT",
+  "theme": "#f59e0b",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Today is the shortest day of the year, but it is not the day with the earliest sunset.",
+      "emoji": "🌇"
+    },
+    {
+      "text": "This year the solstice lands on December twenty-first.",
+      "emoji": "🗓️"
+    },
+    {
+      "text": "That's when the North Pole is tilted farthest away from the Sun.",
+      "emoji": "🌍"
+    },
+    {
+      "text": "But in places like New York, the earliest sunset already happened, around December seventh.",
+      "emoji": "🌆"
+    },
+    {
+      "text": "And the latest sunrise won't arrive until early January.",
+      "emoji": "🌅"
+    },
+    {
+      "text": "It's because a day, from one noon to the next, isn't always exactly twenty-four hours.",
+      "emoji": "⏰"
+    },
+    {
+      "text": "Earth's orbit is an oval, and in early January we pass closest to the Sun.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "Near that point, Earth moves faster, so it has to spin a little extra each day to face the Sun again.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "Earth's tilt adds to the effect, so around the solstice, each solar day runs up to about thirty seconds longer than twenty-four hours.",
+      "emoji": "⏳"
+    },
+    {
+      "text": "That pushes solar noon a bit later every day, dragging sunrise and sunset along with it.",
+      "emoji": "➡️"
+    },
+    {
+      "text": "So sunsets start getting later about two weeks before the shortest day.",
+      "emoji": "🌄"
+    },
+    {
+      "text": "Near the equator, the earliest sunset comes even sooner, in early November.",
+      "emoji": "🌴"
+    },
+    {
+      "text": "The good news is that from tomorrow, the days start getting longer again.",
+      "emoji": "🎉"
+    },
+    {
+      "text": "Did you notice your evenings were already getting brighter?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The shortest day doesn't have the earliest sunset 🌇",
+  "caption": "The winter solstice is on December 21, but the earliest sunset at mid-northern latitudes came around December 7-8, and the latest sunrise is in early January. Blame Earth's oval orbit and tilt!",
+  "hashtags": [
+    "#space",
+    "#wintersolstice",
+    "#sciencefacts",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
