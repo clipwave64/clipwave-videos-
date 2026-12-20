@@ -2168,6 +2168,16 @@
       ],
       "metricool_id": 476673039,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-22T17:00",
+      "slug": "longform/sun-our-star",
+      "networks": [
+        "youtube"
+      ],
+      "type": "long-form video",
+      "metricool_id": 476700190,
+      "status": "scheduled"
     }
   ]
 }
