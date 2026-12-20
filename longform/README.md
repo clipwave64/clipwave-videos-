@@ -28,3 +28,5 @@ Mercury video: `scripts/mercury-closest-to-the-sun.json`, scenes in `engine/scen
 Pluto video: `scripts/pluto-frozen-heart.json`, scenes in `engine/scenes_pluto.py` (visuals `pluto_*`, `nh_journey`, `nh_flyby`, `arrokoth`; `pluto_tex()` draws the crust with the heart-shaped Tombaugh Regio, `charon_tex()` Charon with its red pole, `draw_nh()` a simplified New Horizons), thumbnail `engine/thumbnail_pluto.py`.
 
 Moon video: `scripts/moon-earths-companion.json`, scenes in `engine/scenes_moon.py` (visuals `moon_*`; `moon_tex()` draws the near-side lava plains and the heavily cratered far side, `moon_terrain()`/`lunar_view()` the grey surface with Earth in a black sky, `draw_lander()`/`draw_astronaut()` simplified Apollo figures), thumbnail `engine/thumbnail_moon.py`.
+
+Sun video: `scripts/sun-our-star.json`, scenes in `engine/scenes_sun.py` (visuals `sun_*`, `parker_flyby`; `sun_tex()` draws the granulated photosphere with optional sunspots, `draw_sun()` the glowing boiling Sun, its own frame-clipped `glow()` keeps huge radii from running out of memory), thumbnail `engine/thumbnail_sun.py`.

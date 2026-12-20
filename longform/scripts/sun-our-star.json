@@ -1,0 +1,260 @@
+{
+  "slug": "sun-our-star",
+  "title": "The Sun: The Star We Live Next To | Space Documentary",
+  "voice": "bm_george",
+  "speed": 0.94,
+  "chapters": [
+    {
+      "name": "Intro",
+      "scenes": [
+        {
+          "visual": "sun_closeup",
+          "lines": [
+            "Every second, it turns about four million tons of its own mass into pure energy.",
+            "Its surface boils with bubbles the size of countries, and its outer atmosphere is hundreds of times hotter than its surface, and nobody is completely sure why.",
+            "It holds almost all the mass in the solar system, and every plant, every cloud and every warm day on Earth runs on its light.",
+            "It is so ordinary that astronomers call it a yellow dwarf. And yet without it, nothing you know would exist.",
+            "This is the Sun.",
+            "So let's take a journey to the star at the centre of our solar system, and find out why it is far stranger than the bright dot in our sky."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Born From a Cloud",
+      "scenes": [
+        {
+          "visual": "sun_formation",
+          "lines": [
+            "About four point six billion years ago, there was no Sun, only a huge, cold cloud of gas and dust drifting through the Milky Way.",
+            "Scientists think something disturbed that cloud, perhaps the shock wave from a nearby exploding star, and it began to collapse under its own gravity.",
+            "As it fell inward, it started to spin faster and flattened into a disk.",
+            "Most of the material piled up in the middle, getting hotter and denser, until the centre became hot enough for nuclear fusion to begin.",
+            "A star was born. The leftover dust and gas in the disk went on to form the planets, the moons, the asteroids and the comets."
+          ],
+          "callout": "About 4.6 billion years ago"
+        }
+      ]
+    },
+    {
+      "name": "How Big Is the Sun?",
+      "scenes": [
+        {
+          "visual": "sun_scale",
+          "lines": [
+            "The Sun is about one point four million kilometres across. That is roughly one hundred times wider than Earth, and about ten times wider than Jupiter.",
+            "You could fit around one point three million Earths inside it.",
+            "And it is heavy. The Sun makes up about ninety-nine point eight percent of all the mass in the solar system. Everything else, all the planets, moons and asteroids put together, is just the crumbs.",
+            "Yet by the standards of other stars, the Sun is pretty average. Astronomers have found stars up to a hundred times larger."
+          ],
+          "callout": "Diameter: about 1.4 million km"
+        },
+        {
+          "visual": "sun_light_travel",
+          "lines": [
+            "On average, the Sun is about one hundred and fifty million kilometres away from us.",
+            "Even moving at the speed of light, sunlight takes about eight minutes to reach Earth.",
+            "That means when you look at the Sun, and please never look at it directly, you are seeing it as it was about eight minutes ago.",
+            "If the Sun suddenly vanished, we wouldn't know for those eight minutes."
+          ],
+          "callout": "Average distance: about 150 million km"
+        }
+      ]
+    },
+    {
+      "name": "The Furnace at the Centre",
+      "scenes": [
+        {
+          "visual": "sun_fusion",
+          "lines": [
+            "The Sun's power comes from its core, where the temperature is about fifteen million degrees Celsius.",
+            "There, hydrogen nuclei slam together so hard that they fuse into helium. It takes four hydrogen nuclei to build one helium nucleus.",
+            "But the helium weighs slightly less than the hydrogen that went in. About zero point seven percent of the mass simply disappears, turned into energy, just as Einstein's famous equation predicts.",
+            "The numbers are enormous. Every second, the Sun fuses about six hundred million tons of hydrogen, and about four million tons of that becomes pure energy."
+          ],
+          "callout": "Core: about 15 million °C"
+        },
+        {
+          "visual": "sun_layers",
+          "lines": [
+            "Around the core, the Sun is built in layers, a bit like an onion.",
+            "First comes the radiative zone, then the convection zone, and then the photosphere, the glowing surface we see.",
+            "Above that are the chromosphere, a thin transition region, and finally the corona, the Sun's vast outer atmosphere."
+          ]
+        },
+        {
+          "visual": "sun_photon",
+          "lines": [
+            "Getting energy out of the Sun is surprisingly slow.",
+            "In the radiative zone, the gas is so dense that light is absorbed and sent off again in random directions, over and over.",
+            "According to NASA, energy from the core takes around one hundred and seventy thousand years just to reach the convection zone.",
+            "So the warmth on your face today began its journey long before the first human civilisations. Only the final leg, from the Sun's surface to Earth, takes eight minutes."
+          ],
+          "callout": "About 170,000 years to escape"
+        }
+      ]
+    },
+    {
+      "name": "A Boiling Surface",
+      "scenes": [
+        {
+          "visual": "sun_granules",
+          "lines": [
+            "In the convection zone, the Sun's gas behaves like a pot of boiling soup.",
+            "Hot plasma rises to the surface, cools, and sinks back down again.",
+            "At the photosphere, this makes a pattern of bright cells called granules. Many of them are about the size of Texas, and each one lasts only minutes before it is replaced.",
+            "The surface itself is about five thousand five hundred degrees Celsius. Much cooler than the core, but still hot enough to melt any material we know."
+          ],
+          "callout": "Surface: about 5,500 °C"
+        },
+        {
+          "visual": "sun_spots",
+          "lines": [
+            "Sometimes, dark patches appear on the surface. These are sunspots.",
+            "They are places where tangled magnetic fields hold back the flow of heat, so they are cooler than their surroundings, and look dark only by comparison.",
+            "Sunspots can be anywhere from about one thousand six hundred to one hundred and sixty thousand kilometres across, and they can last from days to months.",
+            "Watching sunspots also revealed something odd. The Sun is not solid, so it does not spin all in one piece. Near its equator it turns once about every twenty-five days, but near the poles it takes about thirty-six."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Mystery of the Corona",
+      "scenes": [
+        {
+          "visual": "sun_corona",
+          "lines": [
+            "Normally, the Sun's outer atmosphere is lost in the glare. But during a total solar eclipse, when the Moon blocks the bright disk, the corona appears as a ghostly white crown.",
+            "And it holds one of the biggest puzzles in astronomy.",
+            "The corona can reach around two million degrees Celsius. That is hundreds of times hotter than the surface below it.",
+            "It is a bit like walking away from a campfire and feeling the air get hotter. Scientists think magnetic waves and countless tiny explosions may carry energy up into the corona, but the full answer is still being worked out."
+          ],
+          "callout": "Corona: up to about 2 million °C"
+        },
+        {
+          "visual": "sun_eclipse_2027",
+          "lines": [
+            "If you want to see the corona with your own eyes, mark the second of August, twenty twenty-seven.",
+            "On that day, a total solar eclipse will sweep across southern Spain, North Africa and the Middle East.",
+            "Near Luxor in Egypt, the Sun will be completely hidden for up to six minutes and twenty-three seconds. It is the longest total eclipse visible from land until the year twenty-one fourteen."
+          ],
+          "callout": "Total eclipse: 2 August 2027"
+        }
+      ]
+    },
+    {
+      "name": "Storms From the Sun",
+      "scenes": [
+        {
+          "visual": "sun_flare",
+          "lines": [
+            "The Sun is not calm. Its magnetic fields twist and snap, and when they do, they can unleash solar flares, sudden flashes of light and radiation.",
+            "NASA says a big flare can release as much energy as billions of hydrogen bombs.",
+            "Sometimes the Sun also hurls out a coronal mass ejection, a giant cloud of magnetised plasma, which can race into space at more than one and a half million kilometres per hour.",
+            "On top of all that, the Sun constantly blows a stream of charged particles out into space, called the solar wind."
+          ]
+        },
+        {
+          "visual": "sun_wind_earth",
+          "lines": [
+            "When that material reaches Earth, our planet's magnetic field shields us from most of it.",
+            "But a strong blast can still cause trouble. In March nineteen eighty-nine, a solar storm knocked out power to about six million people in Quebec, Canada, for nine hours.",
+            "And in eighteen fifty-nine, during the Carrington Event, a powerful storm disrupted telegraph systems around the world."
+          ],
+          "callout": "Quebec blackout, March 1989"
+        },
+        {
+          "visual": "sun_aurora",
+          "lines": [
+            "There is a beautiful side to these storms, too. Charged particles pouring into our atmosphere make it glow, creating the northern and southern lights.",
+            "In May twenty twenty-four, a barrage of flares and eruptions caused the strongest geomagnetic storm at Earth in two decades.",
+            "Auroras lit up skies far from the poles, and NASA says it may have been among the strongest aurora displays in the last five hundred years."
+          ],
+          "callout": "May 2024 superstorm"
+        }
+      ]
+    },
+    {
+      "name": "The Sun's Heartbeat",
+      "scenes": [
+        {
+          "visual": "sun_cycle",
+          "lines": [
+            "The Sun's activity rises and falls in a cycle that lasts about eleven years.",
+            "At solar minimum, there may be almost no sunspots for weeks. At solar maximum, the surface is covered in them, and flares and eruptions become much more common.",
+            "Roughly every eleven years, the Sun's magnetic field flips, so its north and south magnetic poles swap places.",
+            "The current one is called Solar Cycle twenty-five. In October twenty twenty-four, NASA and NOAA announced that the Sun had reached its solar maximum period."
+          ],
+          "callout": "Solar cycle: about 11 years"
+        }
+      ]
+    },
+    {
+      "name": "Touching the Sun",
+      "scenes": [
+        {
+          "visual": "parker_flyby",
+          "lines": [
+            "To study all of this up close, NASA launched the Parker Solar Probe in August twenty eighteen.",
+            "In twenty twenty-one, it became the first spacecraft to fly through the Sun's outer atmosphere.",
+            "Then on Christmas Eve twenty twenty-four, it made its closest pass ever, just six point one million kilometres above the Sun's surface.",
+            "At that moment it was moving at about six hundred and ninety thousand kilometres per hour, faster than any human-made object has ever moved.",
+            "Its heat shield was expected to heat up to about a thousand degrees Celsius.",
+            "For days, nobody knew if it had survived. Then, late on the twenty-sixth of December, a beacon signal arrived. The probe was safe."
+          ],
+          "callout": "Closest pass: 24 December 2024"
+        }
+      ]
+    },
+    {
+      "name": "A Journey Around the Galaxy",
+      "scenes": [
+        {
+          "visual": "sun_galaxy",
+          "lines": [
+            "The Sun isn't sitting still, either. It is carrying the whole solar system around the centre of the Milky Way at about seven hundred and twenty thousand kilometres per hour.",
+            "Even at that speed, one lap of the galaxy takes about two hundred and thirty million years.",
+            "The last time the solar system was in this part of its orbit, the first dinosaurs were only just appearing on Earth."
+          ],
+          "callout": "One lap: about 230 million years"
+        }
+      ]
+    },
+    {
+      "name": "The Future of the Sun",
+      "scenes": [
+        {
+          "visual": "sun_future",
+          "lines": [
+            "The Sun won't shine forever. It is a little less than halfway through its life.",
+            "In about five billion years, it will start running out of hydrogen in its core.",
+            "Then it will swell into a red giant, so big that it will swallow Mercury and Venus, and possibly even Earth.",
+            "Finally, it will shed its outer layers and shrink into a white dwarf, a dense, Earth-sized ember that slowly cools over a very long time."
+          ],
+          "callout": "About 5 billion years from now"
+        },
+        {
+          "visual": "sun_closeup",
+          "lines": [
+            "But for now, the Sun is in the steady middle of its life, and it will keep shining much as it does today for a very long time.",
+            "It is just one of hundreds of billions of stars in our galaxy. But it is the only one we know of that keeps a living world warm.",
+            "If you could send a spacecraft anywhere near the Sun, would you fly through the corona, or watch a sunspot up close? Tell me in the comments, and subscribe for more journeys through space."
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "The Sun turns about 4 million tons of mass into energy every second, boils with granules the size of Texas, and has an outer atmosphere hundreds of times hotter than its surface. In this documentary we explore how the Sun was born from a collapsing cloud about 4.6 billion years ago, how big and how far away it really is, nuclear fusion in its 15-million-degree core, its layers, why its energy takes about 170,000 years to escape the radiative zone, granules and sunspots, its uneven spin, the mystery of the 2-million-degree corona, the total solar eclipse of 2 August 2027, solar flares and coronal mass ejections, the 1989 Quebec blackout and the Carrington Event, the May 2024 aurora superstorm, the 11-year solar cycle and Solar Cycle 25's maximum, Parker Solar Probe's record pass on 24 December 2024, the Sun's 230-million-year orbit of the Milky Way, and its future as a red giant and white dwarf.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated. Never look directly at the Sun.\n\nSources: NASA Science, Sun Facts; NASA Science, NASA's Parker Solar Probe Makes History With Closest Pass to Sun (December 2024); NASA Science, NASA, NOAA: Sun Reaches Maximum Phase in 11-Year Solar Cycle (October 2024); OpenStax Astronomy 2e, 16.2 Mass, Energy, and the Theory of Relativity; Space.com, Where will the total solar eclipse of Aug. 2, 2027 be visible?; NSF / National Solar Observatory, Inouye Solar Telescope first light (2020).",
+  "tags": [
+    "sun",
+    "space",
+    "the sun",
+    "solar flare",
+    "solar eclipse",
+    "parker solar probe",
+    "aurora",
+    "solar system",
+    "astronomy",
+    "space documentary"
+  ]
+}
