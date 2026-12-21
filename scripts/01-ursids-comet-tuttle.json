@@ -1,0 +1,78 @@
+{
+  "slug": "01-ursids-comet-tuttle",
+  "category": "SPACE FACT",
+  "theme": "#4f46e5",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The last meteor shower of the year peaks tonight, and every streak is dust from a comet.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "It's called the Ursids, and it arrives every year around the winter solstice.",
+      "emoji": "❄️"
+    },
+    {
+      "text": "The meteors seem to fly out of the Little Dipper, also called the Little Bear.",
+      "emoji": "🐻"
+    },
+    {
+      "text": "They appear to start near Kochab, a bright star in the Dipper's bowl.",
+      "emoji": "⭐"
+    },
+    {
+      "text": "The dust comes from comet Tuttle, which circles the Sun about every thirteen and a half years.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "Every December, Earth plows through its dust, which burns up in our sky.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "Pierre Méchain first spotted the comet from Paris in seventeen ninety.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "Horace Tuttle found it again in eighteen fifty eight, and it took his name.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Most years, the Ursids bring only about five to ten meteors an hour.",
+      "emoji": "🌙"
+    },
+    {
+      "text": "But in nineteen forty five and nineteen eighty six, it burst to around one hundred an hour.",
+      "emoji": "💥"
+    },
+    {
+      "text": "This year, the peak is expected late on December twenty second, universal time.",
+      "emoji": "🕙"
+    },
+    {
+      "text": "A bright Moon will wash out the faint ones, so watch for the brightest streaks.",
+      "emoji": "🌔"
+    },
+    {
+      "text": "It's best seen from the Northern Hemisphere, away from city lights.",
+      "emoji": "🌌"
+    },
+    {
+      "text": "Would you stay up in the cold to catch one?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The last meteor shower of 2026 peaks tonight ☄️",
+  "caption": "The Ursid meteor shower peaks on December 22, with meteors streaming from the Little Dipper. Every one is a grain of dust left behind by comet 8P/Tuttle.",
+  "hashtags": [
+    "#space",
+    "#meteorshower",
+    "#ursids",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

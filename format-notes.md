@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-21: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts format guidance returned the same guides already logged (YouMind repeatable formats, Mean CEO December 2026, revid.ai, virvid, Miraflow, Pippit, OpusClip niches). Nothing new on layout, caption style, hooks or pacing. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/))
+- Fact pages read today: [EarthSky: Ursid meteor shower](https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/), [Royal Museums Greenwich: Ursids 2026](https://www.rmg.co.uk/stories/space-astronomy/ursid-meteor-shower-when-where-see-it-uk), [History.com: electric Christmas tree lights](https://www.history.com/articles/electric-christmas-tree-lights), [IEEE Spectrum: history of electric Christmas lights](https://spectrum.ieee.org/history-electric-christmas-lights), [Guinness World Records: first electric Christmas tree lights](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians), [Wikipedia: Christmas lights](https://en.wikipedia.org/wiki/Christmas_lights), [NHM: coelacanths](https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html), [Scientific American: Old Four Legs](https://www.scientificamerican.com/blog/history-of-geology/december-22-1938-old-four-legs/), [Linda Hall Library: Marjorie Courtenay-Latimer](https://www.lindahall.org/about/news/scientist-of-the-day/marjorie-courtenay-latimer/)
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions, surprising outcome in sentence 1). Timely angles on the posting day (Dec 22): Ursid meteor shower peak, first electric Christmas tree (Dec 22 1882), coelacanth discovery (Dec 22 1938). Bottoms: parkour / marbles / runner; voices am_michael / af_heart / am_adam; video 2 uses poppins.
+
 ## 2026-12-20: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts format/caption guidance returned the same guides already logged (YouMind repeatable formats, Mean CEO December 2026, OpusClip caption best practices, revid.ai, FluxNote, virvid, Pippit, Miraflow); Metricool's faceless-channel guide repeats consistent voice + captions. Nothing new on layout, caption style or hooks. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [Metricool](https://metricool.com/faceless-youtube-channel/))
