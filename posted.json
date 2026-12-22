@@ -2211,6 +2211,39 @@
       ],
       "metricool_id": 477962115,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-23T10:00",
+      "slug": "01-norad-santa-tracker",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 479865222,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-23T12:00",
+      "slug": "02-first-transistor-christmas",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 479865254,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-23T18:00",
+      "slug": "03-robins-christmas-cards",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 479865293,
+      "status": "scheduled"
     }
   ]
 }
