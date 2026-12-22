@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-22: no new format signal; no change to shorts
+**Found**
+- Today's search for December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, Metricool faceless channel, OpusClip niches, revid.ai, virvid, Miraflow, FluxNote). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels))
+- Fact pages read today: [Smithsonian: NORAD tracking Santa](https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/), [NPR: Santa tracker began with a typo](https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport), [Military Times: the real story](https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/), [Computer History Museum: point-contact transistor](https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/), [Linda Hall Library: the transistor](https://www.lindahall.org/about/news/scientist-of-the-day/the-transistor/), [Scottish Wildlife Trust: robins and Christmas](https://scottishwildlifetrust.org.uk/2019/12/why-do-we-associate-robins-with-christmas/), [Discover Wildlife: robin facts](https://www.discoverwildlife.com/animal-facts/birds/facts-about-robins), [RSPB: robin](https://rspb.org.uk/birds-and-wildlife/robin), [BTO: robin](https://bto.org/understanding-birds/birdfacts/robin). Hedged: NORAD number "misprinted or misdialed" (Military Times says unclear) and "the legend grew"; left out robin max age (sources disagree) and female song (not in sources read).
+
+**Applied today**
+- Current style unchanged (split layout, Dr. Swordfish, centered bold captions, surprising outcome in sentence 1). Christmas-week angles for the posting day (Dec 23): NORAD Tracks Santa origin, transistor demo (Dec 23 1947), robins on Christmas cards. Bottoms: runner / parkour / marbles; voices bm_george / af_bella / am_michael; video 2 uses poppins.
+
 ## 2026-12-21: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts format guidance returned the same guides already logged (YouMind repeatable formats, Mean CEO December 2026, revid.ai, virvid, Miraflow, Pippit, OpusClip niches). Nothing new on layout, caption style, hooks or pacing. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/))

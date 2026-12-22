@@ -1,0 +1,78 @@
+{
+  "slug": "02-first-transistor-christmas",
+  "category": "TECH FACT",
+  "theme": "#d4a017",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The tiny switch inside every phone and computer was first shown off as a Christmas present.",
+      "emoji": "🎁"
+    },
+    {
+      "text": "On December twenty third, nineteen forty seven, two physicists at Bell Labs demonstrated it to their bosses.",
+      "emoji": "🔬"
+    },
+    {
+      "text": "John Bardeen and Walter Brattain had first got it working one week earlier.",
+      "emoji": "⚡"
+    },
+    {
+      "text": "It was a slab of germanium, a plastic wedge, and two gold contacts almost touching.",
+      "emoji": "🪨"
+    },
+    {
+      "text": "Brattain wrapped the wedge in gold foil and sliced it at the tip with a razor.",
+      "emoji": "🪒"
+    },
+    {
+      "text": "A small signal on one contact controlled the current through the other.",
+      "emoji": "🔊"
+    },
+    {
+      "text": "It amplified the signal up to a hundred times, without a vacuum tube.",
+      "emoji": "📈"
+    },
+    {
+      "text": "Tubes were bulky, fragile, power hungry, and needed time to warm up.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "Their boss, William Shockley, called it a magnificent Christmas present.",
+      "emoji": "🎄"
+    },
+    {
+      "text": "In nineteen forty eight, the name transistor was picked from a list that included iotatron.",
+      "emoji": "🗳️"
+    },
+    {
+      "text": "When it was announced, the New York Times gave it a few paragraphs on page forty six.",
+      "emoji": "🗞️"
+    },
+    {
+      "text": "In nineteen fifty six, the three men shared the Nobel Prize in Physics.",
+      "emoji": "🏅"
+    },
+    {
+      "text": "Today, the chips in phones and laptops hold billions of transistors.",
+      "emoji": "📱"
+    },
+    {
+      "text": "What gadget could you never live without?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The transistor was unveiled as a 'Christmas present' 🎁",
+  "caption": "On December 23, 1947, Bardeen and Brattain demonstrated the first transistor at Bell Labs: germanium, a plastic wedge and gold contacts. Today your phone holds billions of them!",
+  "hashtags": [
+    "#tech",
+    "#techfacts",
+    "#transistor",
+    "#history",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
