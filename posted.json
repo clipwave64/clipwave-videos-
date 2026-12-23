@@ -2244,6 +2244,39 @@
       ],
       "metricool_id": 479865293,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-24T10:00",
+      "slug": "01-silent-night-guitar",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 481814862,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-24T12:00",
+      "slug": "02-mistletoe-dung-on-a-twig",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 481814919,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-24T18:00",
+      "slug": "03-newton-born-christmas",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 481815100,
+      "status": "scheduled"
     }
   ]
 }
