@@ -2277,6 +2277,49 @@
       ],
       "metricool_id": 481815100,
       "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-25T10:00",
+      "slug": "01-halley-comet-christmas",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 483803665,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-25T12:00",
+      "slug": "02-glass-frog-hides-blood",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 483803713,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-25T18:00",
+      "slug": "03-sloppy-gift-wrap",
+      "networks": [
+        "tiktok",
+        "instagram",
+        "youtube"
+      ],
+      "metricool_id": 483803754,
+      "status": "scheduled"
+    },
+    {
+      "post_date": "2026-12-26T17:00",
+      "slug": "longform/earth-our-living-planet",
+      "networks": [
+        "youtube"
+      ],
+      "type": "long-form video",
+      "metricool_id": 483804057,
+      "status": "scheduled"
     }
   ]
 }
