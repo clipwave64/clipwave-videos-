@@ -584,6 +584,9 @@ def make(visual, dur, occurrence):
     if visual.startswith("sun_") or visual == "parker_flyby":
         import scenes_sun
         return scenes_sun.make(visual, dur, occurrence)
+    if visual.startswith("earth_"):
+        import scenes_earth
+        return scenes_earth.make(visual, dur, occurrence)
     if visual.startswith("moon_"):
         import scenes_moon
         return scenes_moon.make(visual, dur, occurrence)

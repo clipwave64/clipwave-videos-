@@ -1,0 +1,78 @@
+{
+  "slug": "01-halley-comet-christmas",
+  "category": "SPACE FACT",
+  "theme": "#2f6fd6",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "On Christmas night, seventeen fifty eight, a German farmer proved comets come back.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "His name was Johann Georg Palitzsch, a self-taught astronomer.",
+      "emoji": "🧑‍🌾"
+    },
+    {
+      "text": "Near Dresden, his telescope caught a faint, fuzzy smudge.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "It was the comet Edmond Halley had predicted, decades earlier.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Halley noticed that comets seen in fifteen thirty one, sixteen oh seven and sixteen eighty two moved the same way.",
+      "emoji": "🧮"
+    },
+    {
+      "text": "He guessed they were one comet, looping around the Sun about every seventy five years.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "Using Newton's laws of gravity, he predicted its return around seventeen fifty eight.",
+      "emoji": "🍎"
+    },
+    {
+      "text": "But Halley died in seventeen forty two, sixteen years too early to see it.",
+      "emoji": "🕯️"
+    },
+    {
+      "text": "French mathematicians then calculated how Jupiter and Saturn would delay it.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "They predicted its closest pass to the Sun in April seventeen fifty nine, within a month.",
+      "emoji": "📅"
+    },
+    {
+      "text": "It arrived in March, right inside their window.",
+      "emoji": "🎯"
+    },
+    {
+      "text": "For the first time, people knew comets were not omens, but objects obeying gravity.",
+      "emoji": "✨"
+    },
+    {
+      "text": "That is why it is called Halley's Comet, and it is due back in twenty sixty one.",
+      "emoji": "🌠"
+    },
+    {
+      "text": "How old will you be when it returns?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A farmer found Halley's Comet on Christmas night ☄️",
+  "caption": "On Christmas night 1758, farmer and self-taught astronomer Johann Georg Palitzsch spotted the comet Halley had predicted. Halley died 16 years before it came back. Next visit: 2061!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#halleyscomet",
+    "#astronomy",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

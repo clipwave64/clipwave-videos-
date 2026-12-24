@@ -1,0 +1,265 @@
+{
+  "slug": "earth-our-living-planet",
+  "title": "Earth: The Strangest Planet We Know | Space Documentary",
+  "voice": "am_michael",
+  "speed": 0.94,
+  "chapters": [
+    {
+      "name": "Intro",
+      "scenes": [
+        {
+          "visual": "earth_closeup",
+          "lines": [
+            "Right now, you are spinning at up to about one thousand miles an hour, and racing around the Sun at around sixty seven thousand miles an hour.",
+            "You can't feel any of it, because you are riding on a rocky ball covered in liquid water, wrapped in a thin blue blanket of air.",
+            "It is the only planet in our solar system with liquid water on its surface, and the only place in the whole universe where we know life exists.",
+            "We have explored dozens of worlds with our spacecraft, but none of them is quite as strange as this one.",
+            "This is Earth.",
+            "So let's take a journey around our own home planet, and see it the way an alien explorer might see it for the very first time."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Born From Dust",
+      "scenes": [
+        {
+          "visual": "earth_formation",
+          "callout": "About 4.5 billion years ago",
+          "lines": [
+            "About four and a half billion years ago, the young Sun was surrounded by a flat, spinning disk of gas, dust and rock.",
+            "Grains of dust stuck together into pebbles, pebbles into boulders, and boulders into bigger and bigger bodies.",
+            "Their gravity pulled in even more material, and over millions of years a few of them grew into planets.",
+            "The third one out from the Sun was a glowing ball of molten rock, battered again and again by leftover debris.",
+            "Heavy iron sank toward its centre, and lighter rock floated to the top. That is how Earth got its layers."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Collision That Made the Moon",
+      "scenes": [
+        {
+          "visual": "earth_impact",
+          "callout": "Theia: perhaps the size of Mars",
+          "lines": [
+            "Then, scientists think, something enormous happened.",
+            "A body that researchers call Theia, perhaps about the size of Mars, smashed into the young Earth.",
+            "The impact threw a huge cloud of molten and vaporised rock into orbit around our planet.",
+            "Over time, much of that debris came together to form the Moon.",
+            "Moon rocks brought back by the Apollo astronauts suggest the Moon formed only tens of millions of years after the solar system began.",
+            "Not every detail is settled. Some scientists think it may have been a series of smaller impacts instead of one giant hit.",
+            "But either way, Earth's big companion was probably born in violence."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A Water World",
+      "scenes": [
+        {
+          "visual": "earth_zircon",
+          "callout": "Oldest crystals: about 4.4 billion years",
+          "lines": [
+            "For a long time, scientists pictured the early Earth as a hellish place, too hot for any oceans at all.",
+            "Then tiny crystals called zircons, found in the Jack Hills of Western Australia, changed that picture.",
+            "Some of them are about four point four billion years old, among the oldest pieces of Earth ever found.",
+            "Their chemistry hints that they formed in the presence of liquid water, perhaps even an ocean.",
+            "So water may have appeared on Earth surprisingly early, when the planet was still very young."
+          ]
+        },
+        {
+          "visual": "earth_oceans",
+          "callout": "Oceans: about 71% of the surface",
+          "lines": [
+            "Today, oceans cover about seventy one percent of Earth's surface, and they hold about ninety seven percent of all its water.",
+            "From space, that is what makes our world look so blue.",
+            "And yet we know surprisingly little about them.",
+            "By twenty twenty six, only about twenty nine percent of the seafloor had been mapped with modern high resolution sonar.",
+            "Explorers have actually seen less than one thousandth of one percent of the deep seafloor with their own eyes or cameras."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inside the Earth",
+      "scenes": [
+        {
+          "visual": "earth_layers",
+          "callout": "Inner core: up to about 5,400 °C",
+          "lines": [
+            "If you could slice the Earth in half, you would find it is built like a layered ball.",
+            "On the outside is the thin crust, about nineteen miles deep under the continents, and only about three miles thick under the oceans.",
+            "Below that is the mantle, about eighteen hundred miles of hot rock that slowly flows over millions of years.",
+            "Then comes the outer core, a layer of liquid iron and nickel about fourteen hundred miles thick.",
+            "And at the very centre is the solid inner core, with temperatures of up to about five thousand four hundred degrees Celsius.",
+            "That is roughly as hot as the surface of the Sun."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moving Continents",
+      "scenes": [
+        {
+          "visual": "earth_plates",
+          "lines": [
+            "The crust is not one solid shell. It is broken into giant pieces called tectonic plates.",
+            "They drift on the hot, slowly churning mantle below, at roughly the same speed your fingernails grow.",
+            "That sounds slow, but over tens of millions of years it adds up to thousands of miles.",
+            "Where plates pull apart, new crust forms. Where they collide, mountains rise. Where they grind past each other, the ground can shake.",
+            "Earthquakes, volcanoes and mountain ranges are all part of this slow motion machine."
+          ]
+        },
+        {
+          "visual": "earth_pangaea",
+          "callout": "Pangea: about 300-200 million years ago",
+          "lines": [
+            "Because of plate tectonics, the map of the world keeps changing.",
+            "From about three hundred to two hundred million years ago, almost all of the land was joined into one supercontinent called Pangea.",
+            "Then a crack grew between Africa, South America and North America, and the pieces slowly drifted apart.",
+            "The Atlantic Ocean is still getting wider today. Millions of years from now, the world map will look completely different again."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "An Invisible Shield",
+      "scenes": [
+        {
+          "visual": "earth_magnetic",
+          "lines": [
+            "Deep inside that liquid outer core, molten iron is constantly churning.",
+            "Heat from below and the spin of the planet keep it moving, and that motion creates electric currents.",
+            "Those currents generate a magnetic field that surrounds the entire Earth like an invisible bubble.",
+            "This bubble helps protect our atmosphere from being worn away by the solar wind, the stream of particles constantly blowing from the Sun.",
+            "The field is not fixed. Earth's magnetic north pole has wandered more than six hundred miles since eighteen thirty one.",
+            "And every few hundred thousand years on average, the whole field flips, so that a compass would point south. The last full flip happened about seven hundred eighty thousand years ago."
+          ]
+        },
+        {
+          "visual": "sun_aurora",
+          "lines": [
+            "Sometimes, energetic particles slip through and rain down into the upper atmosphere near the poles.",
+            "When they hit the air, it glows in shimmering curtains of green, red and purple.",
+            "These are the northern and southern lights, the aurora, and they are Earth's shield made visible."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "How Life Changed the Sky",
+      "scenes": [
+        {
+          "visual": "earth_oxygen",
+          "callout": "Great Oxidation Event: 2.4-2.1 billion years ago",
+          "lines": [
+            "Today, the air you breathe is about seventy eight percent nitrogen and twenty one percent oxygen.",
+            "But the early atmosphere had almost no oxygen at all.",
+            "Scientists think life began very early, perhaps around three point eight billion years ago.",
+            "Later, tiny microbes called cyanobacteria learned a new trick. They used sunlight and water to make food, and released oxygen as waste.",
+            "For hundreds of millions of years they pumped it out, until sometime between two point four and two point one billion years ago, oxygen began to build up in the air.",
+            "Scientists call it the Great Oxidation Event. It was poison to many early microbes, but it opened the door for complex life.",
+            "High in the sky, some of that oxygen became the ozone layer, a natural sunscreen against harmful ultraviolet light."
+          ]
+        },
+        {
+          "visual": "earth_snowball",
+          "callout": "About 720-635 million years ago",
+          "lines": [
+            "Earth's climate has also swung to extremes.",
+            "Between about seven hundred twenty and six hundred thirty five million years ago, many scientists think ice spread so far that the planet may have been almost completely frozen.",
+            "They call it Snowball Earth. Geologists still argue about just how icy it really got.",
+            "But not long after the great freeze ended, the first many celled creatures are thought to have emerged in the oceans."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tilted Seasons",
+      "scenes": [
+        {
+          "visual": "earth_seasons",
+          "callout": "Axis tilt: about 23.4°",
+          "lines": [
+            "Here is something many people get wrong. Summer does not happen because Earth gets closer to the Sun.",
+            "Earth's axis is tilted by about twenty three point four degrees.",
+            "As we travel around the Sun, first one half of the planet leans toward it, and then the other.",
+            "The half that leans toward the Sun gets more direct sunlight and longer days. That is summer.",
+            "In fact, Earth is closest to the Sun in early January, during winter in the northern half of the world.",
+            "At that point we are about ninety one point four million miles away, compared with about ninety four point five million miles in early July."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Longer Days",
+      "scenes": [
+        {
+          "visual": "earth_spin",
+          "callout": "1.4 billion years ago: a day was just over 18 hours",
+          "lines": [
+            "Today one spin of the Earth takes about twenty four hours. But it was not always that way.",
+            "The Moon's gravity raises tides in our oceans, and those tides act like a very gentle brake on Earth's spin.",
+            "At the same time, the Moon is slowly drifting away from us, by about three point eight centimetres every year.",
+            "Scientists studying ancient rock layers found that about one point four billion years ago, a day on Earth lasted just over eighteen hours.",
+            "So the days are getting longer, but so slowly that you would never notice it in a lifetime."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seeing Ourselves From Space",
+      "scenes": [
+        {
+          "visual": "earth_from_moon",
+          "callout": "Earthrise: 24 December 1968",
+          "lines": [
+            "For almost all of history, nobody had ever seen the whole Earth from the outside.",
+            "That changed with Apollo eight. On the twenty fourth of December, nineteen sixty eight, astronauts Frank Borman, Jim Lovell and Bill Anders were orbiting the Moon.",
+            "As their spacecraft came around from behind the Moon, they saw the Earth rising over the grey lunar horizon.",
+            "Bill Anders took a photograph of it. It became known as Earthrise, one of the most famous pictures ever taken.",
+            "A small blue and white world, floating alone in the blackness of space."
+          ]
+        },
+        {
+          "visual": "earth_pale_dot",
+          "callout": "Pale Blue Dot: 14 February 1990",
+          "lines": [
+            "Twenty two years later, another spacecraft looked back from much farther away.",
+            "On the fourteenth of February, nineteen ninety, Voyager one turned its camera toward home from about six billion kilometres from the Sun.",
+            "The astronomer Carl Sagan had pushed for the picture. In it, Earth is only about one pixel across, a tiny speck in a beam of scattered sunlight.",
+            "It is called the Pale Blue Dot. Everyone who has ever lived, lived on that dot."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Future of Earth",
+      "scenes": [
+        {
+          "visual": "earth_future",
+          "callout": "Sun: about 10% brighter per billion years",
+          "lines": [
+            "Earth will not stay the same forever.",
+            "The Sun is very slowly getting brighter, by about ten percent every billion years.",
+            "Scientists estimate that in roughly a billion years, that extra heat could make it very hard for life to survive here, although the exact timing depends on which model you ask.",
+            "Long before then, the continents will have moved again, and the Moon will have drifted farther away.",
+            "But for now, our planet is in just the right place, with just the right mix of water, air and shielding to be home."
+          ]
+        },
+        {
+          "visual": "earth_closeup",
+          "lines": [
+            "We have sent robots to Mars, flown past Pluto and touched the edge of the Sun.",
+            "And yet the most remarkable world we have ever found is the one under our feet.",
+            "A planet with oceans, moving continents, an invisible shield and air made breathable by tiny microbes.",
+            "Which fact about Earth surprised you the most? Tell me in the comments, and subscribe for more journeys across the solar system."
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "Earth is the only planet in our solar system with liquid water on its surface, and the only place we know of with life. In this documentary we explore how Earth formed about 4.5 billion years ago, the giant impact that scientists think made the Moon, 4.4-billion-year-old zircon crystals that hint at very early water, our barely mapped oceans, Earth's layers and its 5,400 °C inner core, plate tectonics and the supercontinent Pangea, the magnetic field and the aurora, how cyanobacteria filled the air with oxygen in the Great Oxidation Event, Snowball Earth, why the seasons come from Earth's tilt and not its distance from the Sun, how the Moon is slowly lengthening our days, the Apollo 8 Earthrise photo of 24 December 1968, Voyager 1's Pale Blue Dot, and Earth's distant future.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Science, Earth: Facts; NASA Science, Earth's Magnetosphere: Protecting Our Planet from Harmful Space Energy; NASA Science, Moon Formation; NASA Earth Observatory, Ancient Crystals Suggest Earlier Ocean; NASA, Apollo 8 Astronaut Bill Anders Captures Earthrise; NASA Science, Voyager 1's Pale Blue Dot; NASA Space Place, What Causes the Seasons?; USGS, How fast do tectonic plates move? and What was Pangea?; NOAA Ocean Exploration, How much of the ocean have we explored?; American Society for Microbiology, The Great Oxidation Event: How Cyanobacteria Changed Life; University of Wisconsin-Madison, Thank the Moon for Earth's lengthening day (2018); Space.com, Snowball Earth; The Conversation, The Sun won't die for 5 billion years, so why do humans have only 1 billion years left on Earth?; Space.com, How fast is Earth moving?",
+  "tags": ["earth", "planet earth", "space", "earthrise", "pale blue dot", "plate tectonics", "snowball earth", "solar system", "astronomy", "space documentary"]
+}
