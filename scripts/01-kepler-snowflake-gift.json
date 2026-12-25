@@ -1,0 +1,86 @@
+{
+  "slug": "01-kepler-snowflake-gift",
+  "category": "SCIENCE FACT",
+  "theme": "#4a90d9",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "A famous astronomer once gave his patron a New Year's present made of snow.",
+      "emoji": "❄️"
+    },
+    {
+      "text": "His name was Johannes Kepler, and he was born on December twenty seventh, fifteen seventy one.",
+      "emoji": "🎂"
+    },
+    {
+      "text": "He's famous for working out how planets orbit the Sun.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "In sixteen eleven, in Prague, he wrote a tiny booklet called On the Six-Cornered Snowflake.",
+      "emoji": "📜"
+    },
+    {
+      "text": "The booklet was only twenty four pages long.",
+      "emoji": "📄"
+    },
+    {
+      "text": "It was a gift for a court counsellor named Wacker.",
+      "emoji": "🎁"
+    },
+    {
+      "text": "Kepler wanted a gift so cheap and fleeting that it was almost nothing.",
+      "emoji": "💨"
+    },
+    {
+      "text": "So he picked something that was a pun on nothing.",
+      "emoji": "😏"
+    },
+    {
+      "text": "In Latin, snow is nix, which sounds almost like the German word for nothing.",
+      "emoji": "🗣️"
+    },
+    {
+      "text": "Then he asked a serious question: why do snowflakes have six corners?",
+      "emoji": "🤔"
+    },
+    {
+      "text": "He compared them to beehives and wondered if tiny frozen balls were stacking in neat patterns.",
+      "emoji": "🐝"
+    },
+    {
+      "text": "He guessed this stacking was the tightest way to pack spheres, like oranges in a pile.",
+      "emoji": "🍊"
+    },
+    {
+      "text": "That became the Kepler conjecture, and it took almost four hundred years to prove.",
+      "emoji": "🧮"
+    },
+    {
+      "text": "Mathematician Thomas Hales cracked it with computers in nineteen ninety eight.",
+      "emoji": "💻"
+    },
+    {
+      "text": "Today we know the six corners come from how water molecules lock together in ice.",
+      "emoji": "💧"
+    },
+    {
+      "text": "What's the best cheap gift you've ever been given?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Kepler's New Year's gift was a snowflake ❄️",
+  "caption": "In 1611, astronomer Johannes Kepler gave his patron a booklet about snowflakes as a New Year's gift. His guess about stacking spheres took nearly 400 years to prove!",
+  "hashtags": [
+    "#science",
+    "#sciencefacts",
+    "#snowflake",
+    "#kepler",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-25: no new format signal; no change to shorts
+**Found**
+- Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
+- Fact pages read today: [Nature: Kepler's seasonal gift](https://www.nature.com/articles/432953a), [IUCr: Kepler the first scientific crystallographer](https://www.iucr.org/news/newsletter/volume-32/number-1/johannes-kepler-the-first-scientific-crystallographer), [Philip Ball: 400 years of snowflakes](https://philipball.blogspot.com/2011/12/400-years-of-snowflakes.html), [Doing History in Public: the nix pun](https://doinghistoryinpublic.org/2025/05/12/23-perhaps-the-most-famous-new-years-gift-in-science/), [UCAR HAO: Kepler bio](https://www2.hao.ucar.edu/education/scientists/johannes-kepler-1571-1630), [Salon Indien du Grand Cafe (Wikipedia)](https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9), [National Geographic: the Lumiere brothers](https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers), [HISTORY: first commercial movie screened](https://www.history.com/this-day-in-history/december-28/first-commercial-movie-screened), [Save the Kiwi: life cycle](https://savethekiwi.nz/about-kiwi/kiwi-facts/kiwi-life-cycle/), [San Diego Zoo: kiwi](https://animals.sandiegozoo.org/node/137). Left out the Charles Bridge snowflake story (sources call it "supposedly"), the ticket price (not confirmed in sources read) and the patron's name conflict (UCAR says Rudolf II; Nature, IUCr and others say Wacker, used Wacker)
+
+**Applied today**
+- Same proven split-screen style, Dr. Swordfish presenting; bottoms rotated (marbles / parkour / runner), voices am_adam / bm_george / af_bella, fonts montserrat / poppins / montserrat.
+
 ## 2026-12-24: no new format signal; no change to shorts
 **Found**
 - Today's search for December 2026 faceless Shorts format guidance returned the same guides already logged (YouMind repeatable formats, Mean CEO December 2026, revid.ai, virvid, OpusClip niches, Miraflow, FluxNote, Pippit). Nothing new on layout, caption style, hooks or pacing. ([YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))

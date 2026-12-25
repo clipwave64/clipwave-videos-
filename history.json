@@ -1,997 +1,1012 @@
 {
-  "topics": [
-    {
-      "date": "2026-10-19",
-      "niche": "space",
-      "topic": "A day on Venus is longer than its year; Venus spins backwards"
-    },
-    {
-      "date": "2026-10-19",
-      "niche": "history",
-      "topic": "Cleopatra lived closer in time to the Moon landing than to the Great Pyramid"
-    },
-    {
-      "date": "2026-10-19",
-      "niche": "psychology",
-      "topic": "The Zeigarnik effect: unfinished tasks are remembered better"
-    },
-    {
-      "date": "2026-10-20",
-      "niche": "space",
-      "topic": "Orionid meteor shower is dust from Halley's Comet (peaks Oct 21-22, ~66 km/s)"
-    },
-    {
-      "date": "2026-10-20",
-      "niche": "animals",
-      "topic": "Octopuses have three hearts and blue copper-based blood; systemic heart stops when swimming"
-    },
-    {
-      "date": "2026-10-20",
-      "niche": "human body",
-      "topic": "Astronauts grow up to 3% taller in space"
-    },
-    {
-      "date": "2026-10-21",
-      "niche": "history",
-      "topic": "First parachute jump: Garnerin, Paris, Oct 22 1797 (silk parachute from balloon)"
-    },
-    {
-      "date": "2026-10-21",
-      "niche": "animals",
-      "topic": "Vampire bats regurgitate/share blood meals with hungry roostmates, incl. non-kin"
-    },
-    {
-      "date": "2026-10-21",
-      "niche": "science",
-      "topic": "Bananas are slightly radioactive (potassium-40, banana equivalent dose)"
-    },
-    {
-      "date": "2026-10-22",
-      "niche": "science",
-      "topic": "Mole Day (Oct 23, 6:02-6:02) and Avogadro's number 6.02x10^23; a mole of water is ~18 g"
-    },
-    {
-      "date": "2026-10-22",
-      "niche": "history",
-      "topic": "First jack-o'-lanterns were carved from turnips (Ireland/Scotland) and beets (England); pumpkins in America"
-    },
-    {
-      "date": "2026-10-22",
-      "niche": "space",
-      "topic": "Sugar-cube of neutron star weighs ~1 billion tons; ~20 km wide; spin hundreds of times/sec"
-    },
-    {
-      "date": "2026-10-23",
-      "niche": "history",
-      "topic": "First person over Niagara Falls in a barrel: Annie Edson Taylor, Oct 24 1901, her 63rd birthday (cat tested barrel first)"
-    },
-    {
-      "date": "2026-10-23",
-      "niche": "animals",
-      "topic": "Owls can't move their tubular eyes; rotate heads ~270 degrees; 14 neck vertebrae vs 7 in humans"
-    },
-    {
-      "date": "2026-10-23",
-      "niche": "science",
-      "topic": "Clocks go back Oct 25 2026 in Europe (US Nov 1); Germany first nationwide DST in 1916 to save fuel in WWI; Franklin's 1784 joke essay"
-    },
-    {
-      "date": "2026-10-24",
-      "niche": "history",
-      "topic": "Statue of Liberty was originally shiny copper; unveiled Oct 28 1886; copper ~2 pennies thick; green patina from ~1903, fully green ~1920; 1906 paint plan dropped; patina protects"
-    },
-    {
-      "date": "2026-10-24",
-      "niche": "space",
-      "topic": "Félicette, first cat in space: Oct 18 1963, French Véronique rocket from Algeria, >150 km, ~5 min weightless, 13 min flight, recovered; statue 2019"
-    },
-    {
-      "date": "2026-10-24",
-      "niche": "science",
-      "topic": "Pumpkins are botanical berries (pepo) like watermelons/cucumbers; bananas, tomatoes are berries; strawberries/raspberries are not"
-    },
-    {
-      "date": "2026-10-25",
-      "niche": "history",
-      "topic": "Smallpox: only human disease eradicated; last natural case Ali Maow Maalin, Merca Somalia, rash Oct 26 1977; WHO certified eradication Oct 26 1979; he later volunteered for polio"
-    },
-    {
-      "date": "2026-10-25",
-      "niche": "animals",
-      "topic": "Crows remember human faces (UW Seattle caveman-mask study, Marzluff); untrapped and young crows learned to scold; 20%->60% at one site after 5 years"
-    },
-    {
-      "date": "2026-10-25",
-      "niche": "space",
-      "topic": "Mars sunsets are blue (dust forward-scatters blue light); photographed by Curiosity/Opportunity; daytime sky butterscotch"
-    },
-    {
-      "date": "2026-10-26",
-      "niche": "history",
-      "topic": "NYC subway opened Oct 27 1904 (IRT, 9.1 mi, 28 stations, nickel fare); Mayor McClellan drove first train to 103rd St; 100k+ riders first evening"
-    },
-    {
-      "date": "2026-10-26",
-      "niche": "animals",
-      "topic": "Wood frogs freeze solid in winter: up to 60% of body ice, heart/breathing stop, up to 7 months in Alaska, glucose antifreeze"
-    },
-    {
-      "date": "2026-10-26",
-      "niche": "human body",
-      "topic": "Goosebumps: arrector pili muscles raise hairs; fur insulation/look bigger in animals; sympathetic (fight-or-flight) so emotions trigger it; likely evolutionary leftover in humans"
-    },
-    {
-      "date": "2026-10-27",
-      "niche": "tech",
-      "topic": "First ARPANET message Oct 29 1969: UCLA (Charley Kline) to SRI, 'LOGIN' crashed after 'LO'; full login ~1 hour later"
-    },
-    {
-      "date": "2026-10-27",
-      "niche": "history",
-      "topic": "War of the Worlds radio broadcast Oct 30 1938 (Orson Welles): mass panic largely a newspaper myth; Hooper survey ~2% listening; most on Chase and Sanborn Hour"
-    },
-    {
-      "date": "2026-10-27",
-      "niche": "space",
-      "topic": "Skull-shaped asteroid 2015 TB145 flew by Oct 31 2015 at ~1.3 lunar distances, ~600 m wide, likely dead comet (Arecibo radar)"
-    },
-    {
-      "date": "2026-10-28",
-      "niche": "history",
-      "topic": "Houdini died Halloween Oct 31 1926 in Detroit (100th anniversary 2026); secret code 'Rosabelle... believe' with wife Bess; she held Halloween séances 10 years, last 1936 Knickerbocker Hotel rooftop; tradition continues"
-    },
-    {
-      "date": "2026-10-28",
-      "niche": "animals",
-      "topic": "Mantis shrimp punch ~50 mph, <3 ms, up to 10,000 g; cavitation bubbles boil water, second impact, flashes of light; broke 1/4-inch aquarium glass (1998)"
-    },
-    {
-      "date": "2026-10-28",
-      "niche": "space",
-      "topic": "Saturn is the only planet less dense than water (~0.69 g/cm3); NASA 'float in a bathtub' joke; ~9x Earth's width; would fall apart (no solid surface)"
-    },
-    {
-      "date": "2026-10-29",
-      "niche": "space",
-      "topic": "Halloween is a cross-quarter day (midway between autumn equinox and winter solstice); Celtic Samhain 'summer's end', new year; true midpoint early Nov; Groundhog Day, May Day, Lammas"
-    },
-    {
-      "date": "2026-10-29",
-      "niche": "animals",
-      "topic": "Bats aren't blind: all species can see; flying foxes rely on big eyes, many can't echolocate; microbats use vision for distant landmarks; some UV vision"
-    },
-    {
-      "date": "2026-10-29",
-      "niche": "psychology",
-      "topic": "Recreational fear sweet spot: Aarhus Univ (Andersen et al., Psychological Science) 110 people in Vejle Denmark haunted house; enjoyment and heart rate inverted-U"
-    },
-    {
-      "date": "2026-10-30",
-      "niche": "history",
-      "topic": "Candy corn: 1880s Philadelphia, credited to George Renninger (Wunderle Candy Co.); sold as 'Chicken Feed' with rooster box; made by hand; Halloween icon after late-1940s trick-or-treating"
-    },
-    {
-      "date": "2026-10-30",
-      "niche": "space",
-      "topic": "Apollo footprints on the Moon could last millions of years: no wind/rain, no volcanoes; only slow solar-particle wear or meteorite hit; 12 moonwalkers 1969-1972"
-    },
-    {
-      "date": "2026-10-30",
-      "niche": "psychology",
-      "topic": "Face pareidolia: Hadjikhani et al. 2009 NeuroReport MEG study, face-like objects activate fusiform face area at ~165 ms (faces ~130/170 ms); ordinary objects do not"
-    },
-    {
-      "date": "2026-10-31",
-      "niche": "history",
-      "topic": "Michelangelo painted the Sistine Chapel ceiling standing on scaffolding, not lying on his back (myth from 1965 film The Agony and the Ecstasy); 1508-1512; first shown to public Nov 1 1512"
-    },
-    {
-      "date": "2026-10-31",
-      "niche": "animals",
-      "topic": "Koala fingerprints nearly indistinguishable from human prints (Henneberg, Adelaide, 1990s); only non-primates with them; convergent evolution; likely for gripping"
-    },
-    {
-      "date": "2026-10-31",
-      "niche": "space",
-      "topic": "HD 189733b: blue gas giant ~63 light-years away; blue likely from silicate (glass) particles; glass rain blown sideways by ~7000 km/h winds; >1000 C"
-    },
-    {
-      "date": "2026-11-01",
-      "niche": "space",
-      "topic": "ISS continuously occupied since Nov 2 2000 (Expedition 1: Shepherd, Gidzenko, Krikalev, ~4.5 months); 26 years in 2026; ~298 people from 26 countries; ~16 orbits/day"
-    },
-    {
-      "date": "2026-11-01",
-      "niche": "history",
-      "topic": "Tutankhamun tomb: first step found Nov 4 1922 as Carnarvon was about to stop funding; Carter 'wonderful things' Nov 26 1922; >5,000 objects; ~10 years to clear"
-    },
-    {
-      "date": "2026-11-01",
-      "niche": "psychology",
-      "topic": "Frequency illusion / Baader-Meinhof phenomenon: 1994 St. Paul Pioneer Press reader letter (Terry Mullen); Arnold Zwicky named it 2005; selective attention + confirmation bias"
-    },
-    {
-      "date": "2026-11-02",
-      "niche": "animals",
-      "topic": "Sea otters have the densest fur of any animal: 500,000-1,000,000 hairs per sq inch (Seattle Aquarium); no blubber; eat ~25% of body weight daily"
-    },
-    {
-      "date": "2026-11-02",
-      "niche": "history",
-      "topic": "Sandwich named after John Montagu, 4th Earl of Sandwich; 1762 gaming-table story from a French travel book (likely apocryphal, Britannica); Cook named Sandwich Islands (Hawaii) 1778; National Sandwich Day Nov 3"
-    },
-    {
-      "date": "2026-11-02",
-      "niche": "science",
-      "topic": "Humans emit faint visible light (ultraweak photon emission): Kobayashi & Okamura 2009 PLoS ONE; ~1000x weaker than eye can detect; peak ~4pm, low ~10am; face brightest; metabolic free-radical reactions"
-    },
-    {
-      "date": "2026-11-03",
-      "niche": "history",
-      "topic": "Gunpowder Plot 1605: ~36 barrels under House of Lords; Monteagle letter; Fawkes caught near midnight 4-5 Nov with fuse and watch; Yeomen of the Guard ceremonially search cellars before State Opening; Bonfire Night Nov 5"
-    },
-    {
-      "date": "2026-11-03",
-      "niche": "space",
-      "topic": "Neptune completed its first orbit since discovery (Galle, Sept 23 1846) in July 2011; ~165-year orbit; ~30 AU (NASA)"
-    },
-    {
-      "date": "2026-11-03",
-      "niche": "human body",
-      "topic": "You can't tickle yourself: cerebellum predicts and dampens self-produced touch (Blakemore, UCL); robot experiment, delay makes self-tickle feel more ticklish"
-    },
-    {
-      "date": "2026-11-04",
-      "niche": "space",
-      "topic": "Taurid meteor shower \"Halloween fireballs\": South Taurids peak Nov 5 2026, North Nov 12; Comet Encke (shortest orbit of major comets); slow, ~5/hr, larger debris makes fireballs (EarthSky, RMG)"
-    },
-    {
-      "date": "2026-11-04",
-      "niche": "history",
-      "topic": "X-rays discovered by Wilhelm Röntgen Nov 8 1895 (Würzburg); barium platinocyanide screen glowed; named X for unknown; wife's hand with ring X-ray Dec 22 1895; first Nobel Physics 1901; no patent (Britannica)"
-    },
-    {
-      "date": "2026-11-04",
-      "niche": "animals",
-      "topic": "Wombats poop cubes: shape forms in the intestine (~10 m long) via stiff and flexible wall sections (Georgia Tech/Univ. Tasmania, Soft Matter 2021; 2019 Ig Nobel Physics); placed on rocks/logs to communicate"
-    },
-    {
-      "date": "2026-11-05",
-      "niche": "history",
-      "topic": "Marie Curie (born Nov 7 1867, Warsaw): first woman Nobel, only person to win in two sciences; radium-contaminated notebooks kept in lead-lined boxes at Bibliotheque nationale de France; Ra-226 half-life ~1600 yrs"
-    },
-    {
-      "date": "2026-11-05",
-      "niche": "animals",
-      "topic": "Tardigrades survived 10 days exposed to open space on FOTON-M3 (Sept 2007; Jonsson et al., Current Biology 2008); revived, some laid eggs that hatched; tun state"
-    },
-    {
-      "date": "2026-11-05",
-      "niche": "geography",
-      "topic": "Alaska is northernmost, westernmost and easternmost US state: Aleutians cross 180th meridian (Semisopochnoi Island in Eastern Hemisphere)"
-    },
-    {
-      "date": "2026-11-06",
-      "niche": "space",
-      "topic": "Pale Blue Dot: Voyager 1 photo Feb 14 1990 from ~6 billion km, Earth ~0.12 pixel; Carl Sagan (born Nov 9 1934) pushed for it"
-    },
-    {
-      "date": "2026-11-06",
-      "niche": "history",
-      "topic": "'Dr. Livingstone, I presume?' (Stanley, Ujiji, 1871) probably invented: Stanley's diary pages for the meeting torn out, Livingstone never mentioned it (Tim Jeal biography 2007)"
-    },
-    {
-      "date": "2026-11-06",
-      "niche": "animals",
-      "topic": "Sharks are older than trees: earliest shark scales ~450 million years ago, first trees ~385 million years ago; sharks survived all five mass extinctions"
-    },
-    {
-      "date": "2026-11-07",
-      "niche": "space",
-      "topic": "Moon recedes ~3.8 cm/yr from Earth, measured by lunar laser ranging off Apollo retroreflectors; caused by tides (NASA)"
-    },
-    {
-      "date": "2026-11-07",
-      "niche": "tech",
-      "topic": "First computer bug: moth found in Harvard Mark II relay Sept 9 1947, taped in logbook 'First actual case of bug being found'; logbook at Smithsonian NMAH (Britannica, NHHC)"
-    },
-    {
-      "date": "2026-11-07",
-      "niche": "animals",
-      "topic": "A honey bee makes ~1/12 teaspoon of honey in its lifetime; summer workers live ~5-6 weeks (American Bee Journal, Kansas DOT Pollinator Partners)"
-    },
-    {
-      "date": "2026-11-08",
-      "niche": "tech",
-      "topic": "Hedy Lamarr (born Nov 9 1914, Austria) + George Antheil: frequency-hopping patent US 2,292,387 (1942) to stop jamming of radio-controlled torpedoes; NIHF 2014"
-    },
-    {
-      "date": "2026-11-08",
-      "niche": "space",
-      "topic": "Voyager Golden Records: gold-plated copper, greetings in 55 languages, 115 images, music; committee chaired by Carl Sagan (born Nov 9 1934)"
-    },
-    {
-      "date": "2026-11-08",
-      "niche": "psychology",
-      "topic": "Spotlight effect: Gilovich, Medvec & Savitsky 2000 Cornell Barry Manilow T-shirt study, ~50% predicted vs ~25% noticed"
-    },
-    {
-      "date": "2026-11-09",
-      "niche": "animals",
-      "topic": "Greenland shark: Nielsen et al. 2016 Science, eye-lens radiocarbon dating of 28 females; largest ~392 years estimated; longest-lived vertebrates; females mature ~150 years"
-    },
-    {
-      "date": "2026-11-09",
-      "niche": "geography",
-      "topic": "France has the most time zones: 12 (13 with Antarctic claim) via overseas territories; Russia and USA 11 each"
-    },
-    {
-      "date": "2026-11-09",
-      "niche": "psychology",
-      "topic": "IKEA effect: Norton, Mochon, Ariely; subjects paid 63% more for self-assembled furniture; origami builders valued own work ~5x non-builders"
-    },
-    {
-      "date": "2026-11-10",
-      "niche": "tech",
-      "topic": "Einstein-Szilard refrigerator: US patent 1,781,541 granted Nov 11 1930 (filed Dec 16 1927); no moving parts, heat-powered, ammonia/butane/water; inspired by Berlin family killed by fridge gas leak; Electrolux bought a patent; Freon made compressors safe; Oxford revival 2008"
-    },
-    {
-      "date": "2026-11-10",
-      "niche": "space",
-      "topic": "1833 Leonid meteor storm (Nov 12-13, North America, tens of thousands/hr, 'night the stars fell'); Denison Olmsted (Yale) found the radiant in Leo; Comet Tempel-Tuttle ~33 yr; ~71 km/s; 2026 peak ~Nov 17, ~10-15/hr"
-    },
-    {
-      "date": "2026-11-10",
-      "niche": "psychology",
-      "topic": "Doorway effect / location updating effect: Radvansky (Notre Dame) 2011, virtual and real rooms, more forgetting after doorways, returning didn't help; event boundaries; later studies: mainly under high memory load"
-    },
-    {
-      "date": "2026-11-11",
-      "niche": "history",
-      "topic": "Nellie Bly round-the-world trip: left Hoboken Nov 14 1889 (New York World), met Jules Verne in Amiens, rival Elizabeth Bisland (Cosmopolitan), bought a monkey, back Jan 25 1890; 72 days 6 h 11 min"
-    },
-    {
-      "date": "2026-11-11",
-      "niche": "science",
-      "topic": "More trees on Earth than stars in the Milky Way: Crowther et al. 2015 Nature ~3.04 trillion trees (~422/person, prior est. ~400 billion), ~15 billion cut/yr, ~46% fewer since civilization began; Milky Way ~100-400 billion stars"
-    },
-    {
-      "date": "2026-11-11",
-      "niche": "animals",
-      "topic": "Axolotl regeneration: regrows limbs, heart, spinal cord, parts of brain without scarring; neoteny (feathery gills), lungs + skin breathing; up to 12 in, 10-15 yr; critically endangered, Xochimilco canals, ~50-1,000 left (IUCN via Nat Geo)"
-    },
-    {
-      "date": "2026-11-12",
-      "niche": "space",
-      "topic": "Apollo 12 struck by lightning twice (T+36.5 s, T+52 s) after launch Nov 14 1969; fuel cells offline, telemetry garbled; John Aaron 'SCE to AUX', Bean flipped switch; vehicle-triggered lightning; landed Nov 19, visited Surveyor 3 (NASA AFJ)"
-    },
-    {
-      "date": "2026-11-12",
-      "niche": "animals",
-      "topic": "Flamingos are pink from carotenoids in algae/brine shrimp; chicks hatch white/gray; both parents make pink-red crop milk and can fade almost white by end of breeding season; feed head upside down; six species; colonies >1 million (Discover Wildlife, EarthSky)"
-    },
-    {
-      "date": "2026-11-12",
-      "niche": "psychology",
-      "topic": "Ben Franklin effect: Franklin borrowed a rare book from a rival in the Pennsylvania Assembly, became friends; Jecker & Landy 1969: students asked by researcher to return quiz winnings liked him most, intermediary (secretary) lowest; Niiya 2015 replication"
-    },
-    {
-      "date": "2026-11-13",
-      "niche": "space",
-      "topic": "Arecibo message: sent Nov 16 1974 at telescope upgrade ceremony, Frank Drake, 1,679 bits = 23x73 primes, ~3 min, 1 MW, 2380 MHz; numbers, elements of life, DNA, human, solar system, telescope; Sagan test; target M13 (>300,000 stars), arrives ~25,000 years (NatGeo, Icarus 1975)"
-    },
-    {
-      "date": "2026-11-13",
-      "niche": "tech",
-      "topic": "Intel 4004 first commercial microprocessor: on sale Nov 15 1971, for Busicom 141-PF calculator; Hoff & Mazor cut 12 chips to 4; Faggin & Shima designed it, FF initials on die; 2,300 transistors, 740 kHz, 4-bit, 10 micrometre; adds two 8-digit numbers in 850 microseconds (Guinness, PC Gamer)"
-    },
-    {
-      "date": "2026-11-13",
-      "niche": "history",
-      "topic": "Suez Canal opened Nov 17 1869: work began Apr 25 1859 (~10 yrs), de Lesseps, forced labour/cholera, no locks (Napoleon's surveyors wrongly thought Red Sea higher), Empress Eugenie on L'Aigle, 164 km then ~193 km now, halved Britain-India trip, Ever Given Mar 23-29 2021, ~a tenth of world trade (History Hit, HISTORY, Wikipedia)"
-    },
-    {
-      "date": "2026-11-14",
-      "niche": "space",
-      "topic": "Lunokhod 1 first rover on another world: Luna 17 launched Nov 10, landed Nov 17 1970 Mare Imbrium; 8 wheels each with motor; solar lid, Po-210 heater; planned 3 lunar days, ran 11 (321 days); 10.54 km, >20,000 TV images, 206 panoramas, soil tests; French laser reflector, found by LRO 2010, APOLLO ~2,000 photons first try (Wikipedia, Guinness)"
-    },
-    {
-      "date": "2026-11-14",
-      "niche": "history",
-      "topic": "Gettysburg Address Nov 19 1863: cemetery dedication; Everett spoke ~2 hrs (~13,000 words), Lincoln 272 words ~2 min; photographers missed clean shot; envelope myth false; papers split on party lines; Everett letter next day 'two hours... two minutes'; 'world will little note'; five handwritten copies (HISTORY, Britannica, Ben's Guide)"
-    },
-    {
-      "date": "2026-11-14",
-      "niche": "animals",
-      "topic": "Hummingbirds: heart >1,200 bpm, ~50 bpm in torpor at night; hover/fly backwards; Americas only, >300 species; bee hummingbird (Cuba) smallest bird ~2 g; ruby-throated nonstop Gulf of Mexico ~500 miles (search results: Smithsonian SERC, Audubon, Journey North)"
-    },
-    {
-      "date": "2026-11-15",
-      "niche": "history",
-      "topic": "First crewed hot air balloon flight Nov 21 1783: Pilatre de Rozier & Marquis d'Arlandes, ~25 min, ~5 miles over Paris; Montgolfier paper-maker brothers (Annonay), burned straw/wool/old shoes; Sept 19 1783 Versailles test with sheep, duck, rooster ~8 min ~2 miles before Louis XVI & Marie Antoinette; king wanted to send prisoners; Franklin witnessed; sparks risk (HISTORY, APS News)"
-    },
-    {
-      "date": "2026-11-15",
-      "niche": "human body",
-      "topic": "Babies have ~275-300 bones vs 206 in adults: cartilage ossifies and bones fuse; skull several bones with fontanelles, close within 1-2 yrs, skull molds during birth; most fusion by puberty, collarbone early-mid 20s; bone living tissue; hands 27 + feet 26 each = 106, over half (Cleveland Clinic, Live Science, PopSci)"
-    },
-    {
-      "date": "2026-11-15",
-      "niche": "psychology",
-      "topic": "Mere exposure effect: Zajonc 1960s experiments (nonsense words, drawings, photos of faces, idiographs) rated more positively the more seen; Kunst-Wilson & Zajonc 1980 unrecognized flashed images still preferred; Goetzinger Oregon State black-bag student (hostile, curious, friendly); Bornstein 1989 meta-analysis 208 experiments; liking drops after too many repeats, songs (Wikipedia)"
-    },
-    {
-      "date": "2026-11-16",
-      "niche": "history",
-      "topic": "Day of Two Noons Nov 18 1883: towns set clocks by sun, noon signaled by ball drop/gong; 12:12 NY = 12:24 Boston = 11:17 Chicago; Dowd 1870 proposed zones 1 hr apart, Allen plan adopted; noon struck twice; NY noon ~3m58s earlier; Indianapolis Sentinel 'marry/die by railroad time'; Pittsburgh, Cleveland, Detroit refused; Standard Time Act 1918 (LOC blog, UPRR Museum, Untapped New York)"
-    },
-    {
-      "date": "2026-11-16",
-      "niche": "animals",
-      "topic": "Wild turkeys: fly ~55 mph short distances, run ~25 mph, roost in trees climbing limb to limb; females fly/males run when threatened; winter flocks 200+; poults leave nest within 24 h; male head changes color red/white/blue; snood, 1997 study females prefer long snoods; gobble heard a mile+; 5,000-6,000 feathers; ~30,000 early 1900s to ~7 million; spiral (male) vs J-shaped (female) droppings (Smithsonian, PBS Nature, NWF)"
-    },
-    {
-      "date": "2026-11-16",
-      "niche": "psychology",
-      "topic": "Cocktail party effect: Colin Cherry 1953, air traffic controllers, dichotic listening/shadowing; little recalled from unattended ear but pitch/gender changes and own name noticed; attenuation idea; infants 5 months detect own name; works best binaurally, one-ear people more distracted; peaks young adulthood, older adults harder (Wikipedia)"
-    },
-    {
-      "date": "2026-11-17",
-      "niche": "history",
-      "topic": "Lucy fossil found Nov 24 1974 at Hadar, Ethiopia by Donald Johanson & Tom Gray; forearm bone in gully, then skull, femur, ribs, pelvis, jaw; named after 'Lucy in the Sky with Diamonds' played at camp; Australopithecus afarensis ~3.2 million yrs; 47 bones ~40% of skeleton; ~3.5 ft, 60-65 lb; small brain but bipedal knee/pelvis; National Museum of Ethiopia (Live Science, ASU IHO)"
-    },
-    {
-      "date": "2026-11-17",
-      "niche": "space",
-      "topic": "Uranus spins on its side: tilt ~97.8 deg vs Earth 23.5; year ~84 Earth yrs; hemispheres in long sunlight/darkness; day ~17 h; likely struck by Earth-size icy object; min -371 F; methane gives blue; Herschel 1781 thought comet; moons named for Shakespeare/Pope characters; only Voyager 2 visited Jan 24 1986 (Live Science, timeanddate)"
-    },
-    {
-      "date": "2026-11-17",
-      "niche": "animals",
-      "topic": "Platypus fur glows blue-green under UV (Spaeth Anich et al., Mammalia 2020; Field Museum + Univ. Nebraska State Museum specimens); both sexes alike, purpose unknown; earlier glowing mammals opossums, flying squirrels (pink); lays eggs, venomous ankle spurs, no nipples (milk from belly pores), electrosensing bill, thick fur, nocturnal, eastern Australia (Live Science, Smithsonian, EarthSky/Wikipedia Monotreme)"
-    },
-    {
-      "date": "2026-11-18",
-      "niche": "history",
-      "topic": "First jukebox Nov 23 1889: Louis Glass & William Arnold, Palais Royale Saloon San Francisco; Edison electric (Class M) phonograph in oak cabinet + coin slot, 'nickel-in-the-slot', listening tubes, no speakers; one wax cylinder swapped by hand; ~25-lb battery; more in bars/restaurants/ferries; 1890 claim >$4,000; Gabel Automatic Entertainer 1906 24 songs; 'jukebox' from juke joints (Gullah 'rowdy'); ~750,000 US jukeboxes 1950s (Popular Mechanics, Wikipedia, Mystic Stamp, Wonderopolis)"
-    },
-    {
-      "date": "2026-11-18",
-      "niche": "space",
-      "topic": "Jupiter's Great Red Spot shrinking: ~41,000 km late 1800s (~3 Earths), 1.8 Earths at Voyager 1979, ~1.3 Earths (~16,000 km) by 2019; ~930 km/yr shrink from 2012; oval to circle; Juno >200 km deep; since at least 1800s, possibly 350+ yrs; cause and colour changes not understood (JPL 2019, Astronomy.com, Sky & Telescope)"
-    },
-    {
-      "date": "2026-11-18",
-      "niche": "psychology",
-      "topic": "Peak-end rule: Kahneman, Fredrickson, Schreiber & Redelmeier 1993 cold-water study (60 s at 14 C vs 60 s + 30 s warmed to 15 C; most chose to repeat longer); Fredrickson & Kahneman; duration neglect; Redelmeier colonoscopy trial with extra minutes, rated less unpleasant, more likely to return (Wikipedia, Colby cogblog)"
-    },
-    {
-      "date": "2026-11-19",
-      "niche": "history",
-      "topic": "On the Origin of Species published Nov 1859 (Darwin diary Nov 24, publisher records Nov 22), London, J. Murray; 1,250-copy first printing sold out in a day; 2nd ed 3,000 copies Jan 7 1860; full title '...Struggle for Life'; Beagle 1831 ~5 yrs; idea 1838 after Malthus; unpublished 1842/1844 sketches; Wallace letter 1858, joint Linnean Society reading; half of 'big book' done; only illustration tree diagram; Huxley defended; 250+ English editions, 29+ languages (Smithsonian Libraries, Lehigh, Univ. Missouri, EBSCO)"
-    },
-    {
-      "date": "2026-11-19",
-      "niche": "space",
-      "topic": "NASA InSight landed Nov 26 2018, Elysium Planitia near equator; entry ~12,300 mph, heat shield ~2,700 F, slowed to ~5 mph; 'seven minutes of terror'; MarCO cubesats relayed; CNES-provided SEIS; first marsquake Apr 2019; 1,313 marsquakes by May 2022; largest May 4 2022 ~magnitude 5; molten core ~half Earth's core size; HP3 mole stuck ~35-40 cm; dust on panels, mission ended Dec 2022 after ~4 yrs (collectSPACE, Astronomy.com, Space.com, Smithsonian, Wikipedia mirror)"
-    },
-    {
-      "date": "2026-11-19",
-      "niche": "psychology",
-      "topic": "Contagious yawning: ~half of adults catch yawns; triggered by seeing/hearing/thinking; Duke study 222 of 328; family>friends>strangers (Norscia & Palagi 2011) but empathy link not always replicated; kids ~4+; chimps and dogs; Nottingham 2017 Current Biology (Jackson) told not to yawn didn't reduce yawns, motor cortex excitability; brain-cooling (Gallup), more yawns ~20 C; yawning in womb; cause unknown (Psychology Today, PopSci, Big Think, Sleep.com, PsyBlog)"
-    },
-    {
-      "date": "2026-11-20",
-      "niche": "space",
-      "topic": "Hubble showed Andromeda is a separate galaxy: Cepheid spotted Oct 1923 with 100-inch Hooker (Mt Wilson), 'VAR!'; Leavitt period-luminosity; est. ~900,000 ly (modern ~2.5M); NYT Nov 23 1924; Shapley-Curtis 1920 debate; up to several trillion galaxies"
-    },
-    {
-      "date": "2026-11-20",
-      "niche": "science",
-      "topic": "Fibonacci Day Nov 23 (1,1,2,3): sunflower 55/34 spirals, pinecones/pineapples 8/13, golden angle ~137.5 deg, ratio -> 1.618; Leonardo of Pisa, Liber Abaci 1202 rabbit puzzle; known earlier in India; 657-sunflower study found exceptions"
-    },
-    {
-      "date": "2026-11-20",
-      "niche": "animals",
-      "topic": "Butterflies taste with their feet (tarsal chemoreceptors); females drum leaves to test host plants before egg-laying; coiled proboscis, newly emerged join two halves; antennae smell pheromones; males puddle for sodium; land on people for sweat salt; moths/flies also leg tasters"
-    },
-    {
-      "date": "2026-11-21",
-      "niche": "history",
-      "topic": "Alfred Nobel's will signed Nov 27 1895 at the Swedish-Norwegian Club, Paris (<1,000 handwritten words), most of fortune to 5 prizes (physics, chemistry, medicine, literature, peace); premature 'merchant of death' obituary story after brother Ludvig died 1888 (no original copy found, may be myth); dynamite 1867, 355 patents; relatives challenged will, ~5 yrs to set up foundation; died Dec 10 1896, first prizes 1901 (HISTORY, LOC)"
-    },
-    {
-      "date": "2026-11-21",
-      "niche": "space",
-      "topic": "Mariner 4: launched Nov 28 1964 (Mariner 3 failed Nov 5, shroud didn't jettison), 228-day cruise, flyby Jul 14-15 1965 at ~6,118 mi, 22 photos on tape, 8 1/3 bits/s, ~10 h per image; JPL telecom staff hand-colored first image from printed number strips with pastels, framed for director Pickering; moon-like craters, surface pressure ~1% of Earth's (JPL, NASA History, Space.com, Caltech)"
-    },
-    {
-      "date": "2026-11-21",
-      "niche": "animals",
-      "topic": "Dolphins sleep with half the brain (unihemispheric slow-wave sleep), opposite eye closed; ~4 h SWS per hemisphere per day (bottlenose), episodes ~40 min avg; float/log or swim slowly, captive ones on pool bottom; seen in calf a few weeks old; fur seals in water; frigatebirds sleep in flight (Rattenborg 2016); mallards at group edge watch outward (SciAm, Live Science, Lyamin 2008 review)"
-    },
-    {
-      "date": "2026-11-22",
-      "niche": "space",
-      "topic": "Curiosity rover (launched Nov 26 2011, Gale Crater, sky crane ~25 ft, MMRTG plutonium, ~1,982 lb) played Happy Birthday via SAM vibrations once in 2013 for first anniversary; no speaker/mic; stopped: no science gain, power/planning cost"
-    },
-    {
-      "date": "2026-11-22",
-      "niche": "animals",
-      "topic": "Wood frogs freeze in winter (Alaska/Canada leaf litter): heart and breathing stop, ice outside cells, glucose antifreeze, up to 60% frozen, 10-15 freeze-thaw cycles, up to 7 months frozen; thaw inside out, heart first"
-    },
-    {
-      "date": "2026-11-22",
-      "niche": "science",
-      "topic": "Turkey tryptophan myth: turkey ~same tryptophan as chicken/beef, cheddar more per gram; competes with other amino acids at blood-brain barrier; carbs/insulin may matter; big meals, alcohol, long day cause the slump"
-    },
-    {
-      "date": "2026-11-23",
-      "niche": "space",
-      "topic": "First pulsar: Jocelyn Bell (24, Cambridge grad student) found 'scruff' on chart paper (~100 ft/day by hand), confirmed Nov 28 1967 pulses every ~1.3 s; 4.5-acre telescope, 2000+ dipoles, built by students; nicknamed LGM-1 (little green men); second source 1.2 s elsewhere in sky ended alien idea; rotating neutron star ~10 mi across, lighthouse beams; 1974 Nobel to Hewish & Ryle, she was left out (Live Science, Space.com, Cambridge, APS News)"
-    },
-    {
-      "date": "2026-11-23",
-      "niche": "psychology",
-      "topic": "Pratfall effect: Aronson, Willerman & Floyd 1966 Psychonomic Science; 48 male Univ. of Minnesota students heard tape of College Quiz Bowl tryout; superior 92% correct (honor student, yearbook editor) vs average 30%; coffee spilled on new suit; superior+pratfall most liked, average+pratfall least; pratfall alone not significant (paper via paperity, APS, Brescia)"
-    },
-    {
-      "date": "2026-11-23",
-      "niche": "animals",
-      "topic": "Male seahorses get pregnant: female deposits eggs into brood pouch at base of male's tail after courtship dance; oxygen + nutrients, placenta-like tissue from father's skin (Liu et al. 2025), pouch fluid shifted to seawater; 10 days-6 weeks; birth by whole-body jerks flushing water, many hundreds of babies; miniature adults, no care, tiny fraction survive; pregnant again soon; pipefish dads too (Britannica, The Conversation, Discover Wildlife, Science News)"
-    },
-    {
-      "date": "2026-11-24",
-      "niche": "space",
-      "topic": "Ann Hodges hit by meteorite Nov 30 1954 near Sylacauga, Alabama (Oak Grove): napping on couch, through roof, hit console radio, bruised hip/hand; ~8.5 lb H4 chondrite; fireball seen in 3 states, thought plane crash; Air Force (Maxwell) took it; landlady Birdie Guy sued, settled; McKinney found 2nd piece next day, sold to Smithsonian (car + house); donated 1956 to Alabama Museum of Natural History; only person known hit (Wikipedia, Encyclopedia of Alabama, Astronomy.com, Smithsonian)"
-    },
-    {
-      "date": "2026-11-24",
-      "niche": "animals",
-      "topic": "Sloths poop about once a week, climbing down to base of tree (risk predators); live upside down (eat, sleep, mate, give birth); ~41 yd/day; metabolism ~40-45% of expected; digestion takes days, among slowest of mammals; Pauli et al. 2014: sloth moths lay eggs in dung, fertilize fur algae, camouflage, may eat algae; good swimmers (Smithsonian Zoo, WWF, SciAm/LiveScience, UW-Madison)"
-    },
-    {
-      "date": "2026-11-24",
-      "niche": "psychology",
-      "topic": "Barnum/Forer effect: Forer gave 39 students a Diagnostic Interest Blank, a week later the same sketch from astrology writing; rated ~4.3/5 (4.26 per other page); 'great need for other people to like and admire you', 'critical of yourself'; paper 1949 J Abnormal & Social Psych; Meehl named it Barnum effect 1956; stronger with vague, positive, personalized, authority; horoscopes, fortune telling, personality tests (Wikipedia)"
-    },
-    {
-      "date": "2026-11-25",
-      "niche": "history",
-      "topic": "Magellan named the Pacific: 5 ships left Spain 1519 for Spice Islands; Santiago wrecked, San Antonio deserted; strait found Oct 21 1520, 38 days to pass; 3 ships entered Pacific Nov 28 1520, reportedly cried with joy; called it pacific (peaceful) for calm water; 99 days before fresh food (Guam Mar 6 1521); scurvy, rat-fouled biscuits, leather off the yards; Pacific largest ocean, >half Earth's free water, all continents fit; Magellan killed Mactan Apr 27 1521; Victoria (Elcano) back Sept 1522, first circumnavigation (HISTORY, Britannica, EBSCO, NOAA)"
-    },
-    {
-      "date": "2026-11-25",
-      "niche": "human body",
-      "topic": "Charles Osborne hiccuped 68 years: began June 1922 near Union, Nebraska hanging a hog, fell; 20-40/min avg; ~430 million; stopped 1990, unknown why; mechanism diaphragm jerks down, glottis snaps shut = hic; triggers overeating, fizzy drinks, swallowed air, excitement; fetuses hiccup; theories fish/amphibian gill relic, newborns avoid choking on milk; cause unknown; home cures lack evidence (Smithsonian, SciAm, Discover, ScienceAlert)"
-    },
-    {
-      "date": "2026-11-25",
-      "niche": "animals",
-      "topic": "Ostrich eyes ~2 in (5 cm) across, billiard-ball size, largest of any land animal; two eyes together bigger than walnut-sized brain (single eye ~0.8 brain volume, so not claimed); sharp long-distance vision; biggest living bird up to 9 ft, 320 lb; ~43 mph; stride 3-5 m; 2 toes vs 3-4 in most birds; wings as rudders; biggest bird eggs ~6 in; don't bury heads, lower heads to turn eggs in ground nests (IFLScience, Mental Floss, World Animal Protection, ScienceInsights, HowStuffWorks)"
-    },
-    {
-      "date": "2026-11-26",
-      "niche": "space",
-      "topic": "Enos first chimp to orbit Earth: Mercury-Atlas 5, Nov 29 1961, Cape Canaveral; ~5 yrs, <40 lb, 1,250+ training hrs, picked 3 days before; faulty lever shocked him even for right answers, kept working; 2 of 3 orbits (thruster + overheating), 3h21m; splashdown S of Bermuda; Glenn Feb 20 1962"
-    },
-    {
-      "date": "2026-11-26",
-      "niche": "animals",
-      "topic": "Arctic tern longest migration: Egevang et al. 2010 PNAS, Greenland/Iceland, 1.4 g geolocators, avg ~70,900 km (44,000 mi)/yr, S-shaped wind route, ~month stopover N Atlantic; ~100 g; ~30 yr life ~2.4 million km = 3 Moon round trips; two summers, most daylight"
-    },
-    {
-      "date": "2026-11-26",
-      "niche": "history",
-      "topic": "Chicago Pile-1: Dec 2 1942, squash court under west stands of Stagg Field, U. of Chicago, Fermi; 57 layers, ~400 tons graphite, uranium; no shielding/cooling; cadmium bucket 'suicide squad'; lunch break; critical 3:25 pm, 28 min, ~0.5 W; signed Chianti; Compton-Conant 'Italian navigator has landed in the New World'"
-    },
-    {
-      "date": "2026-11-27",
-      "niche": "space",
-      "topic": "Mark Twain (Samuel Clemens) born Nov 30 1835 Florida, Missouri, ~2 weeks after Halley perihelion (Nov 16 1835); credited quote 'came in with Halley's Comet... expect to go out with it... two unaccountable freaks'; perihelion Apr 20 1910, died Apr 21 1910 Redding CT, heart attack, age 74; 74.42 yr interval shortest; 1910 newspapers warned tail gas could harm life; next ~2061 (Snopes, PBS, TIFO)"
-    },
-    {
-      "date": "2026-11-27",
-      "niche": "animals",
-      "topic": "Polar bears have black skin; hairs pigment-free, transparent, hollow core, look white by scattering light; fiber-optic idea tested, fur absorbs most UV; guard hairs + underfur; fat up to ~4 in; overheat more than cold; males up to 1,300 lb; yellow from seal oils, zoo bears green from algae in hairs (Ocean Conservancy, Mental Floss, Nat Hab, SnowBrains)"
-    },
-    {
-      "date": "2026-11-27",
-      "niche": "tech",
-      "topic": "Pong: Atari founded June 1972 (Bushnell, Dabney); Allan Alcorn built it as training exercise; sounds from sync generator tones; prototype late summer 1972 at Andy Capp's Tavern, Sunnyvale, 25 cents; weeks later 'broken', 13-inch b&w TV in hand-painted cabinet; coin box jammed with quarters, 'fistfuls'; Nov 29 1972 nationwide rollout announced; ~35,000 cabinets (CHM, IEEE Spectrum, Yahoo, Lithub)"
-    },
-    {
-      "date": "2026-11-28",
-      "niche": "space",
-      "topic": "Hubble's flawed mirror: launched Apr 24 1990; flaw announced June 27 1990; 2.4 m (7.9 ft) mirror edge ~2.2 microns too flat (~1/50 hair); spherical aberration, >1 focal point, fuzzy halos; null corrector lens spacing off 1.3 mm, mirror ground 1979; SM1 STS-61 Endeavour Dec 2-13 1993, 7 crew; COSTAR 5 pairs corrective mirrors some nickel-size ('eyeglasses'); WFPC2 built-in correction; >1.5 million observations (NASA, GSFC, ESA)"
-    },
-    {
-      "date": "2026-11-28",
-      "niche": "animals",
-      "topic": "Reindeer eyes gold in summer, blue in winter: tapetum lucidum; Stokkan, Jeffery et al. 2013 Proc R Soc B (Tromso, UCL); pupils dilated for months, drainage blocked, pressure up, collagen fibers packed tighter reflect blue vs yellow; >=1000x more sensitive (team), Nilsson skeptical; less sharp; months of darkness; UV vision, lichen absorbs UV dark against snow (NG 2013/2022, Science News)"
-    },
-    {
-      "date": "2026-11-28",
-      "niche": "history",
-      "topic": "Ford moving assembly line: magneto line early 1913; chassis line Oct 7 1913 Highland Park (HISTORY Dec page says Dec 1 1913); 140 assemblers along 150 ft; chassis >12 h -> <3 h -> 93 min within ~a year; idea from Chicago meatpacking overhead trolleys; peak one Model T every 24 s; price $850 at launch -> below $300; >15 million built by 1927, nearly half of world's cars (HISTORY, Assembly Magazine, Automotive Hall of Fame)"
-    },
-    {
-      "date": "2026-11-29",
-      "niche": "space",
-      "topic": "Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet; peaks night Dec 13-14 2026, thin crescent Moon; up to ~120/hr dark sky; Phaethon ~6 km, 1.4-yr orbit, ~half Mercury's distance from Sun; 'rock comet' idea; colors white/yellow/few green-red-blue from sodium & calcium; first noticed 1862, thought intensifying (EarthSky, RMG, Star Walk)"
-    },
-    {
-      "date": "2026-11-29",
-      "niche": "history",
-      "topic": "Mary Celeste ghost ship: left New York Nov 7 1872 for Genoa; Capt. Benjamin Briggs, wife Sarah, daughter Sophia (2), 7 crew; ~1,700 barrels alcohol; found by Dei Gratia Dec 4 1872 near Azores, sails partly set, some water, belongings intact; missing papers, navigation instruments, boat; last log slate entry Nov 25; 10 never found; Gibraltar suspicions of murder/insurance scam; alcohol vapour explosion theory; Conan Doyle 1884 'J. Habakuk Jephson's Statement' misspelled Marie Celeste (RMG)"
-    },
-    {
-      "date": "2026-11-29",
-      "niche": "animals",
-      "topic": "Emperor penguin huddles: males incubate eggs on feet in winter while females feed at sea, temps to ~-43 C; air in huddle up to ~37.5 C (above comfort); Zitterbart 2011 PLoS ONE time-lapse every 1.3 s: every 30-60 s tiny 5-10 cm steps travel like a stadium wave, birds move edge to centre; Ancel 2015 huddles ~50 min avg, one penguin can break up a huddle in <2 min, birds eat snow afterwards (AAD, NatGeo, Science News, Quanta)"
-    },
-    {
-      "date": "2026-11-30",
-      "niche": "history",
-      "topic": "Channel Tunnel service-tunnel breakthrough Dec 1 1990, shortly after 11am, ~40 m below seabed, ~14 mi from England/10 from France; Graham Fagg & Philippe Cozette handshake, flags + champagne; first link to mainland in 8,000+ yrs; 3 tubes, ~13,000 workers, ~95 mi of tunnels, 11 TBMs; opened May 1994 (Queen Elizabeth II, Mitterrand); 450M passengers in 30 yrs (HISTORY, MoneyWeek, ITV, TunnelTalk)"
-    },
-    {
-      "date": "2026-11-30",
-      "niche": "science",
-      "topic": "Wilson 'Snowflake' Bentley first photo of a single snowflake Jan 15 1885, Jericho Vermont farm; microscope from mother at 15, glass-plate camera at 17; black board; >5,000 snowflakes; 'no one design was ever repeated'; Snow Crystals 1931 >2,400 images; some thought photos faked (Smithsonian, Science Friday, Guinness)"
-    },
-    {
-      "date": "2026-11-30",
-      "niche": "animals",
-      "topic": "Arctic ground squirrels supercool to -2.9 C core body temp in hibernation (Brian Barnes, UAF, Aug 1987, 12 squirrels, Fairbanks; Science 1989), thought lowest in a living mammal; rewarm every 2-3 weeks ~half a day; burrows ~1 m deep; summer ~37 C; brain synapses shrink and regrow on arousal; males emerge April (UAF, Guinness, GI, SciAm)"
-    },
-    {
-      "date": "2026-12-01",
-      "niche": "history",
-      "topic": "Napoleon's coronation Dec 2 1804, Notre-Dame Paris; Pius VII came from Rome, required religious remarriage to Josephine (Fesch, night of Dec 1); guests from 6am in snow; robe ~36 kg, yawns (d'Abrantes); new crown modeled on Charlemagne's; self-crowning rehearsed with pope's approval (WHE) vs 'seized' legend; crowned kneeling Josephine; David painting ~9.79 m wide, mother Letizia painted in though absent; Austerlitz Dec 2 1805 (HISTORY, WHE, Fondation Napoleon, Britannica)"
-    },
-    {
-      "date": "2026-12-01",
-      "niche": "tech",
-      "topic": "First SMS 'Merry Christmas' Dec 3 1992: Neil Papworth, 22, engineer (Sema Group), typed on a computer near Newbury; to Vodafone director Richard Jarvis at Christmas party, Orbitel 901 phone >4.5 lb (NPR); couldn't reply; 'didn't feel momentous'; Nokia SMS phone 1993 with beep; cross-network 1999; 160-char limit; 200,000 texts/min by 2010 (ITU); told children only recently in 2017 (HISTORY, NPR, Vodafone, MoneyWeek, Smithsonian)"
-    },
-    {
-      "date": "2026-12-01",
-      "niche": "space",
-      "topic": "Earth closest to Sun (perihelion) in early January during northern winter: Jan 3 2027 ~147.1 million km; aphelion early July ~5 million km farther; ~7% more sunlight; seasons from 23.5-degree tilt; Southern Hemisphere summer; ~30 km/s at perihelion; northern winter ~5 days shorter than summer (Kepler); perihelion date drifts ~1 day per 58 yrs, in ~10,000 yrs falls in northern summer (EarthSky, timeanddate, NatGeo, EarthDate, IFLScience)"
-    },
-    {
-      "date": "2026-12-02",
-      "niche": "space",
-      "topic": "Pioneer 10 first spacecraft past Jupiter Dec 3 1973: launched Mar 2 1972, fastest object to leave Earth then, passed Moon in <half day; first through asteroid belt, fewer meteoroid hits than expected; 641 days; ~130,000 km above cloud tops; ~300 photos; four plutonium generators; plaque (Sagan's idea, man, woman, location); most distant human-made object >25 yrs until Voyager 1 Feb 1998; last signal Jan 23 2003; toward Aldebaran, >2 million yrs (NASA, Astronomy.com)"
-    },
-    {
-      "date": "2026-12-02",
-      "niche": "science",
-      "topic": "Pure neon glows only orange-red; CO2 white, helium gold, argon+mercury blue, phosphor coatings more colors; discovered 1898 Ramsay & Travers, Greek neos = new; ~18 ppm of air; Georges Claude used leftover neon from air liquefaction (Air Liquide), showed tubes Paris Motor Show Dec 3-18 1910; first sign 1912 barbershop Paris; Earle C. Anthony brought signs to LA Packard dealership 1923, traffic jams; 'liquid fire' (APS, Wikipedia, Britannica)"
-    },
-    {
-      "date": "2026-12-02",
-      "niche": "animals",
-      "topic": "Bar-tailed godwit 234684, 5 months old, flew nonstop Alaska to Ansons Bay Tasmania, left Oct 13 2022, 11 days 1 hour, ~13,560 km (~1/3 of Earth's circumference); flaps whole way; passed New Caledonia & Vanuatu; usually go to NZ, sharp turn; lost half or more body weight; godwits absorb ~25% of gut/liver/kidney tissue for fat; juveniles leave later to fatten; beat adult 4BBRW's 2021 record (Live Science, Guinness, EarthSky)"
-    },
-    {
-      "date": "2026-12-03",
-      "niche": "space",
-      "topic": "Blue Marble photo AS17-148-22727, Dec 7 1972, ~5 h after Apollo 17 launch; Hasselblad through window; NASA credits whole crew, Schmitt says he took it; Southern Hemisphere midday in southern summer so fully lit; Africa coastline, Arabia, Madagascar, Antarctic ice cap (first Apollo trajectory allowing south polar cap photo); NASA's most requested photo; final Apollo mission"
-    },
-    {
-      "date": "2026-12-03",
-      "niche": "history",
-      "topic": "Edison phonograph 1877: first human voice recorded and played back, 'Mary had a little lamb'; Kruesi built it in ~30 h; tinfoil cylinder, two diaphragm/needle units; 'never so taken aback'; Scientific American demo Dec 7 1877 (Dec 22 issue, 'inquired as to our health'); foil tore after a few plays; patent filed Dec 24 1877; uses: dictation, talking books, music boxes"
-    },
-    {
-      "date": "2026-12-03",
-      "niche": "animals",
-      "topic": "Narwhal tusk is a tooth (canine), males, up to ~9 ft; most females none, some small; no enamel, channels carry water to nerves; up to 10 million nerve endings; 2014 Nweeia heart-rate salinity study (disputed by Laidre); tusking rivalry; tusk-tap to stun fish; sold as unicorn horns worth many times weight in gold"
-    },
-    {
-      "date": "2026-12-04",
-      "niche": "space",
-      "topic": "Europa's hidden ocean (may hold ~2x Earth's ocean water, ice shell 10-15 mi, ocean 40-100 mi deep, 3.5-day orbit tidal heating, Hubble plume hints) + Europa Clipper (launched Oct 14 2024, Earth flyby Dec 3 2026, Jupiter Apr 2030, 49 flybys down to ~16 mi/25 km, ~100 ft arrays)"
-    },
-    {
-      "date": "2026-12-04",
-      "niche": "history",
-      "topic": "Amundsen reached South Pole Dec 14 1911: planned North Pole, switched secretly, told 3 crew until Madeira, telegram 'Fram proceeding Antarctic' to Scott; 5 men, 52 dogs/4 sleds, left Oct 1911; Inuit-style clothing vs wool; tent Polheim, letter for King Haakon for Scott to deliver; Scott arrived Jan 18 1912"
-    },
-    {
-      "date": "2026-12-04",
-      "niche": "psychology",
-      "topic": "Choice overload jam study: Iyengar & Lepper 2000, 24 vs 6 jams, 60% vs 40% stopped, ~3% vs ~30% bought; Scheibehenne et al. 2010 meta-analysis of 50 experiments found ~zero average effect; matters mostly when options hard to compare / no preferences"
-    },
-    {
-      "date": "2026-12-05",
-      "niche": "space",
-      "topic": "Sunlight energy is thousands of years old: core ~15 million C, H fuses to He; photons absorbed/re-emitted (random walk); NASA ~170,000 yrs core to top of convection zone, other estimates ~5,000 to >500,000 yrs; light reaches Earth ~8 min, 93 million mi (NASA, National Geographic)"
-    },
-    {
-      "date": "2026-12-05",
-      "niche": "tech",
-      "topic": "First computer mouse & Mother of All Demos: Engelbart idea, Bill English built; SRI; wooden block, two perpendicular metal wheels; named for cord tail; beat light pens/joysticks/knee control in tests; Dec 9 1968 San Francisco, ~1,000 people, 90 min, windows, hypertext, text editing, videoconferencing with Menlo Park lab; standing ovation; Naugahyde tray = first mousepad; patent 3,541,541 granted 1970 (Henry Ford, ETHW/IEEE, Smithsonian)"
-    },
-    {
-      "date": "2026-12-05",
-      "niche": "animals",
-      "topic": "Woodpecker tongue wraps around skull: hyoid starts near nostrils, V between eyes, over top/back of head; tongue up to 1/3 body length; Northern Flicker ~2 in past bill, sticky for anthills; Pileated barbed tips; sapsucker brush tips for sap; scientists think wrap helps steady skull like seat belt, spongy bone spreads shock (American Bird Conservancy, CBC)"
-    },
-    {
-      "date": "2026-12-06",
-      "niche": "space",
-      "topic": "Galileo probe entered Jupiter Dec 7 1995: released Jul 13 1995, ~106,000 mph entry, ~228 g, plasma hotter than Sun's surface, parachutes, 58 min data, ~22.7 atm, less water/lightning, ~half expected helium; vaporized within hours (NASA)"
-    },
-    {
-      "date": "2026-12-06",
-      "niche": "history",
-      "topic": "First traffic light, London Dec 1868 (Great George St/Bridge St, outside Parliament), J.P. Knight railway engineer; semaphore arms ~20 ft by day, red/green gas lamps at night, police-operated; gas leak explosion <1 month later burned operator; removed; common in Britain 1920s"
-    },
-    {
-      "date": "2026-12-06",
-      "niche": "animals",
-      "topic": "Cats can't taste sweet: Monell Center (Li, Brand) PLoS Genetics 2005, 247-base-pair deletion in T1R2/Tas1r2 sweet receptor gene (pseudogene), also tigers, cheetahs; Jiang et al. 2012 PNAS: sea lions, dolphins, hyenas, otters lost it; dogs, ferrets, pandas keep it"
-    },
-    {
-      "date": "2026-12-07",
-      "niche": "space",
-      "topic": "SpaceX Dragon COTS Demo 1, Dec 8 2010: first commercial spacecraft to orbit and return; Falcon 9 from Cape Canaveral, 2 orbits (~288-301 km), drogue + 3 mains, Pacific splashdown ~500 mi off Mexico, ~3h20m; only 6 government agencies before; secret payload wheel of Le Brouere cheese, Top Secret! poster lid, Monty Python Cheese Shop nod (Wikipedia, Space.com, collectSPACE)"
-    },
-    {
-      "date": "2026-12-07",
-      "niche": "history",
-      "topic": "Mary, Queen of Scots born Dec 8 1542 Linlithgow, queen at six days old when James V died; first pledged to Prince Edward (Henry VIII), then 1548 to French dauphin Francis, sent to France aged 5; married Paris 1558, Queen of France 1559-60, Francis died 1560; returned Aug 1561 aged 18 (royal.uk, Britannica, History.com)"
-    },
-    {
-      "date": "2026-12-07",
-      "niche": "animals",
-      "topic": "Black-capped chickadees cache food in hundreds-thousands of spots each fall; hippocampus grows in fall, Nottebohm neuron replacement idea; Chettih & Aronov (Columbia) Cell 2024: 128-site arena, unique hippocampal 'barcode' per cache reactivated at retrieval; Alaska vs Colorado chickadees bigger hippocampus, ~2x caching (Smithsonian, NPR, Audubon, UAF)"
-    },
-    {
-      "date": "2026-12-08",
-      "niche": "space",
-      "topic": "Enceladus sprays its ocean into space: ~500 km wide (~Arizona), whitest surface in solar system, ~-201 C; Cassini found south-pole jets 2005 from 'tiger stripes', ~800 mph, feed Saturn's E ring; global ocean (gravity), ice 1-5 km thick at south pole; silica grains -> hydrothermal vents >90 C; phosphorus found 2023 (Nature), >=100x Earth's oceans; no life found (NASA, JPL)"
-    },
-    {
-      "date": "2026-12-08",
-      "niche": "tech",
-      "topic": "Ada Lovelace & first published computer program: born 10 Dec 1815 London, daughter of Lord Byron (never knew him), mother Annabella pushed math; met Babbage 1833 aged 17; translated Menabrea's Analytical Engine paper, notes A-G longer than article, published 1843 signed A.A.L.; Note G Bernoulli numbers; machines could handle music/letters; engine never built; Note G has a bug (two values swapped, operation 4); Ada language 1979 (National Geographic, Wikipedia Note G)"
-    },
-    {
-      "date": "2026-12-08",
-      "niche": "animals",
-      "topic": "Arctic fox walked Svalbard (Norway) to Ellesmere Island (Canada): satellite collar, left Spitsbergen 26 Mar 2018, Greenland after 21 days, 3,506 km in 76 days, avg 46 km/day, max 155 km/day; Norwegian Polar Institute (Fuglei, Tarroux), Polar Research 2019; collar stopped Feb 2019; fur best insulation of any mammal, winter coat 2x longer, hears lemmings under 4-5 in snow; Guinness record Bylot Island fox 4,599 km in 163 days 2009 (RCI, Wikipedia, Guinness)"
-    },
-    {
-      "date": "2026-12-09",
-      "niche": "history",
-      "topic": "Marconi first transatlantic radio signal Dec 12 1901 (125th anniv): Morse 'S' three dots, Poldhu Cornwall to Signal Hill Newfoundland ~3,500 km, kite antenna ~150 m wire, Kemp only witness, ionosphere, Nobel 1909"
-    },
-    {
-      "date": "2026-12-09",
-      "niche": "geography",
-      "topic": "Mauna Kea tallest mountain base-to-peak ~10,211 m (4,205 m above sea level, ~6,000 m below) vs Everest 8,848 m; 'White Mountain', snow, ice-age glacier, Lake Waiau, last erupted ~4,500 yrs ago, observatories"
-    },
-    {
-      "date": "2026-12-09",
-      "niche": "psychology",
-      "topic": "Decoy effect: Ariely Economist subscription ($59 web, $125 print, $125 print+web; 16/0/84 vs 68/32), Huber, Payne & Puto 1982, weaker in some real shopping"
-    },
-    {
-      "date": "2026-12-10",
-      "niche": "space",
-      "topic": "Apollo 17 last crewed Moon landing Dec 11 1972, Taurus-Littrow: Cernan & Schmitt (first geologist) on surface, Evans in orbit; ~75 h stay, ~22 mi rover, fender patched with maps/tape/clamps, orange soil = volcanic glass beads, ~250 lb samples (NASA)"
-    },
-    {
-      "date": "2026-12-10",
-      "niche": "animals",
-      "topic": "Sea cucumbers breathe through the anus (respiratory trees); also release gametes, sticky threads, expel/regrow guts; pearlfish enter tail first, mucus vs saponins, 15 pearlfish in one sea cucumber (Meyer-Rochow 1975, Banda Islands)"
-    },
-    {
-      "date": "2026-12-10",
-      "niche": "human body",
-      "topic": "Water-wrinkled fingers are nerve-controlled (sympathetic vasoconstriction); damaged-nerve fingers stay smooth (Lewis & Pickering 1936 'smooth as marble'); used as nerve test; Changizi tread hypothesis, Kareklas wet marbles vs 2014 Berlin no-advantage study"
-    },
-    "Betelgeuse first star (other than Sun) measured: Dec 13 1920, Michelson & Pease (with Anderson), ~6 m interferometer on Mt Wilson 100-inch Hooker; 0.047 arcsec; ~300x Sun, ~Mars orbit; modern 640-764 R_sun, ~548 ly, pulses ~400 days, 2019-20 Great Dimming (dust), supernova within ~100,000 yrs",
-    "Pistol/snapping shrimp: claw jet up to ~30 m/s makes cavitation bubble; collapse shock wave stuns prey; snap = bubble not claw (Versluis, Schmitz, von der Heydt, Lohse, Science 2000, 40,500 fps); shrimpoluminescence flash (Lohse, Schmitz, Versluis, Nature 2001); maybe as hot as Sun's surface; colonies interfere with navy sonar",
-    "Poinsettia red parts are bracts (leaves), true flowers small yellow-green buds (cyathia); need 14 h unbroken darkness nightly from ~Oct 1; native Mexico/Central America, shrub 10-15 ft; Aztec cuetlaxochitl for dye/medicine; Joel Poinsett first US ambassador to Mexico sent cuttings to SC 1820s; Dec 12 National Poinsettia Day (his death, 1851); Ohio State: 50-lb child >500 leaves",
-    {
-      "date": "2026-12-12",
-      "niche": "history",
-      "topic": "Abel Tasman first European to sight New Zealand: noon Dec 13 1642 off Punakaiki (Southern Alps/Paparoa); left Batavia Aug 14 1642, 110 men, Heemskerck & Zeehaen, VOC; Golden Bay Dec 18-19 first known European-Maori encounter, 4 Dutch died, 'Murderers Bay'; never landed; named Staten Landt, Blaeu renamed Nieuw Zeeland after Zeeland; Cook 1769"
-    },
-    {
-      "date": "2026-12-12",
-      "niche": "animals",
-      "topic": "Hagfish slime: ~100 glands, mucus+thread skeins swell ~10,000x in <0.5 s, Pacific hagfish ~24 L, 99.996% seawater; Zintzen et al. 2011 Sci Rep baited cameras, sharks choke, hagfish unhurt; loose skin vs teeth; ties knots to scrape slime; no jaws/backbone, keratin plates; ~300 Myr; threads studied as nylon alternative"
-    },
-    {
-      "date": "2026-12-12",
-      "niche": "psychology",
-      "topic": "Anchoring effect: Tversky & Kahneman 1974 wheel rigged to 10 or 65, % of UN countries in Africa ~25% vs ~45%; 8x7x..x1 median 2,250 vs 1x2x..x8 512, true 40,320; agents (Northcraft & Neale) and judges (Englich & Mussweiler) swayed; weaker with clearly random anchors"
-    },
-    {
-      "date": "2026-12-13",
-      "niche": "space",
-      "topic": "Mariner 2: first successful planetary flyby, Venus Dec 14 1962, ~21,600 mi; Mariner 1 destroyed Jul 22 1962 (missing overbar in software); launched Aug 27 1962, 110 days, solar array failed; Venus scorching hot + thick atmosphere, no appreciable magnetic field, confirmed solar wind; 8 1/3 bits/s; last signal Jan 3 1963, heliocentric orbit (NASA, Wikipedia)"
-    },
-    {
-      "date": "2026-12-13",
-      "niche": "animals",
-      "topic": "Electric eels: Volta's electric eel up to 860 volts (strongest known animal), not true eels but knifefish; 2019 de Santana et al. 107 specimens, 3 species (E. electricus, voltai, varii); ~8 ft; organs ~80% of body; shocks ~2 ms; breathe air ~every 10 min; Iriri River lake 100+ eels hunting in groups, herding tetras, 2-10 eels strike together (Smithsonian 2019, 2021)"
-    },
-    {
-      "date": "2026-12-13",
-      "niche": "psychology",
-      "topic": "Halo effect: Thorndike 1920 'A Constant Error in Psychological Ratings', officers rated soldiers (physique, intelligence, leadership, character), 'too high and too even'; Dion et al. 1972 attractive = kinder, better jobs; Landy & Sigall 1974 essay graded higher with attractive author, biggest for poor essay; Nisbett & Wilson 1977 warm vs cold lecturer, students unaware; horn effect (Simply Psychology, Wikipedia)"
-    },
-    {
-      "date": "2026-12-14",
-      "niche": "space",
-      "topic": "Venera 7: first soft landing and first data from another planet's surface, Venus Dec 15 1970; launched Aug 17 1970; parachute failed, hit at ~16.5 m/s (37 mph); signal thought lost, later review found ~23 min of weak surface data; probably on its side; 475 C, ~92 bar (~90x Earth), designed for 580 C/18 MPa; atmosphere ~97% CO2 (Wikipedia, Astronomy.com, Space.com)"
-    },
-    {
-      "date": "2026-12-14",
-      "niche": "history",
-      "topic": "Zamenhof & Esperanto: born Dec 15 1859 Bialystok (Poles, Russians, Germans, Yiddish-speaking Jews); ophthalmologist; Unua Libro July 26 1887 Warsaw, 16 rules, 917 roots, pen name Doktoro Esperanto 'one who hopes'; 10-million-promise pledge, ~1,000 by 1889; Zamenhof Day Dec 15; up to ~2 million speakers (disputed), ~1,000 native (Wikipedia, The Conversation)"
-    },
-    {
-      "date": "2026-12-14",
-      "niche": "animals",
-      "topic": "Clownfish all born male (protandrous): largest = female, second = breeding male, smaller non-breeding males; female dies -> breeding male becomes female, testes degenerate/ovaries form, next largest becomes breeder; weeks-months; mucus protects from anemone stings; 100-1,000 eggs, male fans eggs; Nemo's dad would become mom (UTMSI, The Tech, Florida Museum, BU)"
-    },
-    {
-      "date": "2026-12-15",
-      "niche": "space/tech",
-      "topic": "Arthur C. Clarke (born Dec 16 1917 Minehead) & geostationary comsats: RAF radar; Feb 1945 letter + Oct 1945 Wireless World 'Extra-Terrestrial Relays', 3 relays 120 deg apart, 24 h orbit ~36,000 km; Oberth/Noordung earlier; Syncom 3 Aug 1964 first GEO, Early Bird Apr 1965 first commercial; Clarke Belt; co-wrote 2001 (todayifoundout, CBS, MIT)"
-    },
-    {
-      "date": "2026-12-15",
-      "niche": "history",
-      "topic": "Boston Tea Party Dec 16 1773: 342 chests, East India Co. tea (Tea Act bailout), Dartmouth/Eleanor/Beaver at Griffin's Wharf; ~5,000 at Old South (~1/3 of Boston); ~6 pm, ~150 men, ~3 h; one broken lock replaced; soot/'Mohawk' disguise; ~$2M today; Coercive Acts 1774 closed harbor (NPS, History.com)"
-    },
-    {
-      "date": "2026-12-15",
-      "niche": "human body",
-      "topic": "Brain ~2% body weight uses ~20% of resting energy and oxygen (Raichle PNAS 2002); ~20 W, ~400 kcal/day; ~2/3 energy on signaling (Sci Am); mental tasks add <5%; kids ~4-5 brain ~66% of resting metabolism, may slow body growth (Kuzawa PNAS 2014) (Smithsonian Human Origins, Sci Am, ScienceBlog)"
-    },
-    {
-      "date": "2026-12-16",
-      "niche": "tech/aviation",
-      "topic": "Wright Flyer Dec 17 1903 Kitty Hawk: bicycle shop brothers; 12 hp engine; Dec 14 try stalled; 10:35 am, 27 mph wind, Orville 12 s ~120 ft; 5 witnesses, Daniels photo; 4 flights, Wilbur 852 ft in 59 s; gust flipped it, never flew again; Armstrong carried wood+fabric on Apollo 11; swatch on Ingenuity, first powered flight on Mars Apr 19 2021 (NPS, History.com, Space.com, NASA JPL, Astronomy.com)"
-    },
-    {
-      "date": "2026-12-16",
-      "niche": "history",
-      "topic": "Beethoven's birthday unknown: baptized Bonn Dec 17 1770, probably born Dec 16; believed he was born 1772 (father may have made him younger as prodigy); hearing loss from ~25, nearly totally deaf, conversation books; Ninth Symphony premiere Vienna May 7 1824, turned around to see applause; Ode to Joy anthem of Europe (The Local, Classic FM, OUP)"
-    },
-    {
-      "date": "2026-12-16",
-      "niche": "animals",
-      "topic": "Lyrebird chainsaw myth: Attenborough Life of Birds mimics of camera/car alarm/chainsaw, 2 of 3 captive (Healesville, Adelaide Zoo 'Chook' hand-raised, reportedly learned drills/saws during panda enclosure build); no known wild recording of machine mimicry; ~80% of song mimicry of birds; tail display on dirt mounds; learn from older males; Dalziell 2021 Current Biology fake mobbing flock during mating, songbirds approached playback (The Conversation, Science News, PBS)"
-    },
-    {
-      "date": "2026-12-17",
-      "niche": "space",
-      "topic": "Project SCORE: secret Atlas launch Dec 18 1958 (only 35 knew, crew thought missile test), whole Atlas in orbit = heaviest object then; 2 tape recorders ~4 min each, first jammed; Dec 19 13th orbit Eisenhower Christmas message = first human voice broadcast from space; ~12-day batteries, reentry Jan 21 1959"
-    },
-    {
-      "date": "2026-12-17",
-      "niche": "history",
-      "topic": "Piltdown Man hoax: unveiled Geological Society London Dec 18 1912 (Dawson, Smith Woodward), 'at least 500,000 yrs'; fluorine test 1949 (Oakley); 1953 filed molars + stained bones, orangutan jaw, recent human skull; ~41 years; 2016 study points to Dawson"
-    },
-    {
-      "date": "2026-12-17",
-      "niche": "animals",
-      "topic": "Snow leopards can't roar (throat), chuff/purr/mew/hiss/growl/yowl; 12 countries, 3,000-5,000 m, record 5,859 m (WWF); snowshoe paws; tail ~body length for balance, scarf, fat storage; wide nasal cavity; prey up to 3x weight (blue sheep); ghost of the mountains; few thousand left"
-    },
-    {
-      "date": "2026-12-18",
-      "niche": "space",
-      "topic": "Gaia astrometry telescope: launched Dec 19 2013 Soyuz-Fregat to L2 (~1.5M km); ~1 billion pixel camera, largest in space; ~2 billion objects (~1% of Milky Way stars); hair width from 1,000 km precision; Milky Way merger ~10 billion yrs ago; planned 5 yrs, observed to Jan 15 2025, switched off Mar 27 2025; ~1,500 team names + farewell messages in memory; 'We will never forget Gaia' (ESA)"
-    },
-    {
-      "date": "2026-12-18",
-      "niche": "history",
-      "topic": "A Christmas Carol published Dec 19 1843 (Chapman and Hall): written ~6 weeks Oct-Nov 1843, money troubles after US trip, night walks in London; Dickens paid costs to keep profits; Leech hand-colored etchings; 5 shillings; 6,000 copies sold out by Christmas Eve; costly bindings cut profits; never out of print; turkey/charity associations; public reading tours; 100+ screen versions (NEA, LOC, Smithsonian)"
-    },
-    {
-      "date": "2026-12-18",
-      "niche": "human body",
-      "topic": "Taller in the morning: spinal discs (tough ring, water-rich core) lose fluid under daytime load, ~17 mm loss morning to night (RSNA MRI), Ghana 90 adults avg 1.6 cm max 2.7 cm in 12 h; >half of loss in first hour (small study); refill lying down overnight; astronauts up to 3% taller in space (ScienceBlog)"
-    },
-    {
-      "date": "2026-12-19",
-      "niche": "space",
-      "topic": "Apollo 8: launched Dec 21 1968 (Borman, Lovell, Anders), first crewed Saturn V, first humans to see Moon's far side; ~70 mi lunar orbit, 10 orbits ~20 h; LOS behind far side; Earthrise by Anders Dec 24 on Hasselblad color film; Genesis reading ~1 billion viewers (~1/4 world); splashdown Dec 27 Pacific ~1,000 mi off Hawaii, USS Yorktown; Apollo 11 seven months later (Space.com)"
-    },
-    {
-      "date": "2026-12-19",
-      "niche": "history",
-      "topic": "First crossword: Arthur Wynne (born Liverpool 1871), New York World Sunday Fun section Dec 21 1913, diamond 'word-cross', no black squares, FUN pre-filled; typesetting error -> 'cross-word'; 1924 Simon & Schuster Cross Word Puzzle Book with pencil, 300,000+ copies, launched firm; NYT 'primitive sort of mental exercise'/'sinful waste', Times of London 'An Enslaved America'; NYT began 1942 after Pearl Harbor, Margaret Farrar (Smithsonian, PBS, Wikipedia)"
-    },
-    {
-      "date": "2026-12-19",
-      "niche": "animals",
-      "topic": "Santa's reindeer probably female: both sexes grow antlers (reindeer = caribou), velvet; males up to 50 in, females 9-20 in; bulls shed after rut late Nov-Jan, pregnant cows keep until after spring calving (protect food); castrated steers keep until Feb-Mar (UAF's Greg Finstad) (Live Science, Snopes/UAF, Almanac)"
-    },
-    {
-      "date": "2026-12-20",
-      "niche": "space/science",
-      "topic": "Shortest day isn't earliest sunset: 2026 solstice Dec 21 (3:50 pm EST); earliest sunset ~Dec 7-8 at 40N (New York/Washington), latest sunrise early Jan; equation of time: oval orbit (perihelion early Jan, Earth faster) + tilt, solar day up to ~30 s longer than 24 h near solstice; equator earliest sunset early Nov (timeanddate, USNO, Scientific American, FOX 5)"
-    },
-    {
-      "date": "2026-12-20",
-      "niche": "history",
-      "topic": "First basketball game Dec 21 1891, International YMCA Training School Springfield MA: James Naismith (30, from Almonte Ontario), asked by Luther Gulick for indoor winter game; 13 rules on bulletin board, rule 3 no running with ball; 2 peach baskets ~10 ft, closed bottoms; soccer ball; 18 players 9 v 9; score 1-0, William R. Chase; metal hoops/nets/backboards 1906; Naismith gave medals at 1936 Berlin Olympics (Smithsonian, Wikipedia, History.com)"
-    },
-    {
-      "date": "2026-12-20",
-      "niche": "animals",
-      "topic": "Christmas Island red crabs: endemic, ~100-120 million (recent estimates); burrows in dry season; first wet-season rains trigger march to sea (2026 began Nov 14-15); crab bridges/underpasses/barriers, road closures; males first dig burrows; females ~2 weeks in burrows, up to 100,000 eggs; release before dawn on receding high tide in Moon's last quarter; eggs hatch on contact; most eaten (fish, manta rays, whale sharks); ~1 month later 5 mm babies march inland (Parks Australia, Euronews, Discover Wildlife, Nat Geo)"
-    },
-    {
-      "date": "2026-12-21",
-      "niche": "space",
-      "topic": "Ursid meteor shower: peaks ~22:00 UTC Dec 22 2026 (IMO via EarthSky), active Dec 17-26, ~5-10/hr, outbursts ~100/hr 1945 & 1986; radiant near Kochab in Ursa Minor (Little Dipper); parent comet 8P/Tuttle (~13.6 yr; Mechain Paris 1790, Tuttle 1858); bright gibbous Moon 2026; Northern Hemisphere (EarthSky, RMG)"
-    },
-    {
-      "date": "2026-12-21",
-      "niche": "history",
-      "topic": "First electric Christmas tree: Edward H. Johnson (Edison associate), Dec 22 1882, New York home; 80 hand-wired walnut-size red/white/blue bulbs, tree rotated ~6x/min on a box; papers ignored as publicity stunt, Detroit Post and Tribune (Croffut) 'hardly imagine anything prettier'; candle fires; GE 1903 24-light set $12 (~$325 today); electric lights replaced candles by 1940s (History.com, IEEE Spectrum, GWR, Wikipedia)"
-    },
-    {
-      "date": "2026-12-21",
-      "niche": "animals",
-      "topic": "Coelacanth 'living fossil': Dec 22 1938 East London, South Africa, trawler catch; Marjorie Courtenay-Latimer (museum curator), taxi, sketch to JLB Smith, named Latimeria chalumnae; ~1.5 m, metallic blue with white spots, fleshy lobe fins; youngest fossils ~66 Myr; only specimen 14 yrs until Comoros 1952; Indonesian species 1997-98 (L. menadoensis); 90-300 m deep, live birth, gestation >1 yr, may live ~100 yrs (NHM, SciAm, Linda Hall)"
-    },
-    {
-      "date": "2026-12-22",
-      "niche": "history",
-      "topic": "NORAD Tracks Santa origin: late 1955 Sears ad (Colorado Springs) number reached CONAD hotline; Col. Harry Shoup played Santa, airmen answered calls; sleigh drawn on tracking board, radio stations called; misprint vs misdial unclear; 'Santa Colonel'; today 1,000+ volunteers, ~380,000 calls (Smithsonian, NPR, Military Times)"
-    },
-    {
-      "date": "2026-12-22",
-      "niche": "tech",
-      "topic": "First transistor: working Dec 16 1947, demonstrated to Bell Labs officials Dec 23 1947 (Bardeen, Brattain); germanium, plastic wedge, gold foil sliced with razor; amplified up to 100x; Shockley 'magnificent Christmas present'; name chosen 1948 (iotatron option); NYT p.46; Nobel 1956; billions in modern chips (CHM, Linda Hall)"
-    },
-    {
-      "date": "2026-12-22",
-      "niche": "animals",
-      "topic": "Robins on Christmas cards: Victorian postmen in red uniforms nicknamed robins/redbreasts; European robins territorial year-round, sing in winter to warn rivals, perch contests, fights; up to 10% adult deaths from clashes in some populations; sing at night near street lights; follow gardeners for worms; juveniles lack red breast (SWT, Discover Wildlife, RSPB, BTO)"
-    },
-    {
-      "date": "2026-12-23",
-      "niche": "history",
-      "topic": "Silent Night first performed Christmas Eve 1818, St Nicholas church Oberndorf, Austria: Joseph Mohr poem 1816 (Mariapfarr), Franz Xaver Gruber melody for two voices + guitar; broken-organ story possibly legend; Mohr tenor+guitar, Gruber bass, congregation chorus; Karl Mauracher took it to Tyrol; folk-singing families (Rainers) toured, US 1839; church destroyed by floods, Silent Night Chapel; ~300 languages; Austrian intangible cultural heritage 2011 (Smithsonian, Wikipedia)"
-    },
-    {
-      "date": "2026-12-23",
-      "niche": "nature",
-      "topic": "Mistletoe: name probably Anglo-Saxon 'dung' + 'twig' (birds spread seeds in droppings); hemiparasite, haustorium taps host water/minerals, still photosynthesizes; viscin sticky seeds; Australian mistletoebird excretes seeds within minutes and wiggles to attach; dwarf mistletoe explosive seeds up to ~50 ft, up to 60 mph (USGS); 1,000+ species, every continent but Antarctica; can stunt/kill hosts but feeds/shelters wildlife; toxins (Smithsonian, UW, USGS, PopSci)"
-    },
-    {
-      "date": "2026-12-23",
-      "niche": "science",
-      "topic": "Isaac Newton born Christmas Day Dec 25 1642 (Julian) = Jan 4 1643 (Gregorian), Woolsthorpe; ~3 months premature, could fit in a quart mug, not expected to survive; father died Oct 1642; mother remarried 1646, left with grandmother; left school ~1658 to run farm, badly; plague closed Cambridge 1665, home to Woolsthorpe: calculus foundations, white light = colors; later said falling apple turned him to gravity, Moon held by same force (IFLScience, Newton Project)"
-    },
-    {
-      "date": "2026-12-24",
-      "niche": "space",
-      "topic": "Halley's Comet recovered Christmas night Dec 25 1758 by Johann Georg Palitzsch (self-taught German farmer-astronomer near Dresden); Halley 1705 linked comets of 1531, 1607, 1682, ~75-yr orbit, Newton's gravity, predicted 1758; died 1742; Clairaut/Lalande/Lepaute predicted perihelion mid-April 1759 +-1 month, came mid-March; first comet shown periodic; next return 2061 (Linda Hall, IFLScience, History Today)"
-    },
-    {
-      "date": "2026-12-24",
-      "niche": "animals",
-      "topic": "Northern glass frog (Hyalinobatrachium fleischmanni) hides nearly 90% of red blood cells in its mirror-coated liver while sleeping under leaves by day and turns transparent; Central/South America; half-dollar size; Taboada, Delia et al. Science Dec 2022 (Duke, photoacoustic imaging); avoiding clots unexplained, could inspire anticoagulants (Duke, NPR, EurekAlert, PBS)"
-    },
-    {
-      "date": "2026-12-24",
-      "niche": "psychology",
-      "topic": "Sloppy gift wrap liked more: Rixom, Mas & Rixom, Journal of Consumer Psychology 2019 (UNR, Vanderbilt); Miami Heat fans with Heat/Magic mug liked sloppily wrapped more; neat wrap raises expectations; from acquaintance neat wrap better, from friend sloppy (UNR Nevada Today)"
-    }
-  ]
+ "topics": [
+  {
+   "date": "2026-10-19",
+   "niche": "space",
+   "topic": "A day on Venus is longer than its year; Venus spins backwards"
+  },
+  {
+   "date": "2026-10-19",
+   "niche": "history",
+   "topic": "Cleopatra lived closer in time to the Moon landing than to the Great Pyramid"
+  },
+  {
+   "date": "2026-10-19",
+   "niche": "psychology",
+   "topic": "The Zeigarnik effect: unfinished tasks are remembered better"
+  },
+  {
+   "date": "2026-10-20",
+   "niche": "space",
+   "topic": "Orionid meteor shower is dust from Halley's Comet (peaks Oct 21-22, ~66 km/s)"
+  },
+  {
+   "date": "2026-10-20",
+   "niche": "animals",
+   "topic": "Octopuses have three hearts and blue copper-based blood; systemic heart stops when swimming"
+  },
+  {
+   "date": "2026-10-20",
+   "niche": "human body",
+   "topic": "Astronauts grow up to 3% taller in space"
+  },
+  {
+   "date": "2026-10-21",
+   "niche": "history",
+   "topic": "First parachute jump: Garnerin, Paris, Oct 22 1797 (silk parachute from balloon)"
+  },
+  {
+   "date": "2026-10-21",
+   "niche": "animals",
+   "topic": "Vampire bats regurgitate/share blood meals with hungry roostmates, incl. non-kin"
+  },
+  {
+   "date": "2026-10-21",
+   "niche": "science",
+   "topic": "Bananas are slightly radioactive (potassium-40, banana equivalent dose)"
+  },
+  {
+   "date": "2026-10-22",
+   "niche": "science",
+   "topic": "Mole Day (Oct 23, 6:02-6:02) and Avogadro's number 6.02x10^23; a mole of water is ~18 g"
+  },
+  {
+   "date": "2026-10-22",
+   "niche": "history",
+   "topic": "First jack-o'-lanterns were carved from turnips (Ireland/Scotland) and beets (England); pumpkins in America"
+  },
+  {
+   "date": "2026-10-22",
+   "niche": "space",
+   "topic": "Sugar-cube of neutron star weighs ~1 billion tons; ~20 km wide; spin hundreds of times/sec"
+  },
+  {
+   "date": "2026-10-23",
+   "niche": "history",
+   "topic": "First person over Niagara Falls in a barrel: Annie Edson Taylor, Oct 24 1901, her 63rd birthday (cat tested barrel first)"
+  },
+  {
+   "date": "2026-10-23",
+   "niche": "animals",
+   "topic": "Owls can't move their tubular eyes; rotate heads ~270 degrees; 14 neck vertebrae vs 7 in humans"
+  },
+  {
+   "date": "2026-10-23",
+   "niche": "science",
+   "topic": "Clocks go back Oct 25 2026 in Europe (US Nov 1); Germany first nationwide DST in 1916 to save fuel in WWI; Franklin's 1784 joke essay"
+  },
+  {
+   "date": "2026-10-24",
+   "niche": "history",
+   "topic": "Statue of Liberty was originally shiny copper; unveiled Oct 28 1886; copper ~2 pennies thick; green patina from ~1903, fully green ~1920; 1906 paint plan dropped; patina protects"
+  },
+  {
+   "date": "2026-10-24",
+   "niche": "space",
+   "topic": "Félicette, first cat in space: Oct 18 1963, French Véronique rocket from Algeria, >150 km, ~5 min weightless, 13 min flight, recovered; statue 2019"
+  },
+  {
+   "date": "2026-10-24",
+   "niche": "science",
+   "topic": "Pumpkins are botanical berries (pepo) like watermelons/cucumbers; bananas, tomatoes are berries; strawberries/raspberries are not"
+  },
+  {
+   "date": "2026-10-25",
+   "niche": "history",
+   "topic": "Smallpox: only human disease eradicated; last natural case Ali Maow Maalin, Merca Somalia, rash Oct 26 1977; WHO certified eradication Oct 26 1979; he later volunteered for polio"
+  },
+  {
+   "date": "2026-10-25",
+   "niche": "animals",
+   "topic": "Crows remember human faces (UW Seattle caveman-mask study, Marzluff); untrapped and young crows learned to scold; 20%->60% at one site after 5 years"
+  },
+  {
+   "date": "2026-10-25",
+   "niche": "space",
+   "topic": "Mars sunsets are blue (dust forward-scatters blue light); photographed by Curiosity/Opportunity; daytime sky butterscotch"
+  },
+  {
+   "date": "2026-10-26",
+   "niche": "history",
+   "topic": "NYC subway opened Oct 27 1904 (IRT, 9.1 mi, 28 stations, nickel fare); Mayor McClellan drove first train to 103rd St; 100k+ riders first evening"
+  },
+  {
+   "date": "2026-10-26",
+   "niche": "animals",
+   "topic": "Wood frogs freeze solid in winter: up to 60% of body ice, heart/breathing stop, up to 7 months in Alaska, glucose antifreeze"
+  },
+  {
+   "date": "2026-10-26",
+   "niche": "human body",
+   "topic": "Goosebumps: arrector pili muscles raise hairs; fur insulation/look bigger in animals; sympathetic (fight-or-flight) so emotions trigger it; likely evolutionary leftover in humans"
+  },
+  {
+   "date": "2026-10-27",
+   "niche": "tech",
+   "topic": "First ARPANET message Oct 29 1969: UCLA (Charley Kline) to SRI, 'LOGIN' crashed after 'LO'; full login ~1 hour later"
+  },
+  {
+   "date": "2026-10-27",
+   "niche": "history",
+   "topic": "War of the Worlds radio broadcast Oct 30 1938 (Orson Welles): mass panic largely a newspaper myth; Hooper survey ~2% listening; most on Chase and Sanborn Hour"
+  },
+  {
+   "date": "2026-10-27",
+   "niche": "space",
+   "topic": "Skull-shaped asteroid 2015 TB145 flew by Oct 31 2015 at ~1.3 lunar distances, ~600 m wide, likely dead comet (Arecibo radar)"
+  },
+  {
+   "date": "2026-10-28",
+   "niche": "history",
+   "topic": "Houdini died Halloween Oct 31 1926 in Detroit (100th anniversary 2026); secret code 'Rosabelle... believe' with wife Bess; she held Halloween séances 10 years, last 1936 Knickerbocker Hotel rooftop; tradition continues"
+  },
+  {
+   "date": "2026-10-28",
+   "niche": "animals",
+   "topic": "Mantis shrimp punch ~50 mph, <3 ms, up to 10,000 g; cavitation bubbles boil water, second impact, flashes of light; broke 1/4-inch aquarium glass (1998)"
+  },
+  {
+   "date": "2026-10-28",
+   "niche": "space",
+   "topic": "Saturn is the only planet less dense than water (~0.69 g/cm3); NASA 'float in a bathtub' joke; ~9x Earth's width; would fall apart (no solid surface)"
+  },
+  {
+   "date": "2026-10-29",
+   "niche": "space",
+   "topic": "Halloween is a cross-quarter day (midway between autumn equinox and winter solstice); Celtic Samhain 'summer's end', new year; true midpoint early Nov; Groundhog Day, May Day, Lammas"
+  },
+  {
+   "date": "2026-10-29",
+   "niche": "animals",
+   "topic": "Bats aren't blind: all species can see; flying foxes rely on big eyes, many can't echolocate; microbats use vision for distant landmarks; some UV vision"
+  },
+  {
+   "date": "2026-10-29",
+   "niche": "psychology",
+   "topic": "Recreational fear sweet spot: Aarhus Univ (Andersen et al., Psychological Science) 110 people in Vejle Denmark haunted house; enjoyment and heart rate inverted-U"
+  },
+  {
+   "date": "2026-10-30",
+   "niche": "history",
+   "topic": "Candy corn: 1880s Philadelphia, credited to George Renninger (Wunderle Candy Co.); sold as 'Chicken Feed' with rooster box; made by hand; Halloween icon after late-1940s trick-or-treating"
+  },
+  {
+   "date": "2026-10-30",
+   "niche": "space",
+   "topic": "Apollo footprints on the Moon could last millions of years: no wind/rain, no volcanoes; only slow solar-particle wear or meteorite hit; 12 moonwalkers 1969-1972"
+  },
+  {
+   "date": "2026-10-30",
+   "niche": "psychology",
+   "topic": "Face pareidolia: Hadjikhani et al. 2009 NeuroReport MEG study, face-like objects activate fusiform face area at ~165 ms (faces ~130/170 ms); ordinary objects do not"
+  },
+  {
+   "date": "2026-10-31",
+   "niche": "history",
+   "topic": "Michelangelo painted the Sistine Chapel ceiling standing on scaffolding, not lying on his back (myth from 1965 film The Agony and the Ecstasy); 1508-1512; first shown to public Nov 1 1512"
+  },
+  {
+   "date": "2026-10-31",
+   "niche": "animals",
+   "topic": "Koala fingerprints nearly indistinguishable from human prints (Henneberg, Adelaide, 1990s); only non-primates with them; convergent evolution; likely for gripping"
+  },
+  {
+   "date": "2026-10-31",
+   "niche": "space",
+   "topic": "HD 189733b: blue gas giant ~63 light-years away; blue likely from silicate (glass) particles; glass rain blown sideways by ~7000 km/h winds; >1000 C"
+  },
+  {
+   "date": "2026-11-01",
+   "niche": "space",
+   "topic": "ISS continuously occupied since Nov 2 2000 (Expedition 1: Shepherd, Gidzenko, Krikalev, ~4.5 months); 26 years in 2026; ~298 people from 26 countries; ~16 orbits/day"
+  },
+  {
+   "date": "2026-11-01",
+   "niche": "history",
+   "topic": "Tutankhamun tomb: first step found Nov 4 1922 as Carnarvon was about to stop funding; Carter 'wonderful things' Nov 26 1922; >5,000 objects; ~10 years to clear"
+  },
+  {
+   "date": "2026-11-01",
+   "niche": "psychology",
+   "topic": "Frequency illusion / Baader-Meinhof phenomenon: 1994 St. Paul Pioneer Press reader letter (Terry Mullen); Arnold Zwicky named it 2005; selective attention + confirmation bias"
+  },
+  {
+   "date": "2026-11-02",
+   "niche": "animals",
+   "topic": "Sea otters have the densest fur of any animal: 500,000-1,000,000 hairs per sq inch (Seattle Aquarium); no blubber; eat ~25% of body weight daily"
+  },
+  {
+   "date": "2026-11-02",
+   "niche": "history",
+   "topic": "Sandwich named after John Montagu, 4th Earl of Sandwich; 1762 gaming-table story from a French travel book (likely apocryphal, Britannica); Cook named Sandwich Islands (Hawaii) 1778; National Sandwich Day Nov 3"
+  },
+  {
+   "date": "2026-11-02",
+   "niche": "science",
+   "topic": "Humans emit faint visible light (ultraweak photon emission): Kobayashi & Okamura 2009 PLoS ONE; ~1000x weaker than eye can detect; peak ~4pm, low ~10am; face brightest; metabolic free-radical reactions"
+  },
+  {
+   "date": "2026-11-03",
+   "niche": "history",
+   "topic": "Gunpowder Plot 1605: ~36 barrels under House of Lords; Monteagle letter; Fawkes caught near midnight 4-5 Nov with fuse and watch; Yeomen of the Guard ceremonially search cellars before State Opening; Bonfire Night Nov 5"
+  },
+  {
+   "date": "2026-11-03",
+   "niche": "space",
+   "topic": "Neptune completed its first orbit since discovery (Galle, Sept 23 1846) in July 2011; ~165-year orbit; ~30 AU (NASA)"
+  },
+  {
+   "date": "2026-11-03",
+   "niche": "human body",
+   "topic": "You can't tickle yourself: cerebellum predicts and dampens self-produced touch (Blakemore, UCL); robot experiment, delay makes self-tickle feel more ticklish"
+  },
+  {
+   "date": "2026-11-04",
+   "niche": "space",
+   "topic": "Taurid meteor shower \"Halloween fireballs\": South Taurids peak Nov 5 2026, North Nov 12; Comet Encke (shortest orbit of major comets); slow, ~5/hr, larger debris makes fireballs (EarthSky, RMG)"
+  },
+  {
+   "date": "2026-11-04",
+   "niche": "history",
+   "topic": "X-rays discovered by Wilhelm Röntgen Nov 8 1895 (Würzburg); barium platinocyanide screen glowed; named X for unknown; wife's hand with ring X-ray Dec 22 1895; first Nobel Physics 1901; no patent (Britannica)"
+  },
+  {
+   "date": "2026-11-04",
+   "niche": "animals",
+   "topic": "Wombats poop cubes: shape forms in the intestine (~10 m long) via stiff and flexible wall sections (Georgia Tech/Univ. Tasmania, Soft Matter 2021; 2019 Ig Nobel Physics); placed on rocks/logs to communicate"
+  },
+  {
+   "date": "2026-11-05",
+   "niche": "history",
+   "topic": "Marie Curie (born Nov 7 1867, Warsaw): first woman Nobel, only person to win in two sciences; radium-contaminated notebooks kept in lead-lined boxes at Bibliotheque nationale de France; Ra-226 half-life ~1600 yrs"
+  },
+  {
+   "date": "2026-11-05",
+   "niche": "animals",
+   "topic": "Tardigrades survived 10 days exposed to open space on FOTON-M3 (Sept 2007; Jonsson et al., Current Biology 2008); revived, some laid eggs that hatched; tun state"
+  },
+  {
+   "date": "2026-11-05",
+   "niche": "geography",
+   "topic": "Alaska is northernmost, westernmost and easternmost US state: Aleutians cross 180th meridian (Semisopochnoi Island in Eastern Hemisphere)"
+  },
+  {
+   "date": "2026-11-06",
+   "niche": "space",
+   "topic": "Pale Blue Dot: Voyager 1 photo Feb 14 1990 from ~6 billion km, Earth ~0.12 pixel; Carl Sagan (born Nov 9 1934) pushed for it"
+  },
+  {
+   "date": "2026-11-06",
+   "niche": "history",
+   "topic": "'Dr. Livingstone, I presume?' (Stanley, Ujiji, 1871) probably invented: Stanley's diary pages for the meeting torn out, Livingstone never mentioned it (Tim Jeal biography 2007)"
+  },
+  {
+   "date": "2026-11-06",
+   "niche": "animals",
+   "topic": "Sharks are older than trees: earliest shark scales ~450 million years ago, first trees ~385 million years ago; sharks survived all five mass extinctions"
+  },
+  {
+   "date": "2026-11-07",
+   "niche": "space",
+   "topic": "Moon recedes ~3.8 cm/yr from Earth, measured by lunar laser ranging off Apollo retroreflectors; caused by tides (NASA)"
+  },
+  {
+   "date": "2026-11-07",
+   "niche": "tech",
+   "topic": "First computer bug: moth found in Harvard Mark II relay Sept 9 1947, taped in logbook 'First actual case of bug being found'; logbook at Smithsonian NMAH (Britannica, NHHC)"
+  },
+  {
+   "date": "2026-11-07",
+   "niche": "animals",
+   "topic": "A honey bee makes ~1/12 teaspoon of honey in its lifetime; summer workers live ~5-6 weeks (American Bee Journal, Kansas DOT Pollinator Partners)"
+  },
+  {
+   "date": "2026-11-08",
+   "niche": "tech",
+   "topic": "Hedy Lamarr (born Nov 9 1914, Austria) + George Antheil: frequency-hopping patent US 2,292,387 (1942) to stop jamming of radio-controlled torpedoes; NIHF 2014"
+  },
+  {
+   "date": "2026-11-08",
+   "niche": "space",
+   "topic": "Voyager Golden Records: gold-plated copper, greetings in 55 languages, 115 images, music; committee chaired by Carl Sagan (born Nov 9 1934)"
+  },
+  {
+   "date": "2026-11-08",
+   "niche": "psychology",
+   "topic": "Spotlight effect: Gilovich, Medvec & Savitsky 2000 Cornell Barry Manilow T-shirt study, ~50% predicted vs ~25% noticed"
+  },
+  {
+   "date": "2026-11-09",
+   "niche": "animals",
+   "topic": "Greenland shark: Nielsen et al. 2016 Science, eye-lens radiocarbon dating of 28 females; largest ~392 years estimated; longest-lived vertebrates; females mature ~150 years"
+  },
+  {
+   "date": "2026-11-09",
+   "niche": "geography",
+   "topic": "France has the most time zones: 12 (13 with Antarctic claim) via overseas territories; Russia and USA 11 each"
+  },
+  {
+   "date": "2026-11-09",
+   "niche": "psychology",
+   "topic": "IKEA effect: Norton, Mochon, Ariely; subjects paid 63% more for self-assembled furniture; origami builders valued own work ~5x non-builders"
+  },
+  {
+   "date": "2026-11-10",
+   "niche": "tech",
+   "topic": "Einstein-Szilard refrigerator: US patent 1,781,541 granted Nov 11 1930 (filed Dec 16 1927); no moving parts, heat-powered, ammonia/butane/water; inspired by Berlin family killed by fridge gas leak; Electrolux bought a patent; Freon made compressors safe; Oxford revival 2008"
+  },
+  {
+   "date": "2026-11-10",
+   "niche": "space",
+   "topic": "1833 Leonid meteor storm (Nov 12-13, North America, tens of thousands/hr, 'night the stars fell'); Denison Olmsted (Yale) found the radiant in Leo; Comet Tempel-Tuttle ~33 yr; ~71 km/s; 2026 peak ~Nov 17, ~10-15/hr"
+  },
+  {
+   "date": "2026-11-10",
+   "niche": "psychology",
+   "topic": "Doorway effect / location updating effect: Radvansky (Notre Dame) 2011, virtual and real rooms, more forgetting after doorways, returning didn't help; event boundaries; later studies: mainly under high memory load"
+  },
+  {
+   "date": "2026-11-11",
+   "niche": "history",
+   "topic": "Nellie Bly round-the-world trip: left Hoboken Nov 14 1889 (New York World), met Jules Verne in Amiens, rival Elizabeth Bisland (Cosmopolitan), bought a monkey, back Jan 25 1890; 72 days 6 h 11 min"
+  },
+  {
+   "date": "2026-11-11",
+   "niche": "science",
+   "topic": "More trees on Earth than stars in the Milky Way: Crowther et al. 2015 Nature ~3.04 trillion trees (~422/person, prior est. ~400 billion), ~15 billion cut/yr, ~46% fewer since civilization began; Milky Way ~100-400 billion stars"
+  },
+  {
+   "date": "2026-11-11",
+   "niche": "animals",
+   "topic": "Axolotl regeneration: regrows limbs, heart, spinal cord, parts of brain without scarring; neoteny (feathery gills), lungs + skin breathing; up to 12 in, 10-15 yr; critically endangered, Xochimilco canals, ~50-1,000 left (IUCN via Nat Geo)"
+  },
+  {
+   "date": "2026-11-12",
+   "niche": "space",
+   "topic": "Apollo 12 struck by lightning twice (T+36.5 s, T+52 s) after launch Nov 14 1969; fuel cells offline, telemetry garbled; John Aaron 'SCE to AUX', Bean flipped switch; vehicle-triggered lightning; landed Nov 19, visited Surveyor 3 (NASA AFJ)"
+  },
+  {
+   "date": "2026-11-12",
+   "niche": "animals",
+   "topic": "Flamingos are pink from carotenoids in algae/brine shrimp; chicks hatch white/gray; both parents make pink-red crop milk and can fade almost white by end of breeding season; feed head upside down; six species; colonies >1 million (Discover Wildlife, EarthSky)"
+  },
+  {
+   "date": "2026-11-12",
+   "niche": "psychology",
+   "topic": "Ben Franklin effect: Franklin borrowed a rare book from a rival in the Pennsylvania Assembly, became friends; Jecker & Landy 1969: students asked by researcher to return quiz winnings liked him most, intermediary (secretary) lowest; Niiya 2015 replication"
+  },
+  {
+   "date": "2026-11-13",
+   "niche": "space",
+   "topic": "Arecibo message: sent Nov 16 1974 at telescope upgrade ceremony, Frank Drake, 1,679 bits = 23x73 primes, ~3 min, 1 MW, 2380 MHz; numbers, elements of life, DNA, human, solar system, telescope; Sagan test; target M13 (>300,000 stars), arrives ~25,000 years (NatGeo, Icarus 1975)"
+  },
+  {
+   "date": "2026-11-13",
+   "niche": "tech",
+   "topic": "Intel 4004 first commercial microprocessor: on sale Nov 15 1971, for Busicom 141-PF calculator; Hoff & Mazor cut 12 chips to 4; Faggin & Shima designed it, FF initials on die; 2,300 transistors, 740 kHz, 4-bit, 10 micrometre; adds two 8-digit numbers in 850 microseconds (Guinness, PC Gamer)"
+  },
+  {
+   "date": "2026-11-13",
+   "niche": "history",
+   "topic": "Suez Canal opened Nov 17 1869: work began Apr 25 1859 (~10 yrs), de Lesseps, forced labour/cholera, no locks (Napoleon's surveyors wrongly thought Red Sea higher), Empress Eugenie on L'Aigle, 164 km then ~193 km now, halved Britain-India trip, Ever Given Mar 23-29 2021, ~a tenth of world trade (History Hit, HISTORY, Wikipedia)"
+  },
+  {
+   "date": "2026-11-14",
+   "niche": "space",
+   "topic": "Lunokhod 1 first rover on another world: Luna 17 launched Nov 10, landed Nov 17 1970 Mare Imbrium; 8 wheels each with motor; solar lid, Po-210 heater; planned 3 lunar days, ran 11 (321 days); 10.54 km, >20,000 TV images, 206 panoramas, soil tests; French laser reflector, found by LRO 2010, APOLLO ~2,000 photons first try (Wikipedia, Guinness)"
+  },
+  {
+   "date": "2026-11-14",
+   "niche": "history",
+   "topic": "Gettysburg Address Nov 19 1863: cemetery dedication; Everett spoke ~2 hrs (~13,000 words), Lincoln 272 words ~2 min; photographers missed clean shot; envelope myth false; papers split on party lines; Everett letter next day 'two hours... two minutes'; 'world will little note'; five handwritten copies (HISTORY, Britannica, Ben's Guide)"
+  },
+  {
+   "date": "2026-11-14",
+   "niche": "animals",
+   "topic": "Hummingbirds: heart >1,200 bpm, ~50 bpm in torpor at night; hover/fly backwards; Americas only, >300 species; bee hummingbird (Cuba) smallest bird ~2 g; ruby-throated nonstop Gulf of Mexico ~500 miles (search results: Smithsonian SERC, Audubon, Journey North)"
+  },
+  {
+   "date": "2026-11-15",
+   "niche": "history",
+   "topic": "First crewed hot air balloon flight Nov 21 1783: Pilatre de Rozier & Marquis d'Arlandes, ~25 min, ~5 miles over Paris; Montgolfier paper-maker brothers (Annonay), burned straw/wool/old shoes; Sept 19 1783 Versailles test with sheep, duck, rooster ~8 min ~2 miles before Louis XVI & Marie Antoinette; king wanted to send prisoners; Franklin witnessed; sparks risk (HISTORY, APS News)"
+  },
+  {
+   "date": "2026-11-15",
+   "niche": "human body",
+   "topic": "Babies have ~275-300 bones vs 206 in adults: cartilage ossifies and bones fuse; skull several bones with fontanelles, close within 1-2 yrs, skull molds during birth; most fusion by puberty, collarbone early-mid 20s; bone living tissue; hands 27 + feet 26 each = 106, over half (Cleveland Clinic, Live Science, PopSci)"
+  },
+  {
+   "date": "2026-11-15",
+   "niche": "psychology",
+   "topic": "Mere exposure effect: Zajonc 1960s experiments (nonsense words, drawings, photos of faces, idiographs) rated more positively the more seen; Kunst-Wilson & Zajonc 1980 unrecognized flashed images still preferred; Goetzinger Oregon State black-bag student (hostile, curious, friendly); Bornstein 1989 meta-analysis 208 experiments; liking drops after too many repeats, songs (Wikipedia)"
+  },
+  {
+   "date": "2026-11-16",
+   "niche": "history",
+   "topic": "Day of Two Noons Nov 18 1883: towns set clocks by sun, noon signaled by ball drop/gong; 12:12 NY = 12:24 Boston = 11:17 Chicago; Dowd 1870 proposed zones 1 hr apart, Allen plan adopted; noon struck twice; NY noon ~3m58s earlier; Indianapolis Sentinel 'marry/die by railroad time'; Pittsburgh, Cleveland, Detroit refused; Standard Time Act 1918 (LOC blog, UPRR Museum, Untapped New York)"
+  },
+  {
+   "date": "2026-11-16",
+   "niche": "animals",
+   "topic": "Wild turkeys: fly ~55 mph short distances, run ~25 mph, roost in trees climbing limb to limb; females fly/males run when threatened; winter flocks 200+; poults leave nest within 24 h; male head changes color red/white/blue; snood, 1997 study females prefer long snoods; gobble heard a mile+; 5,000-6,000 feathers; ~30,000 early 1900s to ~7 million; spiral (male) vs J-shaped (female) droppings (Smithsonian, PBS Nature, NWF)"
+  },
+  {
+   "date": "2026-11-16",
+   "niche": "psychology",
+   "topic": "Cocktail party effect: Colin Cherry 1953, air traffic controllers, dichotic listening/shadowing; little recalled from unattended ear but pitch/gender changes and own name noticed; attenuation idea; infants 5 months detect own name; works best binaurally, one-ear people more distracted; peaks young adulthood, older adults harder (Wikipedia)"
+  },
+  {
+   "date": "2026-11-17",
+   "niche": "history",
+   "topic": "Lucy fossil found Nov 24 1974 at Hadar, Ethiopia by Donald Johanson & Tom Gray; forearm bone in gully, then skull, femur, ribs, pelvis, jaw; named after 'Lucy in the Sky with Diamonds' played at camp; Australopithecus afarensis ~3.2 million yrs; 47 bones ~40% of skeleton; ~3.5 ft, 60-65 lb; small brain but bipedal knee/pelvis; National Museum of Ethiopia (Live Science, ASU IHO)"
+  },
+  {
+   "date": "2026-11-17",
+   "niche": "space",
+   "topic": "Uranus spins on its side: tilt ~97.8 deg vs Earth 23.5; year ~84 Earth yrs; hemispheres in long sunlight/darkness; day ~17 h; likely struck by Earth-size icy object; min -371 F; methane gives blue; Herschel 1781 thought comet; moons named for Shakespeare/Pope characters; only Voyager 2 visited Jan 24 1986 (Live Science, timeanddate)"
+  },
+  {
+   "date": "2026-11-17",
+   "niche": "animals",
+   "topic": "Platypus fur glows blue-green under UV (Spaeth Anich et al., Mammalia 2020; Field Museum + Univ. Nebraska State Museum specimens); both sexes alike, purpose unknown; earlier glowing mammals opossums, flying squirrels (pink); lays eggs, venomous ankle spurs, no nipples (milk from belly pores), electrosensing bill, thick fur, nocturnal, eastern Australia (Live Science, Smithsonian, EarthSky/Wikipedia Monotreme)"
+  },
+  {
+   "date": "2026-11-18",
+   "niche": "history",
+   "topic": "First jukebox Nov 23 1889: Louis Glass & William Arnold, Palais Royale Saloon San Francisco; Edison electric (Class M) phonograph in oak cabinet + coin slot, 'nickel-in-the-slot', listening tubes, no speakers; one wax cylinder swapped by hand; ~25-lb battery; more in bars/restaurants/ferries; 1890 claim >$4,000; Gabel Automatic Entertainer 1906 24 songs; 'jukebox' from juke joints (Gullah 'rowdy'); ~750,000 US jukeboxes 1950s (Popular Mechanics, Wikipedia, Mystic Stamp, Wonderopolis)"
+  },
+  {
+   "date": "2026-11-18",
+   "niche": "space",
+   "topic": "Jupiter's Great Red Spot shrinking: ~41,000 km late 1800s (~3 Earths), 1.8 Earths at Voyager 1979, ~1.3 Earths (~16,000 km) by 2019; ~930 km/yr shrink from 2012; oval to circle; Juno >200 km deep; since at least 1800s, possibly 350+ yrs; cause and colour changes not understood (JPL 2019, Astronomy.com, Sky & Telescope)"
+  },
+  {
+   "date": "2026-11-18",
+   "niche": "psychology",
+   "topic": "Peak-end rule: Kahneman, Fredrickson, Schreiber & Redelmeier 1993 cold-water study (60 s at 14 C vs 60 s + 30 s warmed to 15 C; most chose to repeat longer); Fredrickson & Kahneman; duration neglect; Redelmeier colonoscopy trial with extra minutes, rated less unpleasant, more likely to return (Wikipedia, Colby cogblog)"
+  },
+  {
+   "date": "2026-11-19",
+   "niche": "history",
+   "topic": "On the Origin of Species published Nov 1859 (Darwin diary Nov 24, publisher records Nov 22), London, J. Murray; 1,250-copy first printing sold out in a day; 2nd ed 3,000 copies Jan 7 1860; full title '...Struggle for Life'; Beagle 1831 ~5 yrs; idea 1838 after Malthus; unpublished 1842/1844 sketches; Wallace letter 1858, joint Linnean Society reading; half of 'big book' done; only illustration tree diagram; Huxley defended; 250+ English editions, 29+ languages (Smithsonian Libraries, Lehigh, Univ. Missouri, EBSCO)"
+  },
+  {
+   "date": "2026-11-19",
+   "niche": "space",
+   "topic": "NASA InSight landed Nov 26 2018, Elysium Planitia near equator; entry ~12,300 mph, heat shield ~2,700 F, slowed to ~5 mph; 'seven minutes of terror'; MarCO cubesats relayed; CNES-provided SEIS; first marsquake Apr 2019; 1,313 marsquakes by May 2022; largest May 4 2022 ~magnitude 5; molten core ~half Earth's core size; HP3 mole stuck ~35-40 cm; dust on panels, mission ended Dec 2022 after ~4 yrs (collectSPACE, Astronomy.com, Space.com, Smithsonian, Wikipedia mirror)"
+  },
+  {
+   "date": "2026-11-19",
+   "niche": "psychology",
+   "topic": "Contagious yawning: ~half of adults catch yawns; triggered by seeing/hearing/thinking; Duke study 222 of 328; family>friends>strangers (Norscia & Palagi 2011) but empathy link not always replicated; kids ~4+; chimps and dogs; Nottingham 2017 Current Biology (Jackson) told not to yawn didn't reduce yawns, motor cortex excitability; brain-cooling (Gallup), more yawns ~20 C; yawning in womb; cause unknown (Psychology Today, PopSci, Big Think, Sleep.com, PsyBlog)"
+  },
+  {
+   "date": "2026-11-20",
+   "niche": "space",
+   "topic": "Hubble showed Andromeda is a separate galaxy: Cepheid spotted Oct 1923 with 100-inch Hooker (Mt Wilson), 'VAR!'; Leavitt period-luminosity; est. ~900,000 ly (modern ~2.5M); NYT Nov 23 1924; Shapley-Curtis 1920 debate; up to several trillion galaxies"
+  },
+  {
+   "date": "2026-11-20",
+   "niche": "science",
+   "topic": "Fibonacci Day Nov 23 (1,1,2,3): sunflower 55/34 spirals, pinecones/pineapples 8/13, golden angle ~137.5 deg, ratio -> 1.618; Leonardo of Pisa, Liber Abaci 1202 rabbit puzzle; known earlier in India; 657-sunflower study found exceptions"
+  },
+  {
+   "date": "2026-11-20",
+   "niche": "animals",
+   "topic": "Butterflies taste with their feet (tarsal chemoreceptors); females drum leaves to test host plants before egg-laying; coiled proboscis, newly emerged join two halves; antennae smell pheromones; males puddle for sodium; land on people for sweat salt; moths/flies also leg tasters"
+  },
+  {
+   "date": "2026-11-21",
+   "niche": "history",
+   "topic": "Alfred Nobel's will signed Nov 27 1895 at the Swedish-Norwegian Club, Paris (<1,000 handwritten words), most of fortune to 5 prizes (physics, chemistry, medicine, literature, peace); premature 'merchant of death' obituary story after brother Ludvig died 1888 (no original copy found, may be myth); dynamite 1867, 355 patents; relatives challenged will, ~5 yrs to set up foundation; died Dec 10 1896, first prizes 1901 (HISTORY, LOC)"
+  },
+  {
+   "date": "2026-11-21",
+   "niche": "space",
+   "topic": "Mariner 4: launched Nov 28 1964 (Mariner 3 failed Nov 5, shroud didn't jettison), 228-day cruise, flyby Jul 14-15 1965 at ~6,118 mi, 22 photos on tape, 8 1/3 bits/s, ~10 h per image; JPL telecom staff hand-colored first image from printed number strips with pastels, framed for director Pickering; moon-like craters, surface pressure ~1% of Earth's (JPL, NASA History, Space.com, Caltech)"
+  },
+  {
+   "date": "2026-11-21",
+   "niche": "animals",
+   "topic": "Dolphins sleep with half the brain (unihemispheric slow-wave sleep), opposite eye closed; ~4 h SWS per hemisphere per day (bottlenose), episodes ~40 min avg; float/log or swim slowly, captive ones on pool bottom; seen in calf a few weeks old; fur seals in water; frigatebirds sleep in flight (Rattenborg 2016); mallards at group edge watch outward (SciAm, Live Science, Lyamin 2008 review)"
+  },
+  {
+   "date": "2026-11-22",
+   "niche": "space",
+   "topic": "Curiosity rover (launched Nov 26 2011, Gale Crater, sky crane ~25 ft, MMRTG plutonium, ~1,982 lb) played Happy Birthday via SAM vibrations once in 2013 for first anniversary; no speaker/mic; stopped: no science gain, power/planning cost"
+  },
+  {
+   "date": "2026-11-22",
+   "niche": "animals",
+   "topic": "Wood frogs freeze in winter (Alaska/Canada leaf litter): heart and breathing stop, ice outside cells, glucose antifreeze, up to 60% frozen, 10-15 freeze-thaw cycles, up to 7 months frozen; thaw inside out, heart first"
+  },
+  {
+   "date": "2026-11-22",
+   "niche": "science",
+   "topic": "Turkey tryptophan myth: turkey ~same tryptophan as chicken/beef, cheddar more per gram; competes with other amino acids at blood-brain barrier; carbs/insulin may matter; big meals, alcohol, long day cause the slump"
+  },
+  {
+   "date": "2026-11-23",
+   "niche": "space",
+   "topic": "First pulsar: Jocelyn Bell (24, Cambridge grad student) found 'scruff' on chart paper (~100 ft/day by hand), confirmed Nov 28 1967 pulses every ~1.3 s; 4.5-acre telescope, 2000+ dipoles, built by students; nicknamed LGM-1 (little green men); second source 1.2 s elsewhere in sky ended alien idea; rotating neutron star ~10 mi across, lighthouse beams; 1974 Nobel to Hewish & Ryle, she was left out (Live Science, Space.com, Cambridge, APS News)"
+  },
+  {
+   "date": "2026-11-23",
+   "niche": "psychology",
+   "topic": "Pratfall effect: Aronson, Willerman & Floyd 1966 Psychonomic Science; 48 male Univ. of Minnesota students heard tape of College Quiz Bowl tryout; superior 92% correct (honor student, yearbook editor) vs average 30%; coffee spilled on new suit; superior+pratfall most liked, average+pratfall least; pratfall alone not significant (paper via paperity, APS, Brescia)"
+  },
+  {
+   "date": "2026-11-23",
+   "niche": "animals",
+   "topic": "Male seahorses get pregnant: female deposits eggs into brood pouch at base of male's tail after courtship dance; oxygen + nutrients, placenta-like tissue from father's skin (Liu et al. 2025), pouch fluid shifted to seawater; 10 days-6 weeks; birth by whole-body jerks flushing water, many hundreds of babies; miniature adults, no care, tiny fraction survive; pregnant again soon; pipefish dads too (Britannica, The Conversation, Discover Wildlife, Science News)"
+  },
+  {
+   "date": "2026-11-24",
+   "niche": "space",
+   "topic": "Ann Hodges hit by meteorite Nov 30 1954 near Sylacauga, Alabama (Oak Grove): napping on couch, through roof, hit console radio, bruised hip/hand; ~8.5 lb H4 chondrite; fireball seen in 3 states, thought plane crash; Air Force (Maxwell) took it; landlady Birdie Guy sued, settled; McKinney found 2nd piece next day, sold to Smithsonian (car + house); donated 1956 to Alabama Museum of Natural History; only person known hit (Wikipedia, Encyclopedia of Alabama, Astronomy.com, Smithsonian)"
+  },
+  {
+   "date": "2026-11-24",
+   "niche": "animals",
+   "topic": "Sloths poop about once a week, climbing down to base of tree (risk predators); live upside down (eat, sleep, mate, give birth); ~41 yd/day; metabolism ~40-45% of expected; digestion takes days, among slowest of mammals; Pauli et al. 2014: sloth moths lay eggs in dung, fertilize fur algae, camouflage, may eat algae; good swimmers (Smithsonian Zoo, WWF, SciAm/LiveScience, UW-Madison)"
+  },
+  {
+   "date": "2026-11-24",
+   "niche": "psychology",
+   "topic": "Barnum/Forer effect: Forer gave 39 students a Diagnostic Interest Blank, a week later the same sketch from astrology writing; rated ~4.3/5 (4.26 per other page); 'great need for other people to like and admire you', 'critical of yourself'; paper 1949 J Abnormal & Social Psych; Meehl named it Barnum effect 1956; stronger with vague, positive, personalized, authority; horoscopes, fortune telling, personality tests (Wikipedia)"
+  },
+  {
+   "date": "2026-11-25",
+   "niche": "history",
+   "topic": "Magellan named the Pacific: 5 ships left Spain 1519 for Spice Islands; Santiago wrecked, San Antonio deserted; strait found Oct 21 1520, 38 days to pass; 3 ships entered Pacific Nov 28 1520, reportedly cried with joy; called it pacific (peaceful) for calm water; 99 days before fresh food (Guam Mar 6 1521); scurvy, rat-fouled biscuits, leather off the yards; Pacific largest ocean, >half Earth's free water, all continents fit; Magellan killed Mactan Apr 27 1521; Victoria (Elcano) back Sept 1522, first circumnavigation (HISTORY, Britannica, EBSCO, NOAA)"
+  },
+  {
+   "date": "2026-11-25",
+   "niche": "human body",
+   "topic": "Charles Osborne hiccuped 68 years: began June 1922 near Union, Nebraska hanging a hog, fell; 20-40/min avg; ~430 million; stopped 1990, unknown why; mechanism diaphragm jerks down, glottis snaps shut = hic; triggers overeating, fizzy drinks, swallowed air, excitement; fetuses hiccup; theories fish/amphibian gill relic, newborns avoid choking on milk; cause unknown; home cures lack evidence (Smithsonian, SciAm, Discover, ScienceAlert)"
+  },
+  {
+   "date": "2026-11-25",
+   "niche": "animals",
+   "topic": "Ostrich eyes ~2 in (5 cm) across, billiard-ball size, largest of any land animal; two eyes together bigger than walnut-sized brain (single eye ~0.8 brain volume, so not claimed); sharp long-distance vision; biggest living bird up to 9 ft, 320 lb; ~43 mph; stride 3-5 m; 2 toes vs 3-4 in most birds; wings as rudders; biggest bird eggs ~6 in; don't bury heads, lower heads to turn eggs in ground nests (IFLScience, Mental Floss, World Animal Protection, ScienceInsights, HowStuffWorks)"
+  },
+  {
+   "date": "2026-11-26",
+   "niche": "space",
+   "topic": "Enos first chimp to orbit Earth: Mercury-Atlas 5, Nov 29 1961, Cape Canaveral; ~5 yrs, <40 lb, 1,250+ training hrs, picked 3 days before; faulty lever shocked him even for right answers, kept working; 2 of 3 orbits (thruster + overheating), 3h21m; splashdown S of Bermuda; Glenn Feb 20 1962"
+  },
+  {
+   "date": "2026-11-26",
+   "niche": "animals",
+   "topic": "Arctic tern longest migration: Egevang et al. 2010 PNAS, Greenland/Iceland, 1.4 g geolocators, avg ~70,900 km (44,000 mi)/yr, S-shaped wind route, ~month stopover N Atlantic; ~100 g; ~30 yr life ~2.4 million km = 3 Moon round trips; two summers, most daylight"
+  },
+  {
+   "date": "2026-11-26",
+   "niche": "history",
+   "topic": "Chicago Pile-1: Dec 2 1942, squash court under west stands of Stagg Field, U. of Chicago, Fermi; 57 layers, ~400 tons graphite, uranium; no shielding/cooling; cadmium bucket 'suicide squad'; lunch break; critical 3:25 pm, 28 min, ~0.5 W; signed Chianti; Compton-Conant 'Italian navigator has landed in the New World'"
+  },
+  {
+   "date": "2026-11-27",
+   "niche": "space",
+   "topic": "Mark Twain (Samuel Clemens) born Nov 30 1835 Florida, Missouri, ~2 weeks after Halley perihelion (Nov 16 1835); credited quote 'came in with Halley's Comet... expect to go out with it... two unaccountable freaks'; perihelion Apr 20 1910, died Apr 21 1910 Redding CT, heart attack, age 74; 74.42 yr interval shortest; 1910 newspapers warned tail gas could harm life; next ~2061 (Snopes, PBS, TIFO)"
+  },
+  {
+   "date": "2026-11-27",
+   "niche": "animals",
+   "topic": "Polar bears have black skin; hairs pigment-free, transparent, hollow core, look white by scattering light; fiber-optic idea tested, fur absorbs most UV; guard hairs + underfur; fat up to ~4 in; overheat more than cold; males up to 1,300 lb; yellow from seal oils, zoo bears green from algae in hairs (Ocean Conservancy, Mental Floss, Nat Hab, SnowBrains)"
+  },
+  {
+   "date": "2026-11-27",
+   "niche": "tech",
+   "topic": "Pong: Atari founded June 1972 (Bushnell, Dabney); Allan Alcorn built it as training exercise; sounds from sync generator tones; prototype late summer 1972 at Andy Capp's Tavern, Sunnyvale, 25 cents; weeks later 'broken', 13-inch b&w TV in hand-painted cabinet; coin box jammed with quarters, 'fistfuls'; Nov 29 1972 nationwide rollout announced; ~35,000 cabinets (CHM, IEEE Spectrum, Yahoo, Lithub)"
+  },
+  {
+   "date": "2026-11-28",
+   "niche": "space",
+   "topic": "Hubble's flawed mirror: launched Apr 24 1990; flaw announced June 27 1990; 2.4 m (7.9 ft) mirror edge ~2.2 microns too flat (~1/50 hair); spherical aberration, >1 focal point, fuzzy halos; null corrector lens spacing off 1.3 mm, mirror ground 1979; SM1 STS-61 Endeavour Dec 2-13 1993, 7 crew; COSTAR 5 pairs corrective mirrors some nickel-size ('eyeglasses'); WFPC2 built-in correction; >1.5 million observations (NASA, GSFC, ESA)"
+  },
+  {
+   "date": "2026-11-28",
+   "niche": "animals",
+   "topic": "Reindeer eyes gold in summer, blue in winter: tapetum lucidum; Stokkan, Jeffery et al. 2013 Proc R Soc B (Tromso, UCL); pupils dilated for months, drainage blocked, pressure up, collagen fibers packed tighter reflect blue vs yellow; >=1000x more sensitive (team), Nilsson skeptical; less sharp; months of darkness; UV vision, lichen absorbs UV dark against snow (NG 2013/2022, Science News)"
+  },
+  {
+   "date": "2026-11-28",
+   "niche": "history",
+   "topic": "Ford moving assembly line: magneto line early 1913; chassis line Oct 7 1913 Highland Park (HISTORY Dec page says Dec 1 1913); 140 assemblers along 150 ft; chassis >12 h -> <3 h -> 93 min within ~a year; idea from Chicago meatpacking overhead trolleys; peak one Model T every 24 s; price $850 at launch -> below $300; >15 million built by 1927, nearly half of world's cars (HISTORY, Assembly Magazine, Automotive Hall of Fame)"
+  },
+  {
+   "date": "2026-11-29",
+   "niche": "space",
+   "topic": "Geminid meteor shower comes from asteroid 3200 Phaethon, not a comet; peaks night Dec 13-14 2026, thin crescent Moon; up to ~120/hr dark sky; Phaethon ~6 km, 1.4-yr orbit, ~half Mercury's distance from Sun; 'rock comet' idea; colors white/yellow/few green-red-blue from sodium & calcium; first noticed 1862, thought intensifying (EarthSky, RMG, Star Walk)"
+  },
+  {
+   "date": "2026-11-29",
+   "niche": "history",
+   "topic": "Mary Celeste ghost ship: left New York Nov 7 1872 for Genoa; Capt. Benjamin Briggs, wife Sarah, daughter Sophia (2), 7 crew; ~1,700 barrels alcohol; found by Dei Gratia Dec 4 1872 near Azores, sails partly set, some water, belongings intact; missing papers, navigation instruments, boat; last log slate entry Nov 25; 10 never found; Gibraltar suspicions of murder/insurance scam; alcohol vapour explosion theory; Conan Doyle 1884 'J. Habakuk Jephson's Statement' misspelled Marie Celeste (RMG)"
+  },
+  {
+   "date": "2026-11-29",
+   "niche": "animals",
+   "topic": "Emperor penguin huddles: males incubate eggs on feet in winter while females feed at sea, temps to ~-43 C; air in huddle up to ~37.5 C (above comfort); Zitterbart 2011 PLoS ONE time-lapse every 1.3 s: every 30-60 s tiny 5-10 cm steps travel like a stadium wave, birds move edge to centre; Ancel 2015 huddles ~50 min avg, one penguin can break up a huddle in <2 min, birds eat snow afterwards (AAD, NatGeo, Science News, Quanta)"
+  },
+  {
+   "date": "2026-11-30",
+   "niche": "history",
+   "topic": "Channel Tunnel service-tunnel breakthrough Dec 1 1990, shortly after 11am, ~40 m below seabed, ~14 mi from England/10 from France; Graham Fagg & Philippe Cozette handshake, flags + champagne; first link to mainland in 8,000+ yrs; 3 tubes, ~13,000 workers, ~95 mi of tunnels, 11 TBMs; opened May 1994 (Queen Elizabeth II, Mitterrand); 450M passengers in 30 yrs (HISTORY, MoneyWeek, ITV, TunnelTalk)"
+  },
+  {
+   "date": "2026-11-30",
+   "niche": "science",
+   "topic": "Wilson 'Snowflake' Bentley first photo of a single snowflake Jan 15 1885, Jericho Vermont farm; microscope from mother at 15, glass-plate camera at 17; black board; >5,000 snowflakes; 'no one design was ever repeated'; Snow Crystals 1931 >2,400 images; some thought photos faked (Smithsonian, Science Friday, Guinness)"
+  },
+  {
+   "date": "2026-11-30",
+   "niche": "animals",
+   "topic": "Arctic ground squirrels supercool to -2.9 C core body temp in hibernation (Brian Barnes, UAF, Aug 1987, 12 squirrels, Fairbanks; Science 1989), thought lowest in a living mammal; rewarm every 2-3 weeks ~half a day; burrows ~1 m deep; summer ~37 C; brain synapses shrink and regrow on arousal; males emerge April (UAF, Guinness, GI, SciAm)"
+  },
+  {
+   "date": "2026-12-01",
+   "niche": "history",
+   "topic": "Napoleon's coronation Dec 2 1804, Notre-Dame Paris; Pius VII came from Rome, required religious remarriage to Josephine (Fesch, night of Dec 1); guests from 6am in snow; robe ~36 kg, yawns (d'Abrantes); new crown modeled on Charlemagne's; self-crowning rehearsed with pope's approval (WHE) vs 'seized' legend; crowned kneeling Josephine; David painting ~9.79 m wide, mother Letizia painted in though absent; Austerlitz Dec 2 1805 (HISTORY, WHE, Fondation Napoleon, Britannica)"
+  },
+  {
+   "date": "2026-12-01",
+   "niche": "tech",
+   "topic": "First SMS 'Merry Christmas' Dec 3 1992: Neil Papworth, 22, engineer (Sema Group), typed on a computer near Newbury; to Vodafone director Richard Jarvis at Christmas party, Orbitel 901 phone >4.5 lb (NPR); couldn't reply; 'didn't feel momentous'; Nokia SMS phone 1993 with beep; cross-network 1999; 160-char limit; 200,000 texts/min by 2010 (ITU); told children only recently in 2017 (HISTORY, NPR, Vodafone, MoneyWeek, Smithsonian)"
+  },
+  {
+   "date": "2026-12-01",
+   "niche": "space",
+   "topic": "Earth closest to Sun (perihelion) in early January during northern winter: Jan 3 2027 ~147.1 million km; aphelion early July ~5 million km farther; ~7% more sunlight; seasons from 23.5-degree tilt; Southern Hemisphere summer; ~30 km/s at perihelion; northern winter ~5 days shorter than summer (Kepler); perihelion date drifts ~1 day per 58 yrs, in ~10,000 yrs falls in northern summer (EarthSky, timeanddate, NatGeo, EarthDate, IFLScience)"
+  },
+  {
+   "date": "2026-12-02",
+   "niche": "space",
+   "topic": "Pioneer 10 first spacecraft past Jupiter Dec 3 1973: launched Mar 2 1972, fastest object to leave Earth then, passed Moon in <half day; first through asteroid belt, fewer meteoroid hits than expected; 641 days; ~130,000 km above cloud tops; ~300 photos; four plutonium generators; plaque (Sagan's idea, man, woman, location); most distant human-made object >25 yrs until Voyager 1 Feb 1998; last signal Jan 23 2003; toward Aldebaran, >2 million yrs (NASA, Astronomy.com)"
+  },
+  {
+   "date": "2026-12-02",
+   "niche": "science",
+   "topic": "Pure neon glows only orange-red; CO2 white, helium gold, argon+mercury blue, phosphor coatings more colors; discovered 1898 Ramsay & Travers, Greek neos = new; ~18 ppm of air; Georges Claude used leftover neon from air liquefaction (Air Liquide), showed tubes Paris Motor Show Dec 3-18 1910; first sign 1912 barbershop Paris; Earle C. Anthony brought signs to LA Packard dealership 1923, traffic jams; 'liquid fire' (APS, Wikipedia, Britannica)"
+  },
+  {
+   "date": "2026-12-02",
+   "niche": "animals",
+   "topic": "Bar-tailed godwit 234684, 5 months old, flew nonstop Alaska to Ansons Bay Tasmania, left Oct 13 2022, 11 days 1 hour, ~13,560 km (~1/3 of Earth's circumference); flaps whole way; passed New Caledonia & Vanuatu; usually go to NZ, sharp turn; lost half or more body weight; godwits absorb ~25% of gut/liver/kidney tissue for fat; juveniles leave later to fatten; beat adult 4BBRW's 2021 record (Live Science, Guinness, EarthSky)"
+  },
+  {
+   "date": "2026-12-03",
+   "niche": "space",
+   "topic": "Blue Marble photo AS17-148-22727, Dec 7 1972, ~5 h after Apollo 17 launch; Hasselblad through window; NASA credits whole crew, Schmitt says he took it; Southern Hemisphere midday in southern summer so fully lit; Africa coastline, Arabia, Madagascar, Antarctic ice cap (first Apollo trajectory allowing south polar cap photo); NASA's most requested photo; final Apollo mission"
+  },
+  {
+   "date": "2026-12-03",
+   "niche": "history",
+   "topic": "Edison phonograph 1877: first human voice recorded and played back, 'Mary had a little lamb'; Kruesi built it in ~30 h; tinfoil cylinder, two diaphragm/needle units; 'never so taken aback'; Scientific American demo Dec 7 1877 (Dec 22 issue, 'inquired as to our health'); foil tore after a few plays; patent filed Dec 24 1877; uses: dictation, talking books, music boxes"
+  },
+  {
+   "date": "2026-12-03",
+   "niche": "animals",
+   "topic": "Narwhal tusk is a tooth (canine), males, up to ~9 ft; most females none, some small; no enamel, channels carry water to nerves; up to 10 million nerve endings; 2014 Nweeia heart-rate salinity study (disputed by Laidre); tusking rivalry; tusk-tap to stun fish; sold as unicorn horns worth many times weight in gold"
+  },
+  {
+   "date": "2026-12-04",
+   "niche": "space",
+   "topic": "Europa's hidden ocean (may hold ~2x Earth's ocean water, ice shell 10-15 mi, ocean 40-100 mi deep, 3.5-day orbit tidal heating, Hubble plume hints) + Europa Clipper (launched Oct 14 2024, Earth flyby Dec 3 2026, Jupiter Apr 2030, 49 flybys down to ~16 mi/25 km, ~100 ft arrays)"
+  },
+  {
+   "date": "2026-12-04",
+   "niche": "history",
+   "topic": "Amundsen reached South Pole Dec 14 1911: planned North Pole, switched secretly, told 3 crew until Madeira, telegram 'Fram proceeding Antarctic' to Scott; 5 men, 52 dogs/4 sleds, left Oct 1911; Inuit-style clothing vs wool; tent Polheim, letter for King Haakon for Scott to deliver; Scott arrived Jan 18 1912"
+  },
+  {
+   "date": "2026-12-04",
+   "niche": "psychology",
+   "topic": "Choice overload jam study: Iyengar & Lepper 2000, 24 vs 6 jams, 60% vs 40% stopped, ~3% vs ~30% bought; Scheibehenne et al. 2010 meta-analysis of 50 experiments found ~zero average effect; matters mostly when options hard to compare / no preferences"
+  },
+  {
+   "date": "2026-12-05",
+   "niche": "space",
+   "topic": "Sunlight energy is thousands of years old: core ~15 million C, H fuses to He; photons absorbed/re-emitted (random walk); NASA ~170,000 yrs core to top of convection zone, other estimates ~5,000 to >500,000 yrs; light reaches Earth ~8 min, 93 million mi (NASA, National Geographic)"
+  },
+  {
+   "date": "2026-12-05",
+   "niche": "tech",
+   "topic": "First computer mouse & Mother of All Demos: Engelbart idea, Bill English built; SRI; wooden block, two perpendicular metal wheels; named for cord tail; beat light pens/joysticks/knee control in tests; Dec 9 1968 San Francisco, ~1,000 people, 90 min, windows, hypertext, text editing, videoconferencing with Menlo Park lab; standing ovation; Naugahyde tray = first mousepad; patent 3,541,541 granted 1970 (Henry Ford, ETHW/IEEE, Smithsonian)"
+  },
+  {
+   "date": "2026-12-05",
+   "niche": "animals",
+   "topic": "Woodpecker tongue wraps around skull: hyoid starts near nostrils, V between eyes, over top/back of head; tongue up to 1/3 body length; Northern Flicker ~2 in past bill, sticky for anthills; Pileated barbed tips; sapsucker brush tips for sap; scientists think wrap helps steady skull like seat belt, spongy bone spreads shock (American Bird Conservancy, CBC)"
+  },
+  {
+   "date": "2026-12-06",
+   "niche": "space",
+   "topic": "Galileo probe entered Jupiter Dec 7 1995: released Jul 13 1995, ~106,000 mph entry, ~228 g, plasma hotter than Sun's surface, parachutes, 58 min data, ~22.7 atm, less water/lightning, ~half expected helium; vaporized within hours (NASA)"
+  },
+  {
+   "date": "2026-12-06",
+   "niche": "history",
+   "topic": "First traffic light, London Dec 1868 (Great George St/Bridge St, outside Parliament), J.P. Knight railway engineer; semaphore arms ~20 ft by day, red/green gas lamps at night, police-operated; gas leak explosion <1 month later burned operator; removed; common in Britain 1920s"
+  },
+  {
+   "date": "2026-12-06",
+   "niche": "animals",
+   "topic": "Cats can't taste sweet: Monell Center (Li, Brand) PLoS Genetics 2005, 247-base-pair deletion in T1R2/Tas1r2 sweet receptor gene (pseudogene), also tigers, cheetahs; Jiang et al. 2012 PNAS: sea lions, dolphins, hyenas, otters lost it; dogs, ferrets, pandas keep it"
+  },
+  {
+   "date": "2026-12-07",
+   "niche": "space",
+   "topic": "SpaceX Dragon COTS Demo 1, Dec 8 2010: first commercial spacecraft to orbit and return; Falcon 9 from Cape Canaveral, 2 orbits (~288-301 km), drogue + 3 mains, Pacific splashdown ~500 mi off Mexico, ~3h20m; only 6 government agencies before; secret payload wheel of Le Brouere cheese, Top Secret! poster lid, Monty Python Cheese Shop nod (Wikipedia, Space.com, collectSPACE)"
+  },
+  {
+   "date": "2026-12-07",
+   "niche": "history",
+   "topic": "Mary, Queen of Scots born Dec 8 1542 Linlithgow, queen at six days old when James V died; first pledged to Prince Edward (Henry VIII), then 1548 to French dauphin Francis, sent to France aged 5; married Paris 1558, Queen of France 1559-60, Francis died 1560; returned Aug 1561 aged 18 (royal.uk, Britannica, History.com)"
+  },
+  {
+   "date": "2026-12-07",
+   "niche": "animals",
+   "topic": "Black-capped chickadees cache food in hundreds-thousands of spots each fall; hippocampus grows in fall, Nottebohm neuron replacement idea; Chettih & Aronov (Columbia) Cell 2024: 128-site arena, unique hippocampal 'barcode' per cache reactivated at retrieval; Alaska vs Colorado chickadees bigger hippocampus, ~2x caching (Smithsonian, NPR, Audubon, UAF)"
+  },
+  {
+   "date": "2026-12-08",
+   "niche": "space",
+   "topic": "Enceladus sprays its ocean into space: ~500 km wide (~Arizona), whitest surface in solar system, ~-201 C; Cassini found south-pole jets 2005 from 'tiger stripes', ~800 mph, feed Saturn's E ring; global ocean (gravity), ice 1-5 km thick at south pole; silica grains -> hydrothermal vents >90 C; phosphorus found 2023 (Nature), >=100x Earth's oceans; no life found (NASA, JPL)"
+  },
+  {
+   "date": "2026-12-08",
+   "niche": "tech",
+   "topic": "Ada Lovelace & first published computer program: born 10 Dec 1815 London, daughter of Lord Byron (never knew him), mother Annabella pushed math; met Babbage 1833 aged 17; translated Menabrea's Analytical Engine paper, notes A-G longer than article, published 1843 signed A.A.L.; Note G Bernoulli numbers; machines could handle music/letters; engine never built; Note G has a bug (two values swapped, operation 4); Ada language 1979 (National Geographic, Wikipedia Note G)"
+  },
+  {
+   "date": "2026-12-08",
+   "niche": "animals",
+   "topic": "Arctic fox walked Svalbard (Norway) to Ellesmere Island (Canada): satellite collar, left Spitsbergen 26 Mar 2018, Greenland after 21 days, 3,506 km in 76 days, avg 46 km/day, max 155 km/day; Norwegian Polar Institute (Fuglei, Tarroux), Polar Research 2019; collar stopped Feb 2019; fur best insulation of any mammal, winter coat 2x longer, hears lemmings under 4-5 in snow; Guinness record Bylot Island fox 4,599 km in 163 days 2009 (RCI, Wikipedia, Guinness)"
+  },
+  {
+   "date": "2026-12-09",
+   "niche": "history",
+   "topic": "Marconi first transatlantic radio signal Dec 12 1901 (125th anniv): Morse 'S' three dots, Poldhu Cornwall to Signal Hill Newfoundland ~3,500 km, kite antenna ~150 m wire, Kemp only witness, ionosphere, Nobel 1909"
+  },
+  {
+   "date": "2026-12-09",
+   "niche": "geography",
+   "topic": "Mauna Kea tallest mountain base-to-peak ~10,211 m (4,205 m above sea level, ~6,000 m below) vs Everest 8,848 m; 'White Mountain', snow, ice-age glacier, Lake Waiau, last erupted ~4,500 yrs ago, observatories"
+  },
+  {
+   "date": "2026-12-09",
+   "niche": "psychology",
+   "topic": "Decoy effect: Ariely Economist subscription ($59 web, $125 print, $125 print+web; 16/0/84 vs 68/32), Huber, Payne & Puto 1982, weaker in some real shopping"
+  },
+  {
+   "date": "2026-12-10",
+   "niche": "space",
+   "topic": "Apollo 17 last crewed Moon landing Dec 11 1972, Taurus-Littrow: Cernan & Schmitt (first geologist) on surface, Evans in orbit; ~75 h stay, ~22 mi rover, fender patched with maps/tape/clamps, orange soil = volcanic glass beads, ~250 lb samples (NASA)"
+  },
+  {
+   "date": "2026-12-10",
+   "niche": "animals",
+   "topic": "Sea cucumbers breathe through the anus (respiratory trees); also release gametes, sticky threads, expel/regrow guts; pearlfish enter tail first, mucus vs saponins, 15 pearlfish in one sea cucumber (Meyer-Rochow 1975, Banda Islands)"
+  },
+  {
+   "date": "2026-12-10",
+   "niche": "human body",
+   "topic": "Water-wrinkled fingers are nerve-controlled (sympathetic vasoconstriction); damaged-nerve fingers stay smooth (Lewis & Pickering 1936 'smooth as marble'); used as nerve test; Changizi tread hypothesis, Kareklas wet marbles vs 2014 Berlin no-advantage study"
+  },
+  "Betelgeuse first star (other than Sun) measured: Dec 13 1920, Michelson & Pease (with Anderson), ~6 m interferometer on Mt Wilson 100-inch Hooker; 0.047 arcsec; ~300x Sun, ~Mars orbit; modern 640-764 R_sun, ~548 ly, pulses ~400 days, 2019-20 Great Dimming (dust), supernova within ~100,000 yrs",
+  "Pistol/snapping shrimp: claw jet up to ~30 m/s makes cavitation bubble; collapse shock wave stuns prey; snap = bubble not claw (Versluis, Schmitz, von der Heydt, Lohse, Science 2000, 40,500 fps); shrimpoluminescence flash (Lohse, Schmitz, Versluis, Nature 2001); maybe as hot as Sun's surface; colonies interfere with navy sonar",
+  "Poinsettia red parts are bracts (leaves), true flowers small yellow-green buds (cyathia); need 14 h unbroken darkness nightly from ~Oct 1; native Mexico/Central America, shrub 10-15 ft; Aztec cuetlaxochitl for dye/medicine; Joel Poinsett first US ambassador to Mexico sent cuttings to SC 1820s; Dec 12 National Poinsettia Day (his death, 1851); Ohio State: 50-lb child >500 leaves",
+  {
+   "date": "2026-12-12",
+   "niche": "history",
+   "topic": "Abel Tasman first European to sight New Zealand: noon Dec 13 1642 off Punakaiki (Southern Alps/Paparoa); left Batavia Aug 14 1642, 110 men, Heemskerck & Zeehaen, VOC; Golden Bay Dec 18-19 first known European-Maori encounter, 4 Dutch died, 'Murderers Bay'; never landed; named Staten Landt, Blaeu renamed Nieuw Zeeland after Zeeland; Cook 1769"
+  },
+  {
+   "date": "2026-12-12",
+   "niche": "animals",
+   "topic": "Hagfish slime: ~100 glands, mucus+thread skeins swell ~10,000x in <0.5 s, Pacific hagfish ~24 L, 99.996% seawater; Zintzen et al. 2011 Sci Rep baited cameras, sharks choke, hagfish unhurt; loose skin vs teeth; ties knots to scrape slime; no jaws/backbone, keratin plates; ~300 Myr; threads studied as nylon alternative"
+  },
+  {
+   "date": "2026-12-12",
+   "niche": "psychology",
+   "topic": "Anchoring effect: Tversky & Kahneman 1974 wheel rigged to 10 or 65, % of UN countries in Africa ~25% vs ~45%; 8x7x..x1 median 2,250 vs 1x2x..x8 512, true 40,320; agents (Northcraft & Neale) and judges (Englich & Mussweiler) swayed; weaker with clearly random anchors"
+  },
+  {
+   "date": "2026-12-13",
+   "niche": "space",
+   "topic": "Mariner 2: first successful planetary flyby, Venus Dec 14 1962, ~21,600 mi; Mariner 1 destroyed Jul 22 1962 (missing overbar in software); launched Aug 27 1962, 110 days, solar array failed; Venus scorching hot + thick atmosphere, no appreciable magnetic field, confirmed solar wind; 8 1/3 bits/s; last signal Jan 3 1963, heliocentric orbit (NASA, Wikipedia)"
+  },
+  {
+   "date": "2026-12-13",
+   "niche": "animals",
+   "topic": "Electric eels: Volta's electric eel up to 860 volts (strongest known animal), not true eels but knifefish; 2019 de Santana et al. 107 specimens, 3 species (E. electricus, voltai, varii); ~8 ft; organs ~80% of body; shocks ~2 ms; breathe air ~every 10 min; Iriri River lake 100+ eels hunting in groups, herding tetras, 2-10 eels strike together (Smithsonian 2019, 2021)"
+  },
+  {
+   "date": "2026-12-13",
+   "niche": "psychology",
+   "topic": "Halo effect: Thorndike 1920 'A Constant Error in Psychological Ratings', officers rated soldiers (physique, intelligence, leadership, character), 'too high and too even'; Dion et al. 1972 attractive = kinder, better jobs; Landy & Sigall 1974 essay graded higher with attractive author, biggest for poor essay; Nisbett & Wilson 1977 warm vs cold lecturer, students unaware; horn effect (Simply Psychology, Wikipedia)"
+  },
+  {
+   "date": "2026-12-14",
+   "niche": "space",
+   "topic": "Venera 7: first soft landing and first data from another planet's surface, Venus Dec 15 1970; launched Aug 17 1970; parachute failed, hit at ~16.5 m/s (37 mph); signal thought lost, later review found ~23 min of weak surface data; probably on its side; 475 C, ~92 bar (~90x Earth), designed for 580 C/18 MPa; atmosphere ~97% CO2 (Wikipedia, Astronomy.com, Space.com)"
+  },
+  {
+   "date": "2026-12-14",
+   "niche": "history",
+   "topic": "Zamenhof & Esperanto: born Dec 15 1859 Bialystok (Poles, Russians, Germans, Yiddish-speaking Jews); ophthalmologist; Unua Libro July 26 1887 Warsaw, 16 rules, 917 roots, pen name Doktoro Esperanto 'one who hopes'; 10-million-promise pledge, ~1,000 by 1889; Zamenhof Day Dec 15; up to ~2 million speakers (disputed), ~1,000 native (Wikipedia, The Conversation)"
+  },
+  {
+   "date": "2026-12-14",
+   "niche": "animals",
+   "topic": "Clownfish all born male (protandrous): largest = female, second = breeding male, smaller non-breeding males; female dies -> breeding male becomes female, testes degenerate/ovaries form, next largest becomes breeder; weeks-months; mucus protects from anemone stings; 100-1,000 eggs, male fans eggs; Nemo's dad would become mom (UTMSI, The Tech, Florida Museum, BU)"
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "space/tech",
+   "topic": "Arthur C. Clarke (born Dec 16 1917 Minehead) & geostationary comsats: RAF radar; Feb 1945 letter + Oct 1945 Wireless World 'Extra-Terrestrial Relays', 3 relays 120 deg apart, 24 h orbit ~36,000 km; Oberth/Noordung earlier; Syncom 3 Aug 1964 first GEO, Early Bird Apr 1965 first commercial; Clarke Belt; co-wrote 2001 (todayifoundout, CBS, MIT)"
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "history",
+   "topic": "Boston Tea Party Dec 16 1773: 342 chests, East India Co. tea (Tea Act bailout), Dartmouth/Eleanor/Beaver at Griffin's Wharf; ~5,000 at Old South (~1/3 of Boston); ~6 pm, ~150 men, ~3 h; one broken lock replaced; soot/'Mohawk' disguise; ~$2M today; Coercive Acts 1774 closed harbor (NPS, History.com)"
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "human body",
+   "topic": "Brain ~2% body weight uses ~20% of resting energy and oxygen (Raichle PNAS 2002); ~20 W, ~400 kcal/day; ~2/3 energy on signaling (Sci Am); mental tasks add <5%; kids ~4-5 brain ~66% of resting metabolism, may slow body growth (Kuzawa PNAS 2014) (Smithsonian Human Origins, Sci Am, ScienceBlog)"
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "tech/aviation",
+   "topic": "Wright Flyer Dec 17 1903 Kitty Hawk: bicycle shop brothers; 12 hp engine; Dec 14 try stalled; 10:35 am, 27 mph wind, Orville 12 s ~120 ft; 5 witnesses, Daniels photo; 4 flights, Wilbur 852 ft in 59 s; gust flipped it, never flew again; Armstrong carried wood+fabric on Apollo 11; swatch on Ingenuity, first powered flight on Mars Apr 19 2021 (NPS, History.com, Space.com, NASA JPL, Astronomy.com)"
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "history",
+   "topic": "Beethoven's birthday unknown: baptized Bonn Dec 17 1770, probably born Dec 16; believed he was born 1772 (father may have made him younger as prodigy); hearing loss from ~25, nearly totally deaf, conversation books; Ninth Symphony premiere Vienna May 7 1824, turned around to see applause; Ode to Joy anthem of Europe (The Local, Classic FM, OUP)"
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "animals",
+   "topic": "Lyrebird chainsaw myth: Attenborough Life of Birds mimics of camera/car alarm/chainsaw, 2 of 3 captive (Healesville, Adelaide Zoo 'Chook' hand-raised, reportedly learned drills/saws during panda enclosure build); no known wild recording of machine mimicry; ~80% of song mimicry of birds; tail display on dirt mounds; learn from older males; Dalziell 2021 Current Biology fake mobbing flock during mating, songbirds approached playback (The Conversation, Science News, PBS)"
+  },
+  {
+   "date": "2026-12-17",
+   "niche": "space",
+   "topic": "Project SCORE: secret Atlas launch Dec 18 1958 (only 35 knew, crew thought missile test), whole Atlas in orbit = heaviest object then; 2 tape recorders ~4 min each, first jammed; Dec 19 13th orbit Eisenhower Christmas message = first human voice broadcast from space; ~12-day batteries, reentry Jan 21 1959"
+  },
+  {
+   "date": "2026-12-17",
+   "niche": "history",
+   "topic": "Piltdown Man hoax: unveiled Geological Society London Dec 18 1912 (Dawson, Smith Woodward), 'at least 500,000 yrs'; fluorine test 1949 (Oakley); 1953 filed molars + stained bones, orangutan jaw, recent human skull; ~41 years; 2016 study points to Dawson"
+  },
+  {
+   "date": "2026-12-17",
+   "niche": "animals",
+   "topic": "Snow leopards can't roar (throat), chuff/purr/mew/hiss/growl/yowl; 12 countries, 3,000-5,000 m, record 5,859 m (WWF); snowshoe paws; tail ~body length for balance, scarf, fat storage; wide nasal cavity; prey up to 3x weight (blue sheep); ghost of the mountains; few thousand left"
+  },
+  {
+   "date": "2026-12-18",
+   "niche": "space",
+   "topic": "Gaia astrometry telescope: launched Dec 19 2013 Soyuz-Fregat to L2 (~1.5M km); ~1 billion pixel camera, largest in space; ~2 billion objects (~1% of Milky Way stars); hair width from 1,000 km precision; Milky Way merger ~10 billion yrs ago; planned 5 yrs, observed to Jan 15 2025, switched off Mar 27 2025; ~1,500 team names + farewell messages in memory; 'We will never forget Gaia' (ESA)"
+  },
+  {
+   "date": "2026-12-18",
+   "niche": "history",
+   "topic": "A Christmas Carol published Dec 19 1843 (Chapman and Hall): written ~6 weeks Oct-Nov 1843, money troubles after US trip, night walks in London; Dickens paid costs to keep profits; Leech hand-colored etchings; 5 shillings; 6,000 copies sold out by Christmas Eve; costly bindings cut profits; never out of print; turkey/charity associations; public reading tours; 100+ screen versions (NEA, LOC, Smithsonian)"
+  },
+  {
+   "date": "2026-12-18",
+   "niche": "human body",
+   "topic": "Taller in the morning: spinal discs (tough ring, water-rich core) lose fluid under daytime load, ~17 mm loss morning to night (RSNA MRI), Ghana 90 adults avg 1.6 cm max 2.7 cm in 12 h; >half of loss in first hour (small study); refill lying down overnight; astronauts up to 3% taller in space (ScienceBlog)"
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "space",
+   "topic": "Apollo 8: launched Dec 21 1968 (Borman, Lovell, Anders), first crewed Saturn V, first humans to see Moon's far side; ~70 mi lunar orbit, 10 orbits ~20 h; LOS behind far side; Earthrise by Anders Dec 24 on Hasselblad color film; Genesis reading ~1 billion viewers (~1/4 world); splashdown Dec 27 Pacific ~1,000 mi off Hawaii, USS Yorktown; Apollo 11 seven months later (Space.com)"
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "history",
+   "topic": "First crossword: Arthur Wynne (born Liverpool 1871), New York World Sunday Fun section Dec 21 1913, diamond 'word-cross', no black squares, FUN pre-filled; typesetting error -> 'cross-word'; 1924 Simon & Schuster Cross Word Puzzle Book with pencil, 300,000+ copies, launched firm; NYT 'primitive sort of mental exercise'/'sinful waste', Times of London 'An Enslaved America'; NYT began 1942 after Pearl Harbor, Margaret Farrar (Smithsonian, PBS, Wikipedia)"
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "animals",
+   "topic": "Santa's reindeer probably female: both sexes grow antlers (reindeer = caribou), velvet; males up to 50 in, females 9-20 in; bulls shed after rut late Nov-Jan, pregnant cows keep until after spring calving (protect food); castrated steers keep until Feb-Mar (UAF's Greg Finstad) (Live Science, Snopes/UAF, Almanac)"
+  },
+  {
+   "date": "2026-12-20",
+   "niche": "space/science",
+   "topic": "Shortest day isn't earliest sunset: 2026 solstice Dec 21 (3:50 pm EST); earliest sunset ~Dec 7-8 at 40N (New York/Washington), latest sunrise early Jan; equation of time: oval orbit (perihelion early Jan, Earth faster) + tilt, solar day up to ~30 s longer than 24 h near solstice; equator earliest sunset early Nov (timeanddate, USNO, Scientific American, FOX 5)"
+  },
+  {
+   "date": "2026-12-20",
+   "niche": "history",
+   "topic": "First basketball game Dec 21 1891, International YMCA Training School Springfield MA: James Naismith (30, from Almonte Ontario), asked by Luther Gulick for indoor winter game; 13 rules on bulletin board, rule 3 no running with ball; 2 peach baskets ~10 ft, closed bottoms; soccer ball; 18 players 9 v 9; score 1-0, William R. Chase; metal hoops/nets/backboards 1906; Naismith gave medals at 1936 Berlin Olympics (Smithsonian, Wikipedia, History.com)"
+  },
+  {
+   "date": "2026-12-20",
+   "niche": "animals",
+   "topic": "Christmas Island red crabs: endemic, ~100-120 million (recent estimates); burrows in dry season; first wet-season rains trigger march to sea (2026 began Nov 14-15); crab bridges/underpasses/barriers, road closures; males first dig burrows; females ~2 weeks in burrows, up to 100,000 eggs; release before dawn on receding high tide in Moon's last quarter; eggs hatch on contact; most eaten (fish, manta rays, whale sharks); ~1 month later 5 mm babies march inland (Parks Australia, Euronews, Discover Wildlife, Nat Geo)"
+  },
+  {
+   "date": "2026-12-21",
+   "niche": "space",
+   "topic": "Ursid meteor shower: peaks ~22:00 UTC Dec 22 2026 (IMO via EarthSky), active Dec 17-26, ~5-10/hr, outbursts ~100/hr 1945 & 1986; radiant near Kochab in Ursa Minor (Little Dipper); parent comet 8P/Tuttle (~13.6 yr; Mechain Paris 1790, Tuttle 1858); bright gibbous Moon 2026; Northern Hemisphere (EarthSky, RMG)"
+  },
+  {
+   "date": "2026-12-21",
+   "niche": "history",
+   "topic": "First electric Christmas tree: Edward H. Johnson (Edison associate), Dec 22 1882, New York home; 80 hand-wired walnut-size red/white/blue bulbs, tree rotated ~6x/min on a box; papers ignored as publicity stunt, Detroit Post and Tribune (Croffut) 'hardly imagine anything prettier'; candle fires; GE 1903 24-light set $12 (~$325 today); electric lights replaced candles by 1940s (History.com, IEEE Spectrum, GWR, Wikipedia)"
+  },
+  {
+   "date": "2026-12-21",
+   "niche": "animals",
+   "topic": "Coelacanth 'living fossil': Dec 22 1938 East London, South Africa, trawler catch; Marjorie Courtenay-Latimer (museum curator), taxi, sketch to JLB Smith, named Latimeria chalumnae; ~1.5 m, metallic blue with white spots, fleshy lobe fins; youngest fossils ~66 Myr; only specimen 14 yrs until Comoros 1952; Indonesian species 1997-98 (L. menadoensis); 90-300 m deep, live birth, gestation >1 yr, may live ~100 yrs (NHM, SciAm, Linda Hall)"
+  },
+  {
+   "date": "2026-12-22",
+   "niche": "history",
+   "topic": "NORAD Tracks Santa origin: late 1955 Sears ad (Colorado Springs) number reached CONAD hotline; Col. Harry Shoup played Santa, airmen answered calls; sleigh drawn on tracking board, radio stations called; misprint vs misdial unclear; 'Santa Colonel'; today 1,000+ volunteers, ~380,000 calls (Smithsonian, NPR, Military Times)"
+  },
+  {
+   "date": "2026-12-22",
+   "niche": "tech",
+   "topic": "First transistor: working Dec 16 1947, demonstrated to Bell Labs officials Dec 23 1947 (Bardeen, Brattain); germanium, plastic wedge, gold foil sliced with razor; amplified up to 100x; Shockley 'magnificent Christmas present'; name chosen 1948 (iotatron option); NYT p.46; Nobel 1956; billions in modern chips (CHM, Linda Hall)"
+  },
+  {
+   "date": "2026-12-22",
+   "niche": "animals",
+   "topic": "Robins on Christmas cards: Victorian postmen in red uniforms nicknamed robins/redbreasts; European robins territorial year-round, sing in winter to warn rivals, perch contests, fights; up to 10% adult deaths from clashes in some populations; sing at night near street lights; follow gardeners for worms; juveniles lack red breast (SWT, Discover Wildlife, RSPB, BTO)"
+  },
+  {
+   "date": "2026-12-23",
+   "niche": "history",
+   "topic": "Silent Night first performed Christmas Eve 1818, St Nicholas church Oberndorf, Austria: Joseph Mohr poem 1816 (Mariapfarr), Franz Xaver Gruber melody for two voices + guitar; broken-organ story possibly legend; Mohr tenor+guitar, Gruber bass, congregation chorus; Karl Mauracher took it to Tyrol; folk-singing families (Rainers) toured, US 1839; church destroyed by floods, Silent Night Chapel; ~300 languages; Austrian intangible cultural heritage 2011 (Smithsonian, Wikipedia)"
+  },
+  {
+   "date": "2026-12-23",
+   "niche": "nature",
+   "topic": "Mistletoe: name probably Anglo-Saxon 'dung' + 'twig' (birds spread seeds in droppings); hemiparasite, haustorium taps host water/minerals, still photosynthesizes; viscin sticky seeds; Australian mistletoebird excretes seeds within minutes and wiggles to attach; dwarf mistletoe explosive seeds up to ~50 ft, up to 60 mph (USGS); 1,000+ species, every continent but Antarctica; can stunt/kill hosts but feeds/shelters wildlife; toxins (Smithsonian, UW, USGS, PopSci)"
+  },
+  {
+   "date": "2026-12-23",
+   "niche": "science",
+   "topic": "Isaac Newton born Christmas Day Dec 25 1642 (Julian) = Jan 4 1643 (Gregorian), Woolsthorpe; ~3 months premature, could fit in a quart mug, not expected to survive; father died Oct 1642; mother remarried 1646, left with grandmother; left school ~1658 to run farm, badly; plague closed Cambridge 1665, home to Woolsthorpe: calculus foundations, white light = colors; later said falling apple turned him to gravity, Moon held by same force (IFLScience, Newton Project)"
+  },
+  {
+   "date": "2026-12-24",
+   "niche": "space",
+   "topic": "Halley's Comet recovered Christmas night Dec 25 1758 by Johann Georg Palitzsch (self-taught German farmer-astronomer near Dresden); Halley 1705 linked comets of 1531, 1607, 1682, ~75-yr orbit, Newton's gravity, predicted 1758; died 1742; Clairaut/Lalande/Lepaute predicted perihelion mid-April 1759 +-1 month, came mid-March; first comet shown periodic; next return 2061 (Linda Hall, IFLScience, History Today)"
+  },
+  {
+   "date": "2026-12-24",
+   "niche": "animals",
+   "topic": "Northern glass frog (Hyalinobatrachium fleischmanni) hides nearly 90% of red blood cells in its mirror-coated liver while sleeping under leaves by day and turns transparent; Central/South America; half-dollar size; Taboada, Delia et al. Science Dec 2022 (Duke, photoacoustic imaging); avoiding clots unexplained, could inspire anticoagulants (Duke, NPR, EurekAlert, PBS)"
+  },
+  {
+   "date": "2026-12-24",
+   "niche": "psychology",
+   "topic": "Sloppy gift wrap liked more: Rixom, Mas & Rixom, Journal of Consumer Psychology 2019 (UNR, Vanderbilt); Miami Heat fans with Heat/Magic mug liked sloppily wrapped more; neat wrap raises expectations; from acquaintance neat wrap better, from friend sloppy (UNR Nevada Today)"
+  },
+  {
+   "date": "2026-12-25",
+   "niche": "science",
+   "topic": "Kepler (born Dec 27 1571) wrote On the Six-Cornered Snowflake (1611, Prague, 24 pages) as New Year's gift for court counsellor Wacker; nix/nichts 'nothing' pun; beehives, frozen globules; sphere-packing Kepler conjecture proved by Hales 1998 (pub. 2005)"
+  },
+  {
+   "date": "2026-12-25",
+   "niche": "history",
+   "topic": "First Lumiere paid film show Dec 28 1895, Salon Indien, Grand Cafe Paris: ~30 people; 10 films <1 min (factory workers first, L'Arroseur arrose); hand-cranked Cinematographe camera+projector; train panic legend (train film not in first show); Louis: 'invention without a future'"
+  },
+  {
+   "date": "2026-12-25",
+   "niche": "animals",
+   "topic": "Kiwi egg up to ~20% of female's weight (~6x expected for bird size), ~65% yolk; female eats ~3x then fasts 2-3 days; brown kiwi male incubates 70-80 days; no egg tooth; yolk sac so chicks not fed; nostrils at beak tip"
+  }
+ ]
 }
