@@ -1,0 +1,82 @@
+{
+  "slug": "01-galileo-saw-neptune",
+  "category": "SPACE FACT",
+  "theme": "#3b6fd8",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Galileo saw the planet Neptune two hundred thirty four years before it was discovered.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "It happened on December twenty eighth, sixteen twelve.",
+      "emoji": "📅"
+    },
+    {
+      "text": "Galileo was sketching Jupiter and its four big moons through his small telescope.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "Next to Jupiter, he drew a faint little dot and called it a star.",
+      "emoji": "✏️"
+    },
+    {
+      "text": "That dot was actually Neptune.",
+      "emoji": "🔵"
+    },
+    {
+      "text": "Neptune was passing very close to Jupiter in the sky that winter.",
+      "emoji": "🍀"
+    },
+    {
+      "text": "His telescope magnified only about thirty times, so Neptune looked just like a star.",
+      "emoji": "✨"
+    },
+    {
+      "text": "And Neptune moves so slowly against the stars that it was easy to miss.",
+      "emoji": "🐢"
+    },
+    {
+      "text": "On January twenty eighth, sixteen thirteen, he drew it again.",
+      "emoji": "📓"
+    },
+    {
+      "text": "His notes even say the star seemed to have moved.",
+      "emoji": "👀"
+    },
+    {
+      "text": "But he never announced a new planet.",
+      "emoji": "🤐"
+    },
+    {
+      "text": "In nineteen eighty, astronomers Charles Kowal and Stillman Drake matched his sketches to Neptune's real position.",
+      "emoji": "🧮"
+    },
+    {
+      "text": "Neptune was officially found in eighteen forty six, using math instead of luck.",
+      "emoji": "📐"
+    },
+    {
+      "text": "Urbain Le Verrier calculated where it should be, and Johann Galle spotted it in Berlin on the very first night.",
+      "emoji": "🌌"
+    },
+    {
+      "text": "Do you think Galileo deserves the credit?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Galileo saw Neptune and called it a star 🔭",
+  "caption": "On December 28, 1612, Galileo drew a faint 'star' next to Jupiter. It was Neptune, 234 years before it was officially discovered!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#neptune",
+    "#galileo",
+    "#astronomy",
+    "#shorts"
+  ]
+}

@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-26: no new format signal; no change to shorts
+**Found**
+- Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit). OpusClip's caption guide (updated Dec 23, 2026) repeats: bold sans-serif (Montserrat named), 5-7 words per line, max 2 lines, high contrast, keep text out of the top 20% and bottom 25%. Our current captions already follow this. ([OpusClip captions](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels))
+- Fact pages read today: [Kowal & Drake, Nature 1980: Galileo's observations of Neptune](https://www.nature.com/articles/287311a0.pdf), [Space.com: who really discovered Neptune?](https://www.space.com/26972-neptune-planet-discovery-skywatching.html), [Space.com: Galileo theory](https://www.space.com/6941-theory-galileo-discovered-neptune.html), [Linda Hall: Johann Galle](https://www.lindahall.org/about/news/scientist-of-the-day/johann-galle-2), [Live Science: Feynman's 1959 lecture](https://www.livescience.com/physics-mathematics/particle-physics/science-history-richard-feynman-gives-a-fun-little-lecture-and-dreams-up-an-entirely-new-field-of-physics-dec-29-1959), [Wikipedia: Tom Newman](https://en.wikipedia.org/wiki/Tom_Newman_(scientist)), [Dai, Milkman & Riis 2014 (PDF)](https://anderson-review.ucla.edu/wp-content/uploads/2021/03/Dai-Milkman-Riis_FreshStartEffect_2014_Mgmt_Sci.pdf), [Wharton Knowledge: fresh start](https://knowledge.wharton.upenn.edu/article/need-fresh-start-heres-begin/)
+
+**Applied today**
+- Same proven split-screen style, Dr. Swordfish presenting; posting-day (Dec 27) angles: Galileo's Neptune sighting (Dec 28 1612), Feynman's "Plenty of Room" talk (Dec 29 1959), fresh start effect before New Year. Bottoms: parkour / runner / marbles; voices am_michael / af_heart / bm_george; video 2 uses poppins.
+
 ## 2026-12-25: no new format signal; no change to shorts
 **Found**
 - Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
