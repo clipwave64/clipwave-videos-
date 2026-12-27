@@ -1,0 +1,86 @@
+{
+  "slug": "03-quadrantids-lost-constellation",
+  "category": "SPACE FACT",
+  "theme": "#5b4bd6",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "This meteor shower is named after a constellation that no longer exists.",
+      "emoji": "🌠"
+    },
+    {
+      "text": "It's called the Quadrantid meteor shower.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "In seventeen ninety five, astronomer Jerome Lalande created a constellation called Quadrans Muralis.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "The name means mural quadrant, an old instrument for measuring star positions.",
+      "emoji": "📐"
+    },
+    {
+      "text": "But in nineteen twenty two, astronomers made an official list of eighty eight constellations.",
+      "emoji": "📜"
+    },
+    {
+      "text": "Quadrans Muralis didn't make the list, so it was dropped.",
+      "emoji": "❌"
+    },
+    {
+      "text": "Its meteors seem to fly out of the sky near the Big Dipper.",
+      "emoji": "🌌"
+    },
+    {
+      "text": "It mostly comes from an object called twenty oh three E H one.",
+      "emoji": "🪨"
+    },
+    {
+      "text": "Scientists think it might be a dead comet.",
+      "emoji": "💀"
+    },
+    {
+      "text": "The peak is super short, only about four to six hours.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "In twenty twenty seven, it's predicted for the early hours of January fourth, universal time.",
+      "emoji": "📅"
+    },
+    {
+      "text": "That's the evening of January third in North America.",
+      "emoji": "🌎"
+    },
+    {
+      "text": "Under a dark sky, it can briefly reach more than a hundred meteors an hour.",
+      "emoji": "✨"
+    },
+    {
+      "text": "And the Moon will be just a thin crescent.",
+      "emoji": "🌙"
+    },
+    {
+      "text": "It's best seen from the Northern Hemisphere, after midnight.",
+      "emoji": "🧭"
+    },
+    {
+      "text": "Will you go outside to look?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "This meteor shower is named after a lost constellation 🌠",
+  "caption": "The Quadrantid meteor shower is named after Quadrans Muralis, a constellation dropped in 1922. In 2027 it peaks around 03:30 UTC on January 4, with up to 100+ meteors an hour under dark skies!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#meteorshower",
+    "#quadrantids",
+    "#astronomy",
+    "#shorts"
+  ]
+}
