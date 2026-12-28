@@ -1,0 +1,275 @@
+{
+  "slug": "titan-hazy-moon",
+  "title": "Titan: The Moon With Rain, Rivers and Seas | Space Documentary",
+  "voice": "am_adam",
+  "speed": 0.94,
+  "chapters": [
+    {
+      "name": "Intro",
+      "scenes": [
+        {
+          "visual": "titan_globe",
+          "lines": [
+            "Far out in the cold, around the ringed planet Saturn, there is a world where it rains.",
+            "Clouds drift through a thick orange sky, rivers carve valleys, and the rain fills lakes and seas.",
+            "But the rain is not water, and the cold there would freeze you in an instant.",
+            "It is the only place in our solar system, other than Earth, where we know liquid rains down from clouds, flows across the ground and collects in seas.",
+            "And it is not even a planet. It is a moon.",
+            "This is Titan, the largest moon of Saturn, and one of the strangest worlds we have ever explored."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A Moon Bigger Than a Planet",
+      "scenes": [
+        {
+          "visual": "titan_discovery",
+          "callout": "Discovered March 25, 1655",
+          "lines": [
+            "On the twenty fifth of March, sixteen fifty five, the Dutch astronomer Christiaan Huygens pointed his telescope at Saturn.",
+            "Next to the planet, he spotted a small point of light that moved along with it, night after night.",
+            "He had found Saturn's first known moon. He simply called it Luna Saturni, the moon of Saturn.",
+            "The name Titan came much later, from the astronomer John Herschel, after the giants of Greek mythology."
+          ]
+        },
+        {
+          "visual": "titan_haze",
+          "lines": [
+            "And the name fits, because Titan is huge.",
+            "It is about five thousand one hundred and fifty kilometers wide, which makes it bigger than the planet Mercury.",
+            "In the whole solar system, only one moon is larger: Jupiter's moon Ganymede, and only by about two percent."
+          ]
+        },
+        {
+          "visual": "titan_scale",
+          "callout": "Nearly 50% wider than our Moon",
+          "lines": [
+            "Titan is nearly fifty percent wider than our own Moon.",
+            "It circles Saturn about one point two million kilometers away, and one trip around the planet takes fifteen days and twenty two hours.",
+            "Like our Moon, it is tidally locked, so it always shows the same face to its planet."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A Sky You Can't See Through",
+      "scenes": [
+        {
+          "visual": "titan_atmosphere",
+          "callout": "About 95% nitrogen, 5% methane",
+          "lines": [
+            "Most moons are airless balls of rock and ice. Titan is the only moon in our solar system with a thick atmosphere.",
+            "In nineteen forty four, the astronomer Gerard Kuiper studied Titan's light with a telescope at McDonald Observatory in Texas, and found the signature of methane gas.",
+            "He also noted its orange color, a clue that something unusual was going on in its sky.",
+            "Today we know the air is about ninety five percent nitrogen, the same main gas as in the air you are breathing right now, plus about five percent methane.",
+            "The atmosphere reaches about six hundred kilometers up into space, roughly ten times higher than Earth's.",
+            "And the pressure at the surface is about sixty percent higher than at sea level on Earth."
+          ]
+        },
+        {
+          "visual": "titan_voyager",
+          "lines": [
+            "When the Voyager spacecraft flew past in the early nineteen eighties, scientists hoped to finally see the surface.",
+            "Instead, their cameras saw only a thick orange smog, hiding everything below.",
+            "Scientists think this smog forms high in the sky, where sunlight breaks methane apart, and the pieces join into larger, carbon-rich molecules.",
+            "For another quarter of a century, what lay under the haze remained a mystery."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cold, Dim and Orange",
+      "scenes": [
+        {
+          "visual": "titan_surface",
+          "callout": "Surface: about -179 °C (-290 °F)",
+          "lines": [
+            "Titan orbits with Saturn about one point four billion kilometers from the Sun.",
+            "Sunlight takes about eighty minutes to get there, and it is about one hundred times fainter than on Earth.",
+            "Only a small part of that faint light makes it down through the haze, so the ground lies in a dim orange twilight.",
+            "The surface temperature is about minus one hundred seventy nine degrees Celsius, or minus two hundred ninety degrees Fahrenheit.",
+            "At that temperature, water ice is as hard as rock. On Titan, ice plays the role that stone plays on Earth.",
+            "And methane, which is a gas on Earth, can exist as a liquid."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Methane Rain",
+      "scenes": [
+        {
+          "visual": "titan_cycle",
+          "lines": [
+            "That is the secret of Titan's weather.",
+            "Methane evaporates, forms clouds, and falls back down as rain, just like water does on Earth.",
+            "The rain runs into rivers, the rivers carve valleys, and the liquid gathers in lakes and seas.",
+            "Then it evaporates again, and the whole cycle starts over."
+          ]
+        },
+        {
+          "visual": "titan_lakes",
+          "callout": "Raindrops fall about 5x slower than on Earth",
+          "lines": [
+            "But rain on Titan would look very different.",
+            "Because of the low gravity and thick air, raindrops are thought to fall about five times slower than on Earth, drifting down almost like snowflakes.",
+            "And the drops can grow bigger than the largest raindrops on Earth.",
+            "Titan's seasons are long too. Each one lasts more than seven Earth years, because Titan takes twenty nine years to go around the Sun along with Saturn."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seas of Methane",
+      "scenes": [
+        {
+          "visual": "titan_seas",
+          "lines": [
+            "The Cassini spacecraft, which orbited Saturn for thirteen years, made more than one hundred close flybys of Titan.",
+            "Its radar could see straight through the haze, and near the north pole it found something astonishing: dark, smooth seas.",
+            "They are filled with liquid methane and ethane, and they are mostly found near Titan's poles."
+          ]
+        },
+        {
+          "visual": "titan_lakes",
+          "callout": "Ligeia Mare: up to about 160 m deep",
+          "lines": [
+            "One of them, called Ligeia Mare, is about as big as Lake Huron and Lake Michigan put together.",
+            "In twenty sixteen, scientists announced that Cassini's radar had bounced off its seafloor, at up to about one hundred sixty meters deep.",
+            "It was the first time anyone had measured the bottom of a sea on another world.",
+            "And it surprised them. They expected mostly ethane, but the sea turned out to be mostly pure methane.",
+            "If you tried to swim in it, you would sink, because liquid methane is only about half as dense as water."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dunes of Dark Grains",
+      "scenes": [
+        {
+          "visual": "titan_dunes",
+          "callout": "Dunes about 100 m high",
+          "lines": [
+            "Closer to the equator, Titan looks completely different.",
+            "Vast dark dunes stretch across huge areas, a bit like the deserts of Earth.",
+            "But these dunes are not made of sand. They are made of grains of carbon-rich material that might look something like coffee grounds.",
+            "A typical dune is about one to two kilometers wide, around one hundred meters high, and hundreds of kilometers long."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Landing on Titan",
+      "scenes": [
+        {
+          "visual": "huygens_landing",
+          "callout": "January 14, 2005",
+          "lines": [
+            "To see Titan up close, Cassini carried a passenger: a European probe named Huygens, after the man who discovered Titan.",
+            "The probe was about two point seven meters wide, and weighed around three hundred eighteen kilograms.",
+            "After a seven year journey, Cassini released it on Christmas Day, twenty oh four.",
+            "Three weeks later, on the fourteenth of January, twenty oh five, Huygens plunged into Titan's atmosphere.",
+            "It drifted down under its parachutes for two hours and twenty eight minutes, pushed by winds of more than four hundred kilometers an hour high above the ground.",
+            "Below about forty kilometers, its camera finally saw the surface clearly, with channels that looked like they were carved by flowing liquid."
+          ]
+        },
+        {
+          "visual": "titan_surface",
+          "callout": "Most distant landing ever",
+          "lines": [
+            "Then it touched down, in a dark area that looked like a dried out riverbed or lakebed.",
+            "The ground had the consistency of loose, wet sand, and it was scattered with rounded pebbles made of water ice, a few centimeters across.",
+            "Huygens measured the temperature, about minus one hundred seventy nine degrees, and kept sending data for more than an hour, until Cassini moved out of range.",
+            "Even after that, giant radio telescopes on Earth kept picking up its faint signal for about two more hours.",
+            "It also discovered that the orange haze reaches all the way down to the ground, and it detected a gas called argon forty, a hint that Titan's interior may still be active today.",
+            "It is still the most distant landing ever made, and the only landing in the outer solar system."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "A World Where You Could Fly",
+      "scenes": [
+        {
+          "visual": "titan_flying",
+          "lines": [
+            "Here is one of the most amazing things about Titan.",
+            "Its gravity is only about one seventh of Earth's, and its air is thicker than ours.",
+            "That combination makes it the easiest place in the solar system to fly.",
+            "Scientists have suggested that a person in a warm spacesuit could strap on a pair of wings, take a running start, and lift off by flapping.",
+            "You would still need that suit, though, to survive the cold, and an oxygen supply, because there is no oxygen to breathe."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Hidden Ocean",
+      "scenes": [
+        {
+          "visual": "titan_interior",
+          "callout": "Ocean about 55 to 80 km below the surface",
+          "lines": [
+            "Titan may be hiding something even bigger than its seas.",
+            "Measurements of its gravity by Cassini, and radio signals from Huygens, suggest that deep under the icy crust there is an ocean of liquid water.",
+            "It probably lies about fifty five to eighty kilometers below the surface, and is likely mixed with salts and ammonia.",
+            "There may be more going on inside too. Sunlight slowly destroys the methane in Titan's air, so something must keep refilling it.",
+            "Some scientists suspect cryovolcanoes, volcanoes that erupt chilled water instead of molten rock, but nobody knows for sure yet."
+          ]
+        },
+        {
+          "visual": "titan_globe",
+          "lines": [
+            "So could anything live on Titan?",
+            "So far, there is no evidence of life there at all.",
+            "But scientists say the hidden water ocean, and maybe even the methane seas, could possibly be habitable.",
+            "If life does exist on Titan, it would probably be very different from anything on Earth."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dragonfly",
+      "scenes": [
+        {
+          "visual": "dragonfly",
+          "callout": "Launch: no earlier than 2028",
+          "lines": [
+            "To find out more, NASA is building a mission called Dragonfly.",
+            "It is a nuclear powered rotorcraft, about the size of a car, that will fly through Titan's thick air like a giant drone.",
+            "It is planned to launch no earlier than twenty twenty eight, and after a journey of about six years, arrive at Titan in twenty thirty four.",
+            "Then, for about three years, it will hop from place to place, studying the carbon-rich chemistry on the ground.",
+            "It is being built at the Johns Hopkins Applied Physics Laboratory in Maryland, and it should make about one flight every Titan day, which lasts around sixteen Earth days.",
+            "Scientists hope it will help explain how the chemistry that led to life on Earth might have started."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Outro",
+      "scenes": [
+        {
+          "visual": "titan_globe",
+          "lines": [
+            "A moon bigger than a planet, with a sky of orange smog, rain that falls like snowflakes, seas of methane and dunes of carbon.",
+            "A frozen world that, in some ways, looks more like Earth than any other place we know.",
+            "In a little over a decade, a flying robot may be exploring its surface.",
+            "What would you most want Dragonfly to discover on Titan? Tell us in the comments, and subscribe so you don't miss our next journey through space."
+          ]
+        }
+      ]
+    }
+  ],
+  "description": "Titan, Saturn's largest moon, is the only place in our solar system besides Earth known to have liquid raining from clouds, flowing in rivers and filling lakes and seas. In this documentary we explore how Christiaan Huygens discovered Titan on 25 March 1655, why it is bigger than the planet Mercury, its thick nitrogen and methane atmosphere and the orange smog that hid its surface from the Voyager spacecraft, the cold dim surface at about -179 °C, methane rain and Titan's long seasons, the methane seas Cassini found near the poles (including Ligeia Mare, up to about 160 m deep), the giant dunes of carbon-rich grains, the Huygens probe's landing on 14 January 2005, why a person could fly on Titan with wings, the hidden water ocean under the ice, the question of life, and NASA's Dragonfly rotorcraft, planned to arrive in 2034.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Science, Titan: Facts; NASA Science, Cassini at Titan; ESA, Highlights of ESA's Huygens mission; ESA, Celebrating the fifth anniversary of Huygens' Titan touchdown; NASA Science, Huygens Probe; NASA JPL, Cassini Explores a Methane Sea on Titan (2016); The Planetary Society, What would it be like to stand on the surface of Titan?; EBSCO Research Starters, Kuiper Discovers Titan Has an Atmosphere; NASA Science, NASA's Dragonfly Completes First Simulated Flight (2026); Space.com, NASA greenlights 2028 launch for Dragonfly mission to Titan.",
+  "tags": [
+    "titan",
+    "saturn",
+    "saturn moon",
+    "huygens",
+    "cassini",
+    "dragonfly",
+    "methane lakes",
+    "solar system",
+    "astronomy",
+    "space documentary"
+  ]
+}

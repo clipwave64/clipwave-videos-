@@ -32,3 +32,5 @@ Moon video: `scripts/moon-earths-companion.json`, scenes in `engine/scenes_moon.
 Sun video: `scripts/sun-our-star.json`, scenes in `engine/scenes_sun.py` (visuals `sun_*`, `parker_flyby`; `sun_tex()` draws the granulated photosphere with optional sunspots, `draw_sun()` the glowing boiling Sun, its own frame-clipped `glow()` keeps huge radii from running out of memory), thumbnail `engine/thumbnail_sun.py`.
 
 Earth video: `scripts/earth-our-living-planet.json`, scenes in `engine/scenes_earth.py` (visuals `earth_*`; `earth_tex()` draws the procedural day/clear/ice/dry Earth maps, `earth_impact` reuses the Moon video's giant-impact scene, the aurora scene reuses `sun_aurora`), thumbnail `engine/thumbnail_earth.py`.
+
+Titan video: `scripts/titan-hazy-moon.json`, scenes in `engine/scenes_titan.py` (visuals `titan_globe`, `titan_discovery`, `titan_scale`, `titan_atmosphere`, `titan_voyager`, `titan_surface`, `titan_cycle`, `titan_seas`, `titan_dunes`, `titan_flying`, `titan_interior`; `titan_tex()` draws the haze or the surface under it; other `titan_*` names, `huygens_landing` and `dragonfly` still come from the Saturn file), thumbnail `engine/thumbnail_titan.py`.
