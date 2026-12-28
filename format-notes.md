@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-28: no new format signal; no change to shorts
+**Found**
+- Late-December 2026 search for faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, last updated Dec 23; YouMind; revid.ai; virvid; OpusClip niches; FluxNote; Pippit; Miraflow). Mean CEO still says: surprising claim in the first second, hook > context > proof > takeaway, readable sound-off captions, cut dead air. No new caption, layout or emoji guidance. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
+- Fact pages read today: [Lemelson-MIT: Charles Goodyear](https://lemelson.mit.edu/resources/charles-goodyear), [Wikipedia: Charles Goodyear](https://en.wikipedia.org/wiki/Charles_Goodyear), [Science News: new tiger cat species](https://www.sciencenews.org/article/new-living-tiger-cat-species-100-years), [Smithsonian: tilcayo](https://www.smithsonianmag.com/smart-news/meet-the-adorable-and-tiny-tilcayo-the-first-brand-new-cat-species-identified-in-more-than-a-century-180989528/), [CS Monitor 1987: Romanenko record](https://csmonitor.com/1987/1230/ospa.html), [AmericaSpace: ultra-marathon missions](https://www.americaspace.com/2015/01/09/so-year-and-yet-so-far-humanitys-previous-ultra-marathon-space-missions-part-2/), [Wikipedia: Yuri Romanenko](https://en.wikipedia.org/wiki/Yuri_Romanenko)
+
+**Applied today**
+- Kept the working style: split layout, Dr. Swordfish, one different bottom animation per video (parkour, marbles, runner), montserrat/poppins captions, ~180-200 words for a ~65 s video, direct first-second hook, question at the end.
+
 ## 2026-12-27: no new format signal; no change to shorts
 **Found**
 - Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (YouMind, Mean CEO December 2026 updated Dec 23, revid.ai, virvid, OpusClip niches, FluxNote, Pippit, Miraflow). Mean CEO repeats: surprising claim in the first second, hook > context > proof > takeaway, readable sound-off captions, 50-60 s for explainers. Nothing new on layout or caption styling. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))

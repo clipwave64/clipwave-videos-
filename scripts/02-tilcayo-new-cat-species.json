@@ -1,0 +1,30 @@
+{
+  "slug": "02-tilcayo-new-cat-species",
+  "category": "ANIMAL FACT",
+  "theme": "#4f9a3c",
+  "voice": "af_heart",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {"text": "This year, scientists named the first new living cat species in more than a hundred years.", "emoji": "🐱"},
+    {"text": "It's called the tilcayo, and it lives in the cloud forests of Bolivia, in the Andes.", "emoji": "🌳"},
+    {"text": "It's a tiny wild tiger cat, weighing only about two kilos.", "emoji": "⚖️"},
+    {"text": "That's about as heavy as a two month old house kitten.", "emoji": "🐈"},
+    {"text": "And it was found in the strangest way.", "emoji": "🤔"},
+    {"text": "Around twenty sixteen, a man found a tiny cat near a road close to La Paz, and took it home as a pet.", "emoji": "🏠"},
+    {"text": "After about a year, he realized it was wild, and brought it to a wildlife sanctuary.", "emoji": "🏞️"},
+    {"text": "There, biologist Paola Nogales noticed this cat, named Tigrino, didn't match the species expected there.", "emoji": "🔍"},
+    {"text": "Scientists then compared the DNA of thirty eight cats from its genus.", "emoji": "🧬"},
+    {"text": "They expected up to four tiger cat species, but found five.", "emoji": "5️⃣"},
+    {"text": "Their study suggests the tilcayo split off around one point four million years ago.", "emoji": "⏳"},
+    {"text": "The last new cat species before it was the Uruguayan pampas cat, named in nineteen twenty three.", "emoji": "📅"},
+    {"text": "Nobody knows yet how many tilcayos live in the wild.", "emoji": "❓"},
+    {"text": "Camera footage hints that they are active at night.", "emoji": "🌙"},
+    {"text": "What other animals do you think are still hiding out there?", "emoji": "💬"}
+  ],
+  "title": "The first new cat species in 100 years was someone's pet 🐱",
+  "caption": "Meet the tilcayo, a tiny tiger cat from Bolivia's cloud forests, the first new living cat species described in over 100 years. One of the two known specimens, Tigrino, lived as a house pet before scientists realized what he was!",
+  "hashtags": ["#animals", "#animalfacts", "#wildcat", "#newspecies", "#didyouknow", "#shorts"]
+}
