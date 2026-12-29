@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-29: no new format signal; no change to shorts
+**Found**
+- Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit, Miraflow). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
+- Fact pages read today: [Smithsonian: first Times Square ball drop](https://www.smithsonianmag.com/smart-news/the-first-ever-times-square-ball-drop-was-held-atop-the-new-york-times-headquarters-on-this-day-in-1907-starting-a-cherished-tradition-180985753/), [Times Square Alliance: NYE ball history](https://www.timessquarenyc.org/nye/nye-history-times-square-ball), [EarthSky: Jan 1 1801 discovery of Ceres](https://earthsky.org/space/jan-1-1801-discovery-of-ceres/), [MacTutor: the missing planet](https://mathshistory.st-andrews.ac.uk/HistTopics/Missing_Planet/), [NASA: Ceres](https://science.nasa.gov/ceres), [HyperPhysics: Ceres](https://hyperphysics.gsu.edu/hbase/Solar/ceres.html), [Wikipedia: end-of-history illusion](https://en.wikipedia.org/wiki/End-of-history_illusion), [BPS Research Digest: is the end of history illusion an illusion?](https://www.bps.org.uk/research-digest/end-history-illusion-illusion)
+
+**Applied today**
+- Same proven split-screen style, Dr. Swordfish presenting; posting-day (Dec 30) angles: New Year's Eve ball drop (first in 1907), Ceres found Jan 1 1801 (225 years this New Year's Day), end of history illusion before resolutions. Bottoms: runner / parkour / marbles; voices am_adam / af_bella / bm_george; video 2 uses poppins.
+
 ## 2026-12-28: no new format signal; no change to shorts
 **Found**
 - Late-December 2026 search for faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, last updated Dec 23; YouMind; revid.ai; virvid; OpusClip niches; FluxNote; Pippit; Miraflow). Mean CEO still says: surprising claim in the first second, hook > context > proof > takeaway, readable sound-off captions, cut dead air. No new caption, layout or emoji guidance. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))

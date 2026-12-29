@@ -1,0 +1,82 @@
+{
+  "slug": "02-ceres-lost-and-found",
+  "category": "SPACE FACT",
+  "theme": "#7b5cc4",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "On New Year's Day eighteen oh one, an astronomer found a new world, then lost it.",
+      "emoji": "🔭"
+    },
+    {
+      "text": "Giuseppe Piazzi was mapping stars from an observatory in Palermo, Sicily.",
+      "emoji": "🇮🇹"
+    },
+    {
+      "text": "He spotted a dim star that wasn't on his chart.",
+      "emoji": "✨"
+    },
+    {
+      "text": "The next night, it had moved.",
+      "emoji": "➡️"
+    },
+    {
+      "text": "He tracked it for six weeks, until it vanished in the Sun's glare.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "Astronomers had only a tiny piece of its path, not enough to find it again.",
+      "emoji": "🧩"
+    },
+    {
+      "text": "Then a twenty four year old mathematician named Carl Friedrich Gauss invented new math to predict its orbit.",
+      "emoji": "🧮"
+    },
+    {
+      "text": "Nearly a year later, astronomers found it almost exactly where Gauss said it would be.",
+      "emoji": "🎯"
+    },
+    {
+      "text": "Piazzi named it Ceres, after the Roman goddess of the harvest.",
+      "emoji": "🌾"
+    },
+    {
+      "text": "For about half a century, Ceres was counted as a planet.",
+      "emoji": "🪐"
+    },
+    {
+      "text": "Then similar rocks turned up nearby, so it became the first asteroid.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "In two thousand six, it was promoted again, this time to dwarf planet.",
+      "emoji": "⬆️"
+    },
+    {
+      "text": "Ceres is about nine hundred forty kilometers wide, and holds around a third of the asteroid belt's mass.",
+      "emoji": "⚖️"
+    },
+    {
+      "text": "NASA's Dawn spacecraft orbited it and found bright, salty spots and signs of water.",
+      "emoji": "💧"
+    },
+    {
+      "text": "Do you think Ceres deserves to be called a planet?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A new world was found in 1801, then lost for a year 🔭",
+  "caption": "Giuseppe Piazzi discovered Ceres on January 1, 1801, then lost it in the Sun's glare. A 24-year-old Gauss invented new math to predict where it would reappear, and he was right!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#astronomy",
+    "#ceres",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
