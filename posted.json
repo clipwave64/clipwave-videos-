@@ -2495,6 +2495,39 @@
    ],
    "metricool_id": 491500689,
    "status": "scheduled"
+  },
+  {
+   "post_date": "2026-12-31T10:00",
+   "slug": "01-samoa-skipped-a-day",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "metricool_id": 493552222,
+   "status": "scheduled"
+  },
+  {
+   "post_date": "2026-12-31T12:00",
+   "slug": "02-ellis-island-annie-moore",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "metricool_id": 493552284,
+   "status": "scheduled"
+  },
+  {
+   "post_date": "2026-12-31T18:00",
+   "slug": "03-resolution-wording-trick",
+   "networks": [
+    "tiktok",
+    "instagram",
+    "youtube"
+   ],
+   "metricool_id": 493552337,
+   "status": "scheduled"
   }
  ]
 }
