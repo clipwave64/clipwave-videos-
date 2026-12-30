@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2026-12-30: no new format signal; no change to shorts
+**Found**
+- Today's search for late-December 2026 faceless Shorts format guidance again returned only guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit, Miraflow, vidIQ). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
+- Fact pages read today: [Wikipedia: Time in Samoa](https://en.wikipedia.org/wiki/Time_in_Samoa), [EarthSky: Dec 30 2011 struck from Samoan calendar](https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/), [NPR: Samoa leaps the date line (1892 July 4 twice)](https://www.npr.org/sections/thetwo-way/2011/05/09/136142635/samoa-decides-to-leap-international-date-line-into-the-future), [NPS: Ellis Island this month in history](https://home.nps.gov/elis/learn/historyculture/this-month-in-history-january.htm), [History.com: Ellis Island first and last immigrants](https://www.history.com/articles/ellis-island-first-last-immigrants), [History.com: Ellis Island opens](https://www.history.com/this-day-in-history/january-1/ellis-island-opens-1892), [PLOS ONE: Oscarsson et al. 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288), [EurekAlert: Stockholm University release](https://www.eurekalert.org/news-releases/719114)
+
+**Applied today**
+- Same proven split-screen style, Dr. Swordfish presenting; posting-day (Dec 31) angles: Samoa skipping Dec 30 (15 years ago), Ellis Island opening Jan 1 1892, resolution wording study for New Year. Bottoms: parkour / marbles / runner; voices am_michael / af_heart / af_bella; video 2 uses poppins.
+
 ## 2026-12-29: no new format signal; no change to shorts
 **Found**
 - Today's search for late-December 2026 faceless Shorts format guidance returned the same guides already logged (Mean CEO December 2026, YouMind repeatable formats, revid.ai, virvid, OpusClip niches, FluxNote, Pippit, Miraflow). Nothing new on layout, caption style, hooks or pacing. ([Mean CEO](https://blog.mean.ceo/youtube-shorts-trends-december-2026/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/viral-shorts-structures-faceless-2026))
