@@ -1,0 +1,90 @@
+{
+  "slug": "01-internet-birthday-flag-day",
+  "category": "TECH FACT",
+  "theme": "#2d6cdf",
+  "voice": "am_adam",
+  "layout": "split",
+  "bottom": "marbles",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The internet as we know it has a birthday, and it's New Year's Day.",
+      "emoji": "🎂"
+    },
+    {
+      "text": "On January first, nineteen eighty three, a network called ARPANET switched to a new language.",
+      "emoji": "🌐"
+    },
+    {
+      "text": "That language was TCP slash IP, and your phone still uses it right now.",
+      "emoji": "📱"
+    },
+    {
+      "text": "It was designed by Vint Cerf and Bob Kahn, starting in nineteen seventy three.",
+      "emoji": "👨‍💻"
+    },
+    {
+      "text": "Before the switch, ARPANET computers talked using an older system called NCP.",
+      "emoji": "🖥️"
+    },
+    {
+      "text": "About four hundred computers were on the network back then.",
+      "emoji": "🔢"
+    },
+    {
+      "text": "Every computer had to switch at the same time.",
+      "emoji": "🔁"
+    },
+    {
+      "text": "A plan written by Jon Postel set a hard deadline: switch by New Year's Day, or get cut off.",
+      "emoji": "⏰"
+    },
+    {
+      "text": "To prepare, engineers switched the old system off on several test days in late nineteen eighty two.",
+      "emoji": "🔌"
+    },
+    {
+      "text": "That showed everyone exactly who still wasn't ready.",
+      "emoji": "😬"
+    },
+    {
+      "text": "A few stragglers got permission to keep the old system for a while.",
+      "emoji": "🐢"
+    },
+    {
+      "text": "System administrators spent the holidays racing against the clock.",
+      "emoji": "🏃"
+    },
+    {
+      "text": "When the day came, there were no grand celebrations.",
+      "emoji": "🎈"
+    },
+    {
+      "text": "Vint Cerf later said the main feeling was simply relief.",
+      "emoji": "😮‍💨"
+    },
+    {
+      "text": "But he also said that on that day, the operational internet was born.",
+      "emoji": "🐣"
+    },
+    {
+      "text": "People who made it through even got buttons saying they survived the switchover.",
+      "emoji": "📛"
+    },
+    {
+      "text": "Would you have survived the switchover?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The internet's real birthday is New Year's Day 🌐",
+  "caption": "On January 1, 1983, ARPANET's roughly 400 computers had to switch to TCP/IP or be cut off. Vint Cerf says that day the operational internet was born, and your phone still speaks TCP/IP today!",
+  "hashtags": [
+    "#tech",
+    "#techfacts",
+    "#internet",
+    "#newyearsday",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

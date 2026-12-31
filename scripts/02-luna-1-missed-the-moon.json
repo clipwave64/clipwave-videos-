@@ -1,0 +1,78 @@
+{
+  "slug": "02-luna-1-missed-the-moon",
+  "category": "SPACE FACT",
+  "theme": "#7b2cbf",
+  "voice": "bm_george",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The first spacecraft to escape Earth's gravity was supposed to crash into the Moon, and it missed.",
+      "emoji": "🌕"
+    },
+    {
+      "text": "It was the Soviet probe Luna one, launched on January second, nineteen fifty nine.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "It was the first human-made object fast enough to break free of Earth.",
+      "emoji": "💨"
+    },
+    {
+      "text": "But a ground control problem let the rocket's engine burn for too long.",
+      "emoji": "🔥"
+    },
+    {
+      "text": "On January fourth, it flew past the Moon about six thousand kilometers away.",
+      "emoji": "📏"
+    },
+    {
+      "text": "On the way, it released one kilogram of sodium gas.",
+      "emoji": "🧪"
+    },
+    {
+      "text": "The gas made a glowing cloud, like an artificial comet, so astronomers could track it.",
+      "emoji": "☄️"
+    },
+    {
+      "text": "Luna one also made the first direct measurements of the solar wind.",
+      "emoji": "🌬️"
+    },
+    {
+      "text": "Its batteries were designed for forty hours, but lasted sixty two.",
+      "emoji": "🔋"
+    },
+    {
+      "text": "After missing the Moon, it became the first human-made object to orbit the Sun.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "One lap takes about four hundred fifty days, between the orbits of Earth and Mars.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "It was nicknamed Mechta, which means Dream.",
+      "emoji": "💭"
+    },
+    {
+      "text": "And it's still circling the Sun today, totally silent.",
+      "emoji": "🛰️"
+    },
+    {
+      "text": "Is it a failure if you accidentally make history?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "The first probe to escape Earth missed the Moon 🌕",
+  "caption": "Luna 1 launched on January 2, 1959, to hit the Moon, but its engine burned too long. It missed by about 6,000 km and became the first human-made object to orbit the Sun, where it still is today!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#moon",
+    "#spacehistory",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
