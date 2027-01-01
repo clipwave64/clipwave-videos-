@@ -1,0 +1,290 @@
+{
+ "slug": "europa-ocean-moon",
+ "title": "Europa: The Ocean Moon of Jupiter | Space Documentary",
+ "voice": "am_michael",
+ "speed": 0.94,
+ "chapters": [
+  {
+   "name": "Intro",
+   "scenes": [
+    {
+     "visual": "europa_globe",
+     "lines": [
+      "Circling the giant planet Jupiter, there is a small white moon wrapped in a shell of ice.",
+      "From far away it looks quiet and frozen, a bright ball scratched with thin reddish lines.",
+      "But under that ice, scientists think there is a hidden ocean, holding more water than all of Earth's oceans put together.",
+      "It may be one of the best places in our solar system to look for a world where life could exist.",
+      "And right now, a spacecraft is on its way to find out more.",
+      "This is Europa, the ocean moon of Jupiter."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Four Points of Light",
+   "scenes": [
+    {
+     "visual": "jupiter_telescope",
+     "lines": [
+      "In January sixteen ten, the Italian astronomer Galileo Galilei pointed his small telescope at Jupiter.",
+      "Next to the planet he saw little points of light, lined up in a row.",
+      "Night after night, they moved, sometimes on one side of Jupiter, sometimes on the other.",
+      "Galileo realized they were moons circling Jupiter, the first moons ever found going around another planet.",
+      "Europa was one of those four moons, which we now call the Galilean moons."
+     ],
+     "callout": "Discovered January 1610"
+    },
+    {
+     "visual": "europa_scale",
+     "lines": [
+      "The names we use today were first suggested by the astronomer Simon Marius, from Greek mythology.",
+      "Europa was named after a woman in the old myths who was carried away by Zeus, the king of the gods, known to the Romans as Jupiter.",
+      "Europa is about three thousand one hundred kilometers wide.",
+      "That makes it a little smaller than our own Moon, about ninety percent of its size, and about one quarter as wide as Earth."
+     ],
+     "callout": "About 90% the size of our Moon"
+    }
+   ]
+  },
+  {
+   "name": "A Cracked Shell of Ice",
+   "scenes": [
+    {
+     "visual": "europa_globe",
+     "lines": [
+      "Europa circles Jupiter at a distance of about six hundred seventy one thousand kilometers, once every three and a half days.",
+      "Like our Moon, it is tidally locked, so the same side always faces its planet.",
+      "Its surface is made of bright water ice, and it looks surprisingly smooth.",
+      "There are very few big craters, and that tells scientists something important.",
+      "Craters pile up over time, so a surface with few of them must be young.",
+      "Europa's surface is thought to be only about forty to ninety million years old, young by the standards of the solar system."
+     ]
+    },
+    {
+     "visual": "europa_flyover",
+     "lines": [
+      "What Europa does have is cracks, everywhere.",
+      "Long dark lines about one to two kilometers wide criss cross the ice, and some stretch for thousands of kilometers.",
+      "Many are lined with ridges that rise hundreds of meters high.",
+      "In other places the ice is broken into jumbled blocks, like a frozen jigsaw puzzle that has been shaken apart.",
+      "Scientists call these areas chaos terrain.",
+      "Scientists are still working out exactly what gives the cracks their reddish brown color."
+     ],
+     "callout": "Cracks can stretch for thousands of km"
+    }
+   ]
+  },
+  {
+   "name": "Jupiter's Tug of War",
+   "scenes": [
+    {
+     "visual": "jupiter_moons",
+     "lines": [
+      "To understand why Europa is cracked, we need to look at its neighbors.",
+      "Europa shares its part of space with two other big moons, Io closer in, and Ganymede farther out.",
+      "Their orbits are locked together in a steady rhythm.",
+      "Every time Ganymede goes around Jupiter once, Europa goes around twice, and Io four times."
+     ]
+    },
+    {
+     "visual": "europa_tides",
+     "lines": [
+      "Those regular pulls from its neighbors keep Europa's orbit from becoming a perfect circle.",
+      "So Europa is sometimes a little closer to Jupiter, and sometimes a little farther away.",
+      "As it moves, Jupiter's enormous gravity stretches the moon more, then less, again and again.",
+      "This constant flexing is called tidal flexing, and it works a bit like bending a paper clip back and forth until it gets warm.",
+      "Inside Europa, that flexing makes heat.",
+      "And that heat is what may keep a huge ocean from freezing solid."
+     ],
+     "callout": "Io 4 orbits, Europa 2, Ganymede 1"
+    }
+   ]
+  },
+  {
+   "name": "The Hidden Ocean",
+   "scenes": [
+    {
+     "visual": "europa_ocean",
+     "lines": [
+      "Scientists think Europa's ice shell is about fifteen to twenty five kilometers thick.",
+      "Below it, there may be a global ocean of salty liquid water, between sixty and one hundred fifty kilometers deep.",
+      "For comparison, the deepest point in Earth's oceans is about eleven kilometers down.",
+      "Because Europa's ocean could be so deep, it may hold about twice as much water as all of Earth's oceans combined.",
+      "Under the ocean is a rocky interior, and the water may touch that rock directly.",
+      "That matters a lot, because water touching rock can start the kind of chemistry that life on Earth depends on."
+     ],
+     "callout": "Ice shell: about 15 to 25 km thick"
+    },
+    {
+     "visual": "europa_globe",
+     "lines": [
+      "So how can we know about an ocean that nobody has ever seen?",
+      "The answer came from a spacecraft named Galileo, named after the man who discovered Europa."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "How We Know",
+   "scenes": [
+    {
+     "visual": "jupiter_magneto",
+     "lines": [
+      "Earlier, in nineteen seventy nine, the two Voyager spacecraft flew past Jupiter and took the first detailed pictures of Europa's cracked face.",
+      "Then Galileo launched in nineteen eighty nine and went into orbit around Jupiter in nineteen ninety five.",
+      "Over the next years, it made twelve close flybys of Europa.",
+      "Jupiter is surrounded by a gigantic magnetic field, and Europa moves right through it.",
+      "Galileo's measurements of the magnetic field around Europa hinted at something electrically conductive under the surface.",
+      "The best explanation is a layer of salty water, a hidden ocean beneath the ice."
+     ],
+     "callout": "Galileo: 12 close flybys of Europa"
+    }
+   ]
+  },
+  {
+   "name": "Cold, Dark and Deadly",
+   "scenes": [
+    {
+     "visual": "europa_surface",
+     "lines": [
+      "If you could stand on Europa's surface, you would see Jupiter hanging huge in a black sky.",
+      "But you would not last long.",
+      "At the equator, the temperature never rises above about minus one hundred sixty degrees Celsius.",
+      "Near the poles, it stays colder than minus two hundred twenty degrees.",
+      "There is almost no air, only a very thin trace of oxygen.",
+      "And worst of all, Europa is bathed in radiation from Jupiter, far too strong for anything to live on the surface."
+     ],
+     "callout": "Equator: never above about -160 °C"
+    },
+    {
+     "visual": "europa_radiation",
+     "lines": [
+      "That radiation has a surprising side effect.",
+      "Charged particles from Jupiter slam into the ice and split water molecules into hydrogen and oxygen.",
+      "In September twenty twenty two, NASA's Juno spacecraft flew just three hundred fifty four kilometers above Europa and measured this process.",
+      "Scientists estimated that Europa makes about one thousand tons of oxygen every day, about twelve kilograms every second.",
+      "That's enough oxygen for about a million people to breathe for a day.",
+      "Some of it might even make its way down into the ocean, where it could be a source of energy."
+     ],
+     "callout": "About 1,000 tons of oxygen a day"
+    }
+   ]
+  },
+  {
+   "name": "Water in Space?",
+   "scenes": [
+    {
+     "visual": "europa_plume",
+     "lines": [
+      "There may be an even easier way to taste Europa's ocean.",
+      "In twenty twelve, the Hubble Space Telescope spotted what looked like a possible plume of water vapor rising from Europa.",
+      "Hubble saw more signs of plumes in twenty fourteen and twenty sixteen, possibly reaching around one hundred sixty kilometers high.",
+      "In twenty nineteen, a team using the Keck Observatory in Hawaii reported detecting water vapor above the surface.",
+      "But these plumes are still not confirmed.",
+      "If they are real, a spacecraft could fly through them and sample water from inside Europa, without ever landing."
+     ],
+     "callout": "Possible plumes: not yet confirmed"
+    }
+   ]
+  },
+  {
+   "name": "Could Life Exist There?",
+   "scenes": [
+    {
+     "visual": "europa_vents",
+     "lines": [
+      "Life as we know it needs three things: liquid water, the right chemical ingredients, and a source of energy.",
+      "Europa may have all three.",
+      "The tidal flexing that warms the moon may also drive volcanic or hydrothermal activity on the seafloor.",
+      "On Earth, deep sea vents like these are home to whole communities of living things that never see sunlight.",
+      "Nobody knows if anything lives in Europa's ocean.",
+      "But it is one of the few places beyond Earth where scientists think conditions could be right for it."
+     ],
+     "callout": "Water, chemistry, energy"
+    }
+   ]
+  },
+  {
+   "name": "Protecting Europa",
+   "scenes": [
+    {
+     "visual": "europa_galileo_end",
+     "lines": [
+      "Because Europa might be able to support life, scientists treat it with special care.",
+      "By two thousand three, the Galileo spacecraft was running out of fuel.",
+      "If it had been left alone, it might one day have crashed into Europa, carrying germs from Earth.",
+      "So the team steered Galileo into Jupiter, where it burned up in the giant planet's atmosphere.",
+      "It was a planned ending, chosen to keep Europa clean for future explorers."
+     ],
+     "callout": "Galileo's mission ended in 2003"
+    }
+   ]
+  },
+  {
+   "name": "Europa Clipper",
+   "scenes": [
+    {
+     "visual": "europa_clipper",
+     "lines": [
+      "The next chapter of the story has already begun.",
+      "On October fourteenth, twenty twenty four, NASA launched Europa Clipper on a SpaceX Falcon Heavy rocket.",
+      "It is the largest spacecraft NASA has ever launched on a journey to another planet.",
+      "Its solar arrays stretch about thirty meters from tip to tip, because sunlight at Jupiter is very weak.",
+      "Its electronics sit inside a metal vault to protect them from Jupiter's radiation.",
+      "It carries nine science instruments, including cameras, ice penetrating radar, and detectors that can study dust and gas."
+     ],
+     "callout": "Launched October 14, 2024"
+    },
+    {
+     "visual": "europa_journey",
+     "lines": [
+      "Europa Clipper is taking the long way around.",
+      "In March twenty twenty five, it swung past Mars, using the planet's gravity to change its path.",
+      "Then, just a month ago, on December third, twenty twenty six, it flew past Earth at about three thousand two hundred kilometers up, for one more boost.",
+      "Now it is heading out toward Jupiter, and it is due to arrive in twenty thirty."
+     ],
+     "callout": "Earth flyby: December 3, 2026"
+    },
+    {
+     "visual": "europa_clipper",
+     "lines": [
+      "Once there, it will orbit Jupiter and swoop past Europa again and again, with about fifty close flybys planned.",
+      "On some passes it will dip as low as about twenty five kilometers above the ice.",
+      "Its job is not to find life directly, but to find out whether Europa could support it.",
+      "It will measure the ice, search for the ocean, and study what the surface is made of.",
+      "Europe's JUICE spacecraft, launched in twenty twenty three, will also fly past Europa on its way to explore Ganymede.",
+      "And on board Clipper is a metal plate engraved with a poem for Europa, along with the names of more than two point six million people from Earth."
+     ],
+     "callout": "About 50 close flybys planned"
+    }
+   ]
+  },
+  {
+   "name": "Outro",
+   "scenes": [
+    {
+     "visual": "europa_globe",
+     "lines": [
+      "Europa looks like a frozen, quiet little moon.",
+      "But inside, it may be one of the most exciting places in the entire solar system, a dark ocean kept warm by Jupiter's pull.",
+      "In just a few years, Europa Clipper will show us Europa as we have never seen it before.",
+      "What do you think is hiding in Europa's ocean? Tell us in the comments, and subscribe so you don't miss our next journey through space."
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "Europa, one of Jupiter's four big moons, hides a global ocean of salty water under its cracked shell of ice, and it may hold about twice as much water as all of Earth's oceans. In this documentary we explore how Galileo discovered Europa in January 1610, why it is about 90% the size of our Moon, its young surface covered in cracks, ridges and chaos terrain, the orbital rhythm with Io and Ganymede that stretches and heats it, the hidden ocean 60 to 150 km deep, how the Galileo spacecraft's magnetic field measurements revealed it, the deadly cold and radiation on the surface, the oxygen Juno measured in 2022, the possible water plumes, the question of life, why Galileo was sent into Jupiter in 2003, and NASA's Europa Clipper, which flew past Earth on December 3, 2026 and is due at Europa in 2030.\n\nAll visuals are original computer-generated renders (not real photographs). Narration is AI-generated.\n\nSources: NASA Science, Europa: Facts; NASA Science, Europa Clipper blog: NASA's Europa Clipper Successfully Completes Earth Gravity Assist (Dec 3, 2026); NASA JPL, NASA's Juno Mission Measures Oxygen Production at Europa (2024); The Planetary Society, Europa, Jupiter's possible watery moon; Space.com, Europa: A guide to Jupiter's icy moon; Wikipedia, Europa Clipper.",
+ "tags": [
+  "europa",
+  "jupiter",
+  "jupiter moon",
+  "europa clipper",
+  "ocean moon",
+  "galileo",
+  "juno",
+  "solar system",
+  "astronomy",
+  "space documentary"
+ ]
+}

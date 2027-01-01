@@ -563,6 +563,10 @@ def make(visual, dur, occurrence):
     if visual.startswith("mars_"):
         import scenes_mars
         return scenes_mars.make(visual, dur, occurrence)
+    if visual.startswith("europa_"):
+        import scenes_europa
+        if visual in scenes_europa.VISUALS:
+            return scenes_europa.make(visual, dur, occurrence)
     if visual.startswith(("jupiter_", "io_", "europa_", "ganymede_")) or visual == "callisto":
         import scenes_jupiter
         return scenes_jupiter.make(visual, dur, occurrence)
