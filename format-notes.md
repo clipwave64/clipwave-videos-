@@ -2,6 +2,15 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2027-01-01: no new format signal; no change to shorts
+**Found**
+- Today's search for faceless Shorts format guidance going into January 2027 returned only guides already logged (Metricool faceless guide, YouMind repeatable formats, virvid, revid.ai, Pippit, FluxNote, OpusClip caption guide). Nothing new on layout, caption style, hooks, emoji or pacing. ([OpusClip captions](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [Metricool](https://metricool.com/faceless-youtube-channel/), [virvid](https://virvid.ai/blog/faceless-shorts-dominance-strategy-2026))
+- Fact pages read today: [Space.com: Spirit rover](https://www.space.com/18766-spirit-rover.html), [Astronomy.com: Spirit lands on Mars](https://www.astronomy.com/today-in-the-history-of-astronomy/jan-3-2004-spirit-lands-on-mars/), [National Geographic: Louis Braille](https://www.nationalgeographic.com/history/article/louis-braille-writing-system-creator), [HISTORY: Louis Braille is born](https://www.history.com/this-day-in-history/january-4/louis-braille-is-born), [OUP blog: words from science fiction](https://blog.oup.com/2009/03/science-fiction/), [Wikipedia: Liar! (short story)](https://en.wikipedia.org/wiki/Liar!_(short_story)), [Wikipedia: Runaround](https://en.wikipedia.org/wiki/Runaround_(story)), [Wikipedia: Three Laws of Robotics](https://en.wikipedia.org/wiki/Three_Laws_of_Robotics), [Wikipedia: Isaac Asimov](https://en.wikipedia.org/wiki/Isaac_Asimov). Left out the exact day Spirit got stuck (sources say April 23 vs May 1 2009; said "in 2009").
+- Calibration: first renders at 211-241 words ran 73-83 s; ~170-190 words lands in 63-67 s with these voices.
+
+**Applied today**
+- Same proven split-screen style, Dr. Swordfish presenting; posting-day (Jan 2) angles: Spirit rover landing anniversary (Jan 4 2004), Louis Braille's birthday / World Braille Day (Jan 4), Asimov's birthday (Jan 2). Bottoms: parkour / marbles / runner; voices af_bella / am_michael / bm_george; video 2 uses poppins.
+
 ## 2026-12-31: no new format signal; no change to shorts
 **Found**
 - Today's search for faceless Shorts format guidance going into January 2027 returned the guides already logged (OpusClip, YouMind, revid.ai, virvid, Pippit, Metricool faceless guide). OpusClip's caption guide (updated Dec 23 2026) still recommends bold white sans-serif captions, 5-7 words a line, max two lines, kept in the centre third away from the top 20% and bottom 25% UI zones; nothing new on layout, hooks or emoji. ([OpusClip captions](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels), [virvid](https://virvid.ai/blog/faceless-shorts-dominance-strategy-2026))

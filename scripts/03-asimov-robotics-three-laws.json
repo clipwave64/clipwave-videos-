@@ -1,0 +1,78 @@
+{
+  "slug": "03-asimov-robotics-three-laws",
+  "category": "TECH FACT",
+  "theme": "#0891b2",
+  "voice": "bm_george",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "The word robot itself came earlier, from a Czech play.",
+      "emoji": "🤖"
+    },
+    {
+      "text": "Isaac Asimov used it in his story Liar, in May nineteen forty one.",
+      "emoji": "📚"
+    },
+    {
+      "text": "The Oxford English Dictionary calls it the first recorded use.",
+      "emoji": "📖"
+    },
+    {
+      "text": "The word robot itself came earlier, from a Czech play.",
+      "emoji": "🎭"
+    },
+    {
+      "text": "In nineteen forty two, his story Runaround spelled out the Three Laws of Robotics.",
+      "emoji": "⚖️"
+    },
+    {
+      "text": "First, a robot may not harm a human, or let one come to harm by doing nothing.",
+      "emoji": "🛡️"
+    },
+    {
+      "text": "Second, a robot must obey human orders, unless that breaks the first law.",
+      "emoji": "🗣️"
+    },
+    {
+      "text": "Third, a robot must protect itself, as long as that doesn't break the other two.",
+      "emoji": "🔋"
+    },
+    {
+      "text": "In it, a robot on Mercury runs in circles, stuck between two laws.",
+      "emoji": "🔄"
+    },
+    {
+      "text": "It only snaps out of it when a human puts himself in danger.",
+      "emoji": "🦸"
+    },
+    {
+      "text": "Asimov celebrated his birthday on January second, but his real birth date is unknown.",
+      "emoji": "🎂"
+    },
+    {
+      "text": "He wrote or edited more than five hundred books.",
+      "emoji": "🧪"
+    },
+    {
+      "text": "His laws still shape debates about robot and AI ethics.",
+      "emoji": "🧠"
+    },
+    {
+      "text": "Should real robots and AI follow Asimov's laws?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A sci-fi writer invented the word robotics 🤖",
+  "caption": "Isaac Asimov first used the word robotics in his 1941 story Liar!, and in 1942 he wrote the famous Three Laws of Robotics. He celebrated his birthday on January 2, and his laws still come up in AI ethics today!",
+  "hashtags": [
+    "#tech",
+    "#techfacts",
+    "#robots",
+    "#ai",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "01-spirit-rover-broken-wheel",
+  "category": "SPACE FACT",
+  "theme": "#c2410c",
+  "voice": "af_bella",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "A broken wheel helped a NASA rover make one of its biggest discoveries on Mars.",
+      "emoji": "🛞"
+    },
+    {
+      "text": "The rover was called Spirit, and it landed in Gusev Crater on January fourth, two thousand four.",
+      "emoji": "🚀"
+    },
+    {
+      "text": "It arrived wrapped in a cocoon of giant airbags.",
+      "emoji": "🎈"
+    },
+    {
+      "text": "Spirit was only supposed to work for ninety Martian days.",
+      "emoji": "⏳"
+    },
+    {
+      "text": "Instead, it kept going for more than six years.",
+      "emoji": "📅"
+    },
+    {
+      "text": "In two thousand six, one of its front wheels stopped turning.",
+      "emoji": "🔧"
+    },
+    {
+      "text": "So the team drove Spirit backwards on five wheels, dragging the dead one behind it.",
+      "emoji": "↩️"
+    },
+    {
+      "text": "In December two thousand seven, that dragging wheel scraped open the soil and revealed something bright.",
+      "emoji": "✨"
+    },
+    {
+      "text": "It was nearly pure silica.",
+      "emoji": "🔬"
+    },
+    {
+      "text": "On Earth, silica like this usually forms near hot springs or vents of hot steam.",
+      "emoji": "♨️"
+    },
+    {
+      "text": "That hints that parts of ancient Mars may once have been warm, wet and maybe even habitable.",
+      "emoji": "💧"
+    },
+    {
+      "text": "In two thousand nine, Spirit got stuck in soft sand at a spot called Troy.",
+      "emoji": "🏜️"
+    },
+    {
+      "text": "After months of rescue attempts, NASA turned it into a stationary science station.",
+      "emoji": "📡"
+    },
+    {
+      "text": "Its last message reached Earth on March twenty second, two thousand ten.",
+      "emoji": "📶"
+    },
+    {
+      "text": "Would you have given up on Spirit, or kept trying?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "A broken wheel led to a huge discovery on Mars 🛞",
+  "caption": "NASA's Spirit rover landed on January 4, 2004, for a 90-day mission and lasted over 6 years. When a wheel died, it drove backwards dragging it, and that wheel dug up silica that hints at ancient hot springs on Mars!",
+  "hashtags": [
+    "#space",
+    "#spacefacts",
+    "#mars",
+    "#nasa",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
