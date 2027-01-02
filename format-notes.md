@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds what short-form formats/styles are performing and what it applied.
 
+## 2027-01-02: no new format signal; no change to shorts
+**Found**
+- Search for faceless Shorts format guidance for early 2027 again surfaced only guides already logged (Metricool faceless guide, OpusClip caption best practices, virvid, YouMind, revid.ai, Pippit). No new advice on layout, captions, hooks, emoji or pacing. ([OpusClip captions](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [Metricool](https://metricool.com/faceless-youtube-channel/), [YouMind](https://youmind.com/blog/youtube-shorts-ideas-and-repeatable-formats-for-small-channels))
+- Fact pages read today: [Planetary Society: Chang'e-4 lands](https://www.planetary.org/articles/change4-success), [National Geographic: Chang'e 4 far side](https://www.nationalgeographic.com/science/article/china-change-4-historic-landing-moon-far-side-explained), [NPR: cotton sprouts](https://www.npr.org/2019/01/15/685449027/cotton-seeds-have-sprouted-in-chinas-lunar-lander), [Space.com: moon plants dead](https://www.space.com/43025-china-moon-mission-plants-dead.html), [Wikipedia: Waggle dance](https://en.wikipedia.org/wiki/Waggle_dance), [Univ. of Sussex LASI: dance language](https://www.sussex.ac.uk/lasi/documents/pamphlet-dancelanguage-a4-1page-2011.pdf), [Linda Hall Library: Karl von Frisch](https://www.lindahall.org/about/news/scientist-of-the-day/karl-von-frisch/), [Simply Psychology: Stroop effect](https://www.simplypsychology.org/stroop-effect.html), [Wikipedia: John Ridley Stroop](https://en.wikipedia.org/wiki/John_Ridley_Stroop), [Vanderbilt News: Stroop effect](https://news.vanderbilt.edu/2014/06/18/stroop-effect/)
+
+**Applied today**
+- Same split layout with Dr. Swordfish; bottoms marbles / runner / parkour; one video in Poppins captions for variety. Chang'e 4 video posts on the landing's 8th anniversary (Jan 3).
+
 ## 2027-01-01: no new format signal; no change to shorts
 **Found**
 - Today's search for faceless Shorts format guidance going into January 2027 returned only guides already logged (Metricool faceless guide, YouMind repeatable formats, virvid, revid.ai, Pippit, FluxNote, OpusClip caption guide). Nothing new on layout, caption style, hooks, emoji or pacing. ([OpusClip captions](https://www.opus.pro/blog/youtube-shorts-caption-subtitle-best-practices), [Metricool](https://metricool.com/faceless-youtube-channel/), [virvid](https://virvid.ai/blog/faceless-shorts-dominance-strategy-2026))

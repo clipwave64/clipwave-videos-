@@ -1,0 +1,86 @@
+{
+  "slug": "02-honey-bee-waggle-dance",
+  "category": "ANIMAL FACT",
+  "theme": "#d97706",
+  "voice": "af_heart",
+  "layout": "split",
+  "bottom": "runner",
+  "caption_font": "poppins",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Honey bees give each other map directions by dancing.",
+      "emoji": "🐝"
+    },
+    {
+      "text": "When a forager finds good flowers, she flies home and dances on the honeycomb.",
+      "emoji": "💃"
+    },
+    {
+      "text": "She runs in a straight line, shaking her body from side to side.",
+      "emoji": "〰️"
+    },
+    {
+      "text": "Then she loops back and repeats it, sometimes more than a hundred times.",
+      "emoji": "🔁"
+    },
+    {
+      "text": "The angle of that run is the direction.",
+      "emoji": "🧭"
+    },
+    {
+      "text": "Straight up the comb means fly toward the sun.",
+      "emoji": "☀️"
+    },
+    {
+      "text": "Seventy five degrees right of up means seventy five degrees right of the sun.",
+      "emoji": "📐"
+    },
+    {
+      "text": "The length of the waggle tells the distance.",
+      "emoji": "📏"
+    },
+    {
+      "text": "Roughly one second of waggling means the flowers are about one kilometer away.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "And because the sun moves across the sky, bees adjust the angle as the day goes on.",
+      "emoji": "🕰️"
+    },
+    {
+      "text": "For flowers very close to the hive, they use a simpler round dance instead.",
+      "emoji": "⭕"
+    },
+    {
+      "text": "Nearby bees follow the dancer closely to learn the route.",
+      "emoji": "👀"
+    },
+    {
+      "text": "Over two thousand years ago, Aristotle suspected bees shared news inside the hive, but never saw how.",
+      "emoji": "🏛️"
+    },
+    {
+      "text": "Austrian scientist Karl von Frisch decoded this dance language.",
+      "emoji": "🔬"
+    },
+    {
+      "text": "In nineteen seventy three, he shared the Nobel Prize in medicine for his work on animal behavior.",
+      "emoji": "🏅"
+    },
+    {
+      "text": "Which animal do you think has the smartest way to talk?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Honey bees give directions by dancing 🐝",
+  "caption": "A honey bee's waggle dance tells her sisters exactly where the flowers are: the angle points the direction from the sun, and about 1 second of waggling means roughly 1 km. Karl von Frisch decoded it and shared the 1973 Nobel Prize!",
+  "hashtags": [
+    "#animals",
+    "#animalfacts",
+    "#bees",
+    "#nature",
+    "#didyouknow",
+    "#shorts"
+  ]
+}

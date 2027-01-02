@@ -1,0 +1,78 @@
+{
+  "slug": "03-stroop-effect-color-words",
+  "category": "PSYCHOLOGY FACT",
+  "theme": "#db2777",
+  "voice": "am_michael",
+  "layout": "split",
+  "bottom": "parkour",
+  "caption_font": "montserrat",
+  "character": "swordfish",
+  "scenes": [
+    {
+      "text": "Name the ink color, not the word, and your brain slows right down.",
+      "emoji": "🎨"
+    },
+    {
+      "text": "It's called the Stroop effect, after American psychologist John Ridley Stroop.",
+      "emoji": "🧠"
+    },
+    {
+      "text": "In nineteen thirty five, he printed color names in the wrong ink, like the word red in blue.",
+      "emoji": "🔴"
+    },
+    {
+      "text": "When students read the words out loud, the wrong ink barely slowed them.",
+      "emoji": "📖"
+    },
+    {
+      "text": "But then a hundred students had to name the ink colors instead.",
+      "emoji": "🗣️"
+    },
+    {
+      "text": "Compared to plain colored squares, they took about forty seven seconds longer per hundred colors.",
+      "emoji": "⏱️"
+    },
+    {
+      "text": "That's roughly seventy four percent slower.",
+      "emoji": "📈"
+    },
+    {
+      "text": "Psychologists think reading is so automatic for adults that you can't switch it off.",
+      "emoji": "⚙️"
+    },
+    {
+      "text": "Your brain reads the word anyway, and the two answers clash.",
+      "emoji": "💥"
+    },
+    {
+      "text": "Practice helps. In one experiment, eight days of training made people much faster.",
+      "emoji": "🏋️"
+    },
+    {
+      "text": "Today, versions of the Stroop test help measure attention in people with ADHD or dementia.",
+      "emoji": "🏥"
+    },
+    {
+      "text": "One psychologist called it the most famous task in cognitive psychology.",
+      "emoji": "📚"
+    },
+    {
+      "text": "Yet Stroop himself soon left psychology, and spent decades teaching the Bible in Nashville.",
+      "emoji": "✝️"
+    },
+    {
+      "text": "Do you think you could beat the Stroop effect?",
+      "emoji": "💬"
+    }
+  ],
+  "title": "Why your brain can't name this color 🎨",
+  "caption": "In 1935, John Ridley Stroop found that naming the ink color of a mismatched word (like RED printed in blue) took people about 74% longer. Reading is so automatic your brain can't switch it off!",
+  "hashtags": [
+    "#psychology",
+    "#psychologyfacts",
+    "#brain",
+    "#mindblown",
+    "#didyouknow",
+    "#shorts"
+  ]
+}
